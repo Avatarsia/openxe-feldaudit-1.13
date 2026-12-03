@@ -31,7 +31,6 @@ Beispiele:
   - Artikel kopieren: Verkaufspreise werden wegen eines Tippfehlers nicht kopiert (`artikel.php:5234`).
   - Filter „Ausgeführte“ im Zahlungsverkehr: falsche Element-ID.
 - **Nebenbefunde**, nicht Teil der Fragestellung:
-  - mögliche SQL-Injection in `versandpakete.php:522`
   - Speicherung der Kreditkarten-Prüfnummer in Auftrag, Angebot und Gutschrift (PCI-DSS)
   - weitere Punkte in [`ERGEBNIS.md`](ERGEBNIS.md#nebenbefunde)
 

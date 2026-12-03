@@ -66,7 +66,8 @@ ep["wirkungspruefung"] = {
               "Leser oder nur Anfrage an Alt-Hersteller ('fachlich' in Begruendung). REPARIEREN = gemeinte Funktion mit "
               "Leser, Verarbeitung defekt. UNKLAR = Wirkung haengt von externem Dienst ab.",
     "nebenbefunde": [
-        "Moegliche SQL-Injection: POST status ungefiltert im UPDATE (www/pages/versandpakete.php:522-523).",
+        "versandpakete_stapelverarbeitung: POST status wird ohne Whitelist in UPDATE uebernommen (www/pages/versandpakete.php:522-523); "
+        "per GetPOST real_escape_string-escaped und gequotet, daher keine SQL-Injection, nur ungepruefte Statuswerte.",
         "AmaInvoice schreibt Zahlungsweise in auftrag.versandart (classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:504).",
         "Abolauf-Cron ruft GetRechnungsArray auf, das SubscriptionModule nicht hat (SubscriptionCycleFullTask).",
         "dateien.php:323 prueft undefinierte Variable; Titel/Beschreibung werden in DateienEdit nie gespeichert.",
