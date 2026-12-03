@@ -1,0 +1,518 @@
+[
+ {
+  "id": "F01179",
+  "urteil": "BEHALTEN",
+  "begruendung": "Checkbox wird per YUI->AutoSaveKonfiguration auf Konfigurationswert adapterbox_logging_active gespeichert (ajax/autosavekonfiguration); www/devices/index.php liest den Wert und schaltet damit das Adapterbox-Request-Logging.",
+  "belege": [
+   "www/pages/content/adapterbox_overview.tpl:12",
+   "www/pages/adapterbox.php:519",
+   "www/pages/ajax.php:1106",
+   "www/devices/index.php:31",
+   "www/devices/index.php:46"
+  ]
+ },
+ {
+  "id": "F01181",
+  "urteil": "BEHALTEN",
+  "begruendung": "Button ruft AboartikelEdit(0,..) auf, laedt per cmd=getAboartikel leere Vorlage und oeffnet den Dialog zum Anlegen einer Abo-Position (Speichern via cmd=saveAboartikel INSERT in abrechnungsartikel).",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:57",
+   "www/pages/content/adresse_abo.tpl:280",
+   "www/pages/adresse.php:5520",
+   "www/pages/adresse.php:5622"
+  ]
+ },
+ {
+  "id": "F01190",
+  "urteil": "BEHALTEN",
+  "begruendung": "Bei Neuanlage wird der Artikeltext in saveAboartikel nach Nummer zerlegt und als abrechnungsartikel.artikel gespeichert; beim Bearbeiten setzt die Autocomplete-Auswahl per getArtikelData das hidden artikelid. Artikel wird vom Abolauf in die Rechnung/Auftrag uebernommen.",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:733",
+   "www/pages/content/adresse_abo.tpl:927",
+   "www/pages/adresse.php:5622",
+   "www/pages/adresse.php:5672",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:87"
+  ]
+ },
+ {
+  "id": "F01191",
+  "urteil": "BEHALTEN",
+  "begruendung": "bezeichnung wird in saveAboartikel gespeichert und vom aktiven Abolauf (SubscriptionModule::GetPositions) als Positionsbezeichnung in Rechnung/Auftrag uebernommen.",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:737",
+   "www/pages/adresse.php:5614",
+   "www/pages/adresse.php:5673",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:54",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:87"
+  ]
+ },
+ {
+  "id": "F01193",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "beschreibungersetzten wird gespeichert, aber der aktive Abolauf (SubscriptionModule, aufgerufen aus rechnungslauf.php) uebernimmt immer nur aa.beschreibung und liest das Flag nicht; sonst nur Durchreichen in API-Resource/Data-Objekt ohne fachliche Wirkung.",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:745",
+   "www/pages/adresse.php:5615",
+   "www/pages/adresse.php:5689",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:30",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:81",
+   "www/pages/rechnungslauf.php:274"
+  ]
+ },
+ {
+  "id": "F01194",
+  "urteil": "BEHALTEN",
+  "begruendung": "menge wird (Komma->Punkt) aus POST gelesen, gespeichert und im Abolauf als menge*cycles in die Belegposition uebernommen.",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:749",
+   "www/pages/adresse.php:5496",
+   "www/pages/adresse.php:5675",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:88"
+  ]
+ },
+ {
+  "id": "F01195",
+  "urteil": "BEHALTEN",
+  "begruendung": "preis wird gespeichert und vom Abolauf als Positionspreis an AddRechnungPositionManuell/AddAuftragPositionManuell uebergeben.",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:753",
+   "www/pages/adresse.php:5494",
+   "www/pages/adresse.php:5676",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:87"
+  ]
+ },
+ {
+  "id": "F01196",
+  "urteil": "BEHALTEN",
+  "begruendung": "preisart steuert im Abolauf Zyklusberechnung und Auswahl (monat/jahr/30tage). Auffaellig: Optionen monatx, wochen, einmalig werden vom aktiven SubscriptionModule per WHERE preisart IN ('monat','jahr','30tage') nie abgerechnet.",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:754",
+   "www/pages/adresse.php:5677",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:34",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:64"
+  ]
+ },
+ {
+  "id": "F01197",
+  "urteil": "BEHALTEN",
+  "begruendung": "rabatt wird gespeichert und vom Abolauf als Positionsrabatt in den Beleg uebernommen.",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:766",
+   "www/pages/adresse.php:5678",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:53",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:88"
+  ]
+ },
+ {
+  "id": "F01198",
+  "urteil": "BEHALTEN",
+  "begruendung": "dokument (rechnung/auftrag) wird gespeichert und filtert im Abolauf, ob die Position per CreateInvoice oder CreateOrder abgerechnet wird.",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:770",
+   "www/pages/adresse.php:5679",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:61",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:74"
+  ]
+ },
+ {
+  "id": "F01199",
+  "urteil": "BEHALTEN",
+  "begruendung": "gruppe wird gespeichert und in der Abo-Tabelle der Adresse per JOIN auf abrechnungsartikel_gruppe angezeigt und sortiert (ORDER BY aa.gruppe, aa.sort). Im aktiven Abolauf wird die Gruppe nicht ausgewertet.",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:774",
+   "www/pages/adresse.php:5680",
+   "www/pages/adresse.php:183",
+   "www/pages/adresse.php:214"
+  ]
+ },
+ {
+  "id": "F01200",
+  "urteil": "BEHALTEN",
+  "begruendung": "sort wird gespeichert (leer -> Anzahl in Gruppe +1) und bestimmt Anzeige/Reihenfolge der Abo-Positionen in der Adress-Abo-Tabelle.",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:775",
+   "www/pages/adresse.php:5638",
+   "www/pages/adresse.php:5681",
+   "www/pages/adresse.php:183",
+   "www/pages/adresse.php:214"
+  ]
+ },
+ {
+  "id": "F01203",
+  "urteil": "BEHALTEN",
+  "begruendung": "zahlzyklus wird gespeichert und im Abolauf als Mindestanzahl abzurechnender Zyklen genutzt (GREATEST(aa.zahlzyklus, ...)).",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:792",
+   "www/pages/adresse.php:5500",
+   "www/pages/adresse.php:5683",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:34"
+  ]
+ },
+ {
+  "id": "F01205",
+  "urteil": "BEHALTEN",
+  "begruendung": "Checkbox blendet per JS-Click die Expertenfelder Abgerechnet bis/Bemerkung ein (abgerechnetbis steuert den Abrechnungsstart im Abolauf); der gespeicherte Wert experte selbst wird nicht fachlich gelesen und beim Oeffnen nicht zurueckgesetzt.",
+  "belege": [
+   "www/pages/content/adresse_abo.tpl:806",
+   "www/pages/content/adresse_abo.tpl:181",
+   "www/pages/content/adresse_abo.tpl:808",
+   "www/pages/adresse.php:5688",
+   "classes/Modules/SubscriptionCycle/SubscriptionModule.php:32"
+  ]
+ },
+ {
+  "id": "F01246",
+  "urteil": "BEHALTEN",
+  "begruendung": "Button im li.alleAnzeigen ruft removeAnlegen() auf: schliesst das geoeffnete Anlege-Formular und blendet die Korrespondenz-Tabelle wieder ein; wird nach briefAnlegen/edit_Eintrag sichtbar geschaltet.",
+  "belege": [
+   "www/pages/content/adresse_brief.tpl:803",
+   "www/pages/content/adresse_brief.tpl:744",
+   "www/pages/content/adresse_brief.tpl:607",
+   "www/pages/content/adresse_brief.tpl:267"
+  ]
+ },
+ {
+  "id": "F01248",
+  "urteil": "BEHALTEN",
+  "begruendung": "Filter-Checkbox #brief (Briefe) toggelt per JQUERYREADY fnFilterColumn1 den DataTable-Parameter more_data1; die Tabellen-Definition adresse_brief filtert damit die Eintraege nach Art.",
+  "belege": [
+   "www/pages/content/adresse_brief.tpl:814",
+   "phpwf/plugins/class.yui.php:9716",
+   "phpwf/plugins/class.yui.php:9953",
+   "phpwf/plugins/class.yui.php:9965"
+  ]
+ },
+ {
+  "id": "F01249",
+  "urteil": "BEHALTEN",
+  "begruendung": "Filter-Checkbox #email (E-Mails) toggelt per JQUERYREADY fnFilterColumn2 den DataTable-Parameter more_data2; die Tabellen-Definition adresse_brief filtert damit die Eintraege nach Art.",
+  "belege": [
+   "www/pages/content/adresse_brief.tpl:818",
+   "phpwf/plugins/class.yui.php:9717",
+   "phpwf/plugins/class.yui.php:9954",
+   "phpwf/plugins/class.yui.php:9968"
+  ]
+ },
+ {
+  "id": "F01250",
+  "urteil": "BEHALTEN",
+  "begruendung": "Filter-Checkbox #telefon (Telefonate) toggelt per JQUERYREADY fnFilterColumn3 den DataTable-Parameter more_data3; die Tabellen-Definition adresse_brief filtert damit die Eintraege nach Art.",
+  "belege": [
+   "www/pages/content/adresse_brief.tpl:822",
+   "phpwf/plugins/class.yui.php:9718",
+   "phpwf/plugins/class.yui.php:9955",
+   "phpwf/plugins/class.yui.php:9971"
+  ]
+ },
+ {
+  "id": "F01251",
+  "urteil": "BEHALTEN",
+  "begruendung": "Filter-Checkbox #notiz (Notizen) toggelt per JQUERYREADY fnFilterColumn4 den DataTable-Parameter more_data4; die Tabellen-Definition adresse_brief filtert damit die Eintraege nach Art.",
+  "belege": [
+   "www/pages/content/adresse_brief.tpl:826",
+   "phpwf/plugins/class.yui.php:9719",
+   "phpwf/plugins/class.yui.php:9956",
+   "phpwf/plugins/class.yui.php:9974"
+  ]
+ },
+ {
+  "id": "F01254",
+  "urteil": "BEHALTEN",
+  "begruendung": "Filter-Checkbox #ticket (Tickets) toggelt per JQUERYREADY fnFilterColumn5 den DataTable-Parameter more_data5; die Tabellen-Definition adresse_brief filtert damit die Eintraege nach Art.",
+  "belege": [
+   "www/pages/content/adresse_brief.tpl:841",
+   "phpwf/plugins/class.yui.php:9720",
+   "phpwf/plugins/class.yui.php:9957",
+   "phpwf/plugins/class.yui.php:9977"
+  ]
+ },
+ {
+  "id": "F01280",
+  "urteil": "BEHALTEN",
+  "begruendung": "von wird per briefSubmit/AJAX an AdresseBriefSaveDocument gepostet, in dokumente gespeichert und beim Versand (do=EMAIL) in Absendername/-adresse zerlegt und an MailSend uebergeben.",
+  "belege": [
+   "www/pages/content/adresse_brief_email.tpl:11",
+   "www/pages/content/adresse_brief.tpl:624",
+   "www/pages/adresse.php:3947",
+   "www/pages/adresse.php:4948",
+   "www/pages/adresse.php:4985"
+  ]
+ },
+ {
+  "id": "F01281",
+  "urteil": "BEHALTEN",
+  "begruendung": "email_an wird gespeichert und beim Versand als Empfaenger (Name/Adresse) an MailSend uebergeben.",
+  "belege": [
+   "www/pages/content/adresse_brief_email.tpl:15",
+   "www/pages/adresse.php:3951",
+   "www/pages/adresse.php:4015",
+   "www/pages/adresse.php:4947",
+   "www/pages/adresse.php:4988"
+  ]
+ },
+ {
+  "id": "F01282",
+  "urteil": "BEHALTEN",
+  "begruendung": "email_cc wird gespeichert, beim Versand per get_emails ausgewertet und als CC an MailSend uebergeben.",
+  "belege": [
+   "www/pages/content/adresse_brief_email.tpl:19",
+   "www/pages/adresse.php:3952",
+   "www/pages/adresse.php:4016",
+   "www/pages/adresse.php:4941",
+   "www/pages/adresse.php:4993"
+  ]
+ },
+ {
+  "id": "F01283",
+  "urteil": "BEHALTEN",
+  "begruendung": "email_bcc wird gespeichert, beim Versand per get_emails ausgewertet und als BCC an MailSend uebergeben.",
+  "belege": [
+   "www/pages/content/adresse_brief_email.tpl:23",
+   "www/pages/adresse.php:3953",
+   "www/pages/adresse.php:4017",
+   "www/pages/adresse.php:4942",
+   "www/pages/adresse.php:4993"
+  ]
+ },
+ {
+  "id": "F01284",
+  "urteil": "BEHALTEN",
+  "begruendung": "projekt wird per Abkuerzung in Projekt-ID aufgeloest, in dokumente.projekt gespeichert und in der Korrespondenz-Tabelle (adresse_brief) als Projekt angezeigt. Auffaellig: MailSend erhaelt die nie gesetzte Variable $projekt statt $data['projekt'], projektbezogene Mail-Einstellungen greifen beim Versand nicht.",
+  "belege": [
+   "www/pages/content/adresse_brief_email.tpl:27",
+   "www/pages/adresse.php:3970",
+   "www/pages/adresse.php:4038",
+   "phpwf/plugins/class.yui.php:9807",
+   "www/pages/adresse.php:4993"
+  ]
+ },
+ {
+  "id": "F01285",
+  "urteil": "BEHALTEN",
+  "begruendung": "betreff ist JS-Pflichtfeld, wird gespeichert, in der Liste angezeigt und beim Versand (nach ParseUserVars) als Mail-Betreff an MailSend uebergeben.",
+  "belege": [
+   "www/pages/content/adresse_brief_email.tpl:34",
+   "www/pages/content/adresse_brief.tpl:635",
+   "www/pages/adresse.php:3960",
+   "www/pages/adresse.php:4024",
+   "www/pages/adresse.php:4990"
+  ]
+ },
+ {
+  "id": "F01286",
+  "urteil": "BEHALTEN",
+  "begruendung": "content wird gespeichert und beim Versand (nach ParseUserVars) als Mail-Text an MailSend uebergeben.",
+  "belege": [
+   "www/pages/content/adresse_brief_email.tpl:38",
+   "www/pages/adresse.php:3961",
+   "www/pages/adresse.php:4025",
+   "www/pages/adresse.php:4982",
+   "www/pages/adresse.php:4991"
+  ]
+ },
+ {
+  "id": "F01289",
+  "urteil": "BEHALTEN",
+  "begruendung": "Button ruft briefDrucken() auf, das per GET module=adresse&action=briefdrucken (AdresseBriefDrucken) eine Druckansicht laedt und in einem Popup ausgibt.",
+  "belege": [
+   "www/pages/content/adresse_brief_email.tpl:67",
+   "www/pages/content/adresse_brief.tpl:760",
+   "www/pages/adresse.php:475",
+   "www/pages/adresse.php:3546"
+  ]
+ },
+ {
+  "id": "F01290",
+  "urteil": "BEHALTEN",
+  "begruendung": "Klick auf .anlegen_close ruft removeAnlegen() auf und schliesst das E-Mail-Formular zurueck zur Korrespondenz-Tabelle; wird auch nach Versand programmatisch ausgeloest.",
+  "belege": [
+   "www/pages/content/adresse_brief_email.tpl:71",
+   "www/pages/content/adresse_brief.tpl:536",
+   "www/pages/content/adresse_brief.tpl:682",
+   "www/pages/content/adresse_brief.tpl:744"
+  ]
+ },
+ {
+  "id": "F01361",
+  "urteil": "BEHALTEN",
+  "begruendung": "Checkbox #nuraktivierte toggelt per JQUERYREADY fnFilterColumn2 den Parameter more_data2; Tabelle adresse_gruppen zeigt dann nur Gruppen, in denen die Adresse aktives Mitglied ist.",
+  "belege": [
+   "www/pages/content/adresse_gruppen.tpl:16",
+   "phpwf/plugins/class.yui.php:4322",
+   "phpwf/plugins/class.yui.php:4376",
+   "phpwf/plugins/class.yui.php:4378"
+  ]
+ },
+ {
+  "id": "F01362",
+  "urteil": "BEHALTEN",
+  "begruendung": "Checkbox #inaktiv toggelt per JQUERYREADY fnFilterColumn1 den Parameter more_data1; Tabelle adresse_gruppen zeigt dann inaktive statt aktive Gruppen (g.aktiv!=1).",
+  "belege": [
+   "www/pages/content/adresse_gruppen.tpl:23",
+   "phpwf/plugins/class.yui.php:4321",
+   "phpwf/plugins/class.yui.php:4368",
+   "phpwf/plugins/class.yui.php:4369"
+  ]
+ },
+ {
+  "id": "F01435",
+  "urteil": "BEHALTEN",
+  "begruendung": "Formular-POST (rolleanlegen) liest subjekt und legt per AddRolleZuAdresse eine neue Rolle (Kunde/Lieferant/Mitarbeiter...) fuer die Adresse an.",
+  "belege": [
+   "www/pages/content/adresse_rolle.tpl:133",
+   "www/pages/adresse.php:2273",
+   "www/pages/adresse.php:2275",
+   "www/pages/adresse.php:2288"
+  ]
+ },
+ {
+  "id": "F01479",
+  "urteil": "BEHALTEN",
+  "begruendung": "Button ruft UstprfEdit(0) auf; das laedt per cmd=startwerte die Adressdaten, legt einen neuen ustprf-Datensatz an (INSERT) und oeffnet den Pruefdialog. Auffaellig: der Dialog-Button SPEICHERN ruft cmd=save auf, fuer das AdresseUstprf keinen case hat.",
+  "belege": [
+   "www/pages/content/adresse_ustprf.tpl:26",
+   "www/pages/content/adresse_ustprf.tpl:331",
+   "www/pages/adresse.php:2448",
+   "www/pages/adresse.php:2466",
+   "www/pages/content/adresse_ustprf.tpl:253"
+  ]
+ },
+ {
+  "id": "F01501",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "AdresseVerbindlichkeiten parst nur das Template, ruft keine TableSearch auf und bindet keine JS-Events; [TAB1] bleibt leer. Die #wareneingang-Bindung existiert nur in verbindlichkeit.php fuer eine andere Seite.",
+  "belege": [
+   "www/pages/content/adresse_verbindlichkeiten.tpl:17",
+   "www/pages/adresse.php:2634",
+   "www/pages/adresse.php:2638",
+   "www/pages/verbindlichkeit.php:136"
+  ]
+ },
+ {
+  "id": "F01502",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Checkbox #rechnung hat auf adresse/verbindlichkeiten weder JS-Bindung noch Tabelle/Leser; AdresseVerbindlichkeiten parst nur das Template.",
+  "belege": [
+   "www/pages/content/adresse_verbindlichkeiten.tpl:24",
+   "www/pages/adresse.php:2634",
+   "www/pages/adresse.php:2638"
+  ]
+ },
+ {
+  "id": "F01503",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Checkbox #anhang hat auf adresse/verbindlichkeiten keine Tabelle/Bindung; die gleichnamige Filterbindung existiert nur in verbindlichkeit.php (Modul Verbindlichkeiten), nicht auf dieser Seite.",
+  "belege": [
+   "www/pages/content/adresse_verbindlichkeiten.tpl:31",
+   "www/pages/adresse.php:2638",
+   "www/pages/verbindlichkeit.php:135"
+  ]
+ },
+ {
+  "id": "F01504",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Checkbox #archiv hat auf adresse/verbindlichkeiten keine Tabelle/Bindung; AdresseVerbindlichkeiten parst nur das Template ohne TableSearch.",
+  "belege": [
+   "www/pages/content/adresse_verbindlichkeiten.tpl:38",
+   "www/pages/adresse.php:2634",
+   "www/pages/adresse.php:2638"
+  ]
+ },
+ {
+  "id": "F01507",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "verein_mitglied_aktiv wird per Form-POST in adresse gespeichert und nur wieder angezeigt; ausser API-Resource und Docuvita-Feldmapping (reines Durchreichen) liest kein Code den Wert fachlich.",
+  "belege": [
+   "www/pages/content/adresse_verein.tpl:15",
+   "www/pages/adresse.php:6235",
+   "www/pages/adresse.php:6256",
+   "classes/Modules/Api/Resource/AddressResource.php:260",
+   "classes/Modules/DocuvitaSolutionsApi/database_mapping/database_mapping.php:521"
+  ]
+ },
+ {
+  "id": "F01508",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "verein_spendenbescheinigung wird gespeichert und nur wieder angezeigt; kein Beleg-/PDF-/Druckcode liest den Wert, nur API-Resource und Docuvita-Mapping reichen ihn durch.",
+  "belege": [
+   "www/pages/content/adresse_verein.tpl:16",
+   "www/pages/adresse.php:6234",
+   "www/pages/adresse.php:6255",
+   "classes/Modules/Api/Resource/AddressResource.php:261",
+   "classes/Modules/DocuvitaSolutionsApi/database_mapping/database_mapping.php:522"
+  ]
+ },
+ {
+  "id": "F01534",
+  "urteil": "BEHALTEN",
+  "begruendung": "firmkeyid wird beim Speichern per setConfig abgelegt und von AmaInvoiceService::prepareParametersByXentral als Pflichtparameter firm_key_id an den Abruf-Endpunkt amazon.xentral.com gesendet (ohne Wert Exception). Wirkung haengt am externen Xentral-Dienst.",
+  "belege": [
+   "www/pages/content/amainvoice_list.tpl:21",
+   "www/pages/amainvoice.php:189",
+   "www/pages/amainvoice.php:203",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:93",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:129"
+  ]
+ },
+ {
+  "id": "F01535",
+  "urteil": "BEHALTEN",
+  "begruendung": "clientidentifier (Passwortfeld, ***** wird beim Speichern uebersprungen) wird per setConfig gespeichert und in prepareParametersByXentral als Pflicht-Authentifizierung fuer amazon.xentral.com gelesen.",
+  "belege": [
+   "www/pages/content/amainvoice_list.tpl:29",
+   "www/pages/amainvoice.php:190",
+   "www/pages/amainvoice.php:203",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:94",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:98"
+  ]
+ },
+ {
+  "id": "F01537",
+  "urteil": "BEHALTEN",
+  "begruendung": "projectfba wird per ReplaceProjekt in Projekt-ID gewandelt, gespeichert und beim Anlegen von Auftraegen fuer FBA-Bestellungen als auftrag.projekt gesetzt.",
+  "belege": [
+   "www/pages/content/amainvoice_list.tpl:46",
+   "www/pages/amainvoice.php:198",
+   "www/pages/amainvoice.php:203",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:500",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:501"
+  ]
+ },
+ {
+  "id": "F01538",
+  "urteil": "BEHALTEN",
+  "begruendung": "projectfbm wird per ReplaceProjekt in Projekt-ID gewandelt, gespeichert und beim Anlegen von Auftraegen fuer FBM-Bestellungen als auftrag.projekt gesetzt.",
+  "belege": [
+   "www/pages/content/amainvoice_list.tpl:54",
+   "www/pages/amainvoice.php:198",
+   "www/pages/amainvoice.php:203",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:498",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:499"
+  ]
+ },
+ {
+  "id": "F01539",
+  "urteil": "REPARIEREN",
+  "begruendung": "Select bietet Zahlungsweisen (GetZahlungsweise) an und wird gespeichert, der Service schreibt den Wert aber in auftrag.versandart statt auftrag.zahlungsweise und ueberschreibt damit die Carrier-Versandart; Zahlungsweise wird nie gesetzt.",
+  "belege": [
+   "www/pages/content/amainvoice_list.tpl:62",
+   "www/pages/amainvoice.php:227",
+   "www/pages/amainvoice.php:203",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:493",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:504"
+  ]
+ },
+ {
+  "id": "F01543",
+  "urteil": "BEHALTEN",
+  "begruendung": "#import (amainvoice.js, ueber $javascript geladen) sendet die markierten Zeilen der Tabelle amainvoice_list an cmd=importlist; HandleAmaInvoiceImportListAjax setzt per markDbEntriesToImport amazoninvoice_position.create=1 fuer den naechsten Importlauf.",
+  "belege": [
+   "www/pages/content/amainvoice_list.tpl:104",
+   "classes/Modules/AmaInvoice/www/js/amainvoice.js:16",
+   "classes/Modules/AmaInvoice/www/js/amainvoice.js:24",
+   "www/pages/amainvoice.php:180",
+   "www/pages/amainvoice.php:164",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:911"
+  ]
+ }
+]

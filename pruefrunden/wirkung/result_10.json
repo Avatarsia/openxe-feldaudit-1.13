@@ -1,0 +1,448 @@
+[
+ {
+  "id": "F05991",
+  "urteil": "BEHALTEN",
+  "begruendung": "Disabled-Anzeigefeld ohne name; zeigt den Status der Verbindlichkeit (reine Statusanzeige mit Informationswert).",
+  "belege": [
+   "www/pages/content/verbindlichkeit_edit.tpl:41",
+   "www/pages/verbindlichkeit.php:1164"
+  ]
+ },
+ {
+  "id": "F05998",
+  "urteil": "BEHALTEN",
+  "begruendung": "Disabled-Anzeige der aus Positionen berechneten Bruttosumme (Tpl BETRAGBRUTTOPOS), inkl. Rundungsdifferenz-Hinweis; Informationswert.",
+  "belege": [
+   "www/pages/content/verbindlichkeit_edit.tpl:90",
+   "www/pages/verbindlichkeit.php:1001"
+  ]
+ },
+ {
+  "id": "F05999",
+  "urteil": "BEHALTEN",
+  "begruendung": "Disabled-Anzeige der Netto-Positionssumme (Tpl BETRAGNETTO); Informationswert, wird nicht gepostet.",
+  "belege": [
+   "www/pages/content/verbindlichkeit_edit.tpl:98",
+   "www/pages/verbindlichkeit.php:1000"
+  ]
+ },
+ {
+  "id": "F06007",
+  "urteil": "BEHALTEN",
+  "begruendung": "Disabled-Statuscheckbox zeigt freigabe-Flag aus DB; die Aktion erfolgt ueber die Links freigabeeinkauf/ruecksetzeneinkauf daneben.",
+  "belege": [
+   "www/pages/content/verbindlichkeit_edit.tpl:146",
+   "www/pages/verbindlichkeit.php:1088"
+  ]
+ },
+ {
+  "id": "F06008",
+  "urteil": "BEHALTEN",
+  "begruendung": "Disabled-Statuscheckbox zeigt rechnungsfreigabe aus DB; Aktion ueber benachbarte Links.",
+  "belege": [
+   "www/pages/content/verbindlichkeit_edit.tpl:157",
+   "www/pages/verbindlichkeit.php:1089"
+  ]
+ },
+ {
+  "id": "F06009",
+  "urteil": "BEHALTEN",
+  "begruendung": "Disabled-Statuscheckbox zeigt bezahlt-Flag aus DB; Aktion ueber freigabebezahlt/ruecksetzenbezahlt.",
+  "belege": [
+   "www/pages/content/verbindlichkeit_edit.tpl:167",
+   "www/pages/verbindlichkeit.php:1090"
+  ]
+ },
+ {
+  "id": "F06044",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST submit=status_berechnen: verbindlichkeit_list schliesst offene Verbindlichkeiten ab bzw. setzt abgeschlossene zurueck (DB-Aenderung).",
+  "belege": [
+   "www/pages/content/verbindlichkeit_list.tpl:65",
+   "www/pages/verbindlichkeit.php:474",
+   "www/pages/verbindlichkeit.php:476"
+  ]
+ },
+ {
+  "id": "F06045",
+  "urteil": "BEHALTEN",
+  "begruendung": "'alle markieren' ruft JS alleauswaehlen() im Template auf und setzt alle auswahl[]-Checkboxen der Tabelle fuer die Stapelverarbeitung.",
+  "belege": [
+   "www/pages/content/verbindlichkeit_list.tpl:73",
+   "www/pages/content/verbindlichkeit_list.tpl:94"
+  ]
+ },
+ {
+  "id": "F06046",
+  "urteil": "BEHALTEN",
+  "begruendung": "sel_aktion wird bei submit=ausfuehren gelesen und steuert freigabeeinkauf/freigabebuchhaltung/bezahlt/drucken fuer die markierten Datensaetze.",
+  "belege": [
+   "www/pages/content/verbindlichkeit_list.tpl:74",
+   "www/pages/verbindlichkeit.php:500",
+   "www/pages/verbindlichkeit.php:510"
+  ]
+ },
+ {
+  "id": "F06047",
+  "urteil": "BEHALTEN",
+  "begruendung": "seldrucker wird bei Aktion drucken gelesen und an printer->Drucken uebergeben.",
+  "belege": [
+   "www/pages/content/verbindlichkeit_list.tpl:82",
+   "www/pages/verbindlichkeit.php:537"
+  ]
+ },
+ {
+  "id": "F06048",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=ausfuehren loest die Stapelaktion in verbindlichkeit_list aus.",
+  "belege": [
+   "www/pages/content/verbindlichkeit_list.tpl:83",
+   "www/pages/verbindlichkeit.php:497"
+  ]
+ },
+ {
+  "id": "F06131",
+  "urteil": "BEHALTEN",
+  "begruendung": "onclick openchart(ID) laedt per AJAX cmd=getchart die Diagrammeinstellung und oeffnet den Bearbeiten-Dialog; Speichern ueber cmd=savechart.",
+  "belege": [
+   "www/pages/content/verkaufszahlen_listdetail.tpl:17",
+   "www/pages/content/verkaufszahlen_list.tpl:156",
+   "www/pages/verkaufszahlen.php:393",
+   "www/pages/verkaufszahlen.php:419"
+  ]
+ },
+ {
+  "id": "F06132",
+  "urteil": "BEHALTEN",
+  "begruendung": "openchart(0) oeffnet den Dialog fuer ein neues Diagramm; savechart legt verkaufszahlen_chart an.",
+  "belege": [
+   "www/pages/content/verkaufszahlen_listdetail.tpl:17",
+   "www/pages/content/verkaufszahlen_list.tpl:156",
+   "www/pages/verkaufszahlen.php:419"
+  ]
+ },
+ {
+  "id": "F06141",
+  "urteil": "BEHALTEN",
+  "begruendung": "Suchfeld #createSearchInput ohne name; das Modul-JS (versandarten->$javascript) filtert per keyup die Liste der Versandmodule.",
+  "belege": [
+   "www/pages/content/versandarten_neu.tpl:21",
+   "www/pages/versandarten.php:40",
+   "classes/Modules/ShippingMethod/www/js/shipping_method_create.js:35"
+  ]
+ },
+ {
+  "id": "F06198",
+  "urteil": "BEHALTEN",
+  "begruendung": "Disabled-Anzeigefeld Paketstatus; reine Statusanzeige, Status ist laut Handler nicht editierbar.",
+  "belege": [
+   "www/pages/content/versandpakete_edit.tpl:24",
+   "www/pages/versandpakete.php:670"
+  ]
+ },
+ {
+  "id": "F06199",
+  "urteil": "BEHALTEN",
+  "begruendung": "Disabled-Anzeige des Versenders (gesetzt bei absenden); Informationswert.",
+  "belege": [
+   "www/pages/content/versandpakete_edit.tpl:32",
+   "www/pages/versandpakete.php:696"
+  ]
+ },
+ {
+  "id": "F06200",
+  "urteil": "BEHALTEN",
+  "begruendung": "Disabled-Anzeige der aus Lieferscheinen ermittelten Versandart; Informationswert.",
+  "belege": [
+   "www/pages/content/versandpakete_edit.tpl:40",
+   "www/pages/versandpakete.php:660"
+  ]
+ },
+ {
+  "id": "F06201",
+  "urteil": "BEHALTEN",
+  "begruendung": "tracking wird bei submit=speichern gelesen und in versandpakete gespeichert (solange Status neu und leer), sonst disabled-Anzeige.",
+  "belege": [
+   "www/pages/content/versandpakete_edit.tpl:48",
+   "www/pages/versandpakete.php:1348",
+   "www/pages/versandpakete.php:675",
+   "www/pages/versandpakete.php:797"
+  ]
+ },
+ {
+  "id": "F06203",
+  "urteil": "BEHALTEN",
+  "begruendung": "Disabled-Anzeige des Paketgewichts ohne name; Informationswert.",
+  "belege": [
+   "www/pages/content/versandpakete_edit.tpl:70"
+  ]
+ },
+ {
+  "id": "F06216",
+  "urteil": "BEHALTEN",
+  "begruendung": "status wird in versandpakete_stapelverarbeitung gelesen und per UPDATE auf die markierten Pakete gesetzt; from=lieferung kehrt zur Lieferung zurueck.",
+  "belege": [
+   "www/pages/content/versandpakete_lieferung.tpl:28",
+   "www/pages/versandpakete.php:53",
+   "www/pages/versandpakete.php:522",
+   "www/pages/versandpakete.php:523"
+  ]
+ },
+ {
+  "id": "F06217",
+  "urteil": "REPARIEREN",
+  "begruendung": "'alle markieren' (#autoalle) selektiert per JS '#versandpakete_list', auf der Lieferungsseite heisst die Tabelle aber lieferung_versandpakete_list - Checkboxen werden nicht markiert. Selector anpassen.",
+  "belege": [
+   "www/pages/content/versandpakete_lieferung.tpl:29",
+   "www/pages/content/versandpakete_lieferung.tpl:46",
+   "www/pages/versandpakete.php:599"
+  ]
+ },
+ {
+  "id": "F06225",
+  "urteil": "BEHALTEN",
+  "begruendung": "status wird in versandpakete_stapelverarbeitung gelesen und per UPDATE auf die markierten Pakete gesetzt.",
+  "belege": [
+   "www/pages/content/versandpakete_list.tpl:35",
+   "www/pages/versandpakete.php:522",
+   "www/pages/versandpakete.php:523"
+  ]
+ },
+ {
+  "id": "F06226",
+  "urteil": "BEHALTEN",
+  "begruendung": "#autoalle markiert per JS alle Checkboxen der Tabelle #versandpakete_list (passt auf dieser Seite).",
+  "belege": [
+   "www/pages/content/versandpakete_list.tpl:36",
+   "www/pages/versandpakete.php:507"
+  ]
+ },
+ {
+  "id": "F06257",
+  "urteil": "BEHALTEN",
+  "begruendung": "menge wird in WareneingangManuellErfassen per POST gelesen und als &menge= an distrietiketten weitergegeben (Wareneingangsmenge).",
+  "belege": [
+   "www/pages/content/wareneingang_manuellerfassen.tpl:14",
+   "www/pages/wareneingang.php:2994",
+   "www/pages/wareneingang.php:3003"
+  ]
+ },
+ {
+  "id": "F06274",
+  "urteil": "BEHALTEN",
+  "begruendung": "#kundenmitrma loest fnFilterColumn3 aus; TableSearch paketannahme filtert bei more_data3=1 per JOIN rma_artikel auf Adressen mit Retoure.",
+  "belege": [
+   "www/pages/content/wareneingang_paketannahme.tpl:44",
+   "www/pages/wareneingang.php:625",
+   "www/pages/wareneingang.php:676",
+   "www/pages/wareneingang.php:680",
+   "www/pages/wareneingang.php:787"
+  ]
+ },
+ {
+  "id": "F06385",
+  "urteil": "BEHALTEN",
+  "begruendung": "password wird bei cmd=password-change in HandlePasswordChange gelesen und per changeUserPassword gesetzt.",
+  "belege": [
+   "www/pages/content/welcome_settings.tpl:23",
+   "www/pages/welcome.php:1661",
+   "www/pages/welcome.php:3242",
+   "www/pages/welcome.php:3256"
+  ]
+ },
+ {
+  "id": "F06386",
+  "urteil": "BEHALTEN",
+  "begruendung": "passwordre wird gegen password verglichen (Fehlermeldung bei Abweichung).",
+  "belege": [
+   "www/pages/content/welcome_settings.tpl:27",
+   "www/pages/welcome.php:3243",
+   "www/pages/welcome.php:3246"
+  ]
+ },
+ {
+  "id": "F06389",
+  "urteil": "BEHALTEN",
+  "begruendung": "Datei upload wird bei cmd=picture-upload aus $_FILES gelesen und als Profilbild gespeichert.",
+  "belege": [
+   "www/pages/content/welcome_settings.tpl:63",
+   "www/pages/welcome.php:1676",
+   "www/pages/welcome.php:3334"
+  ]
+ },
+ {
+  "id": "F06399",
+  "urteil": "BEHALTEN",
+  "begruendung": "Disabled-Anzeige des verknuepften Google-Kalenders (selected_calendar); Statusanzeige zum Autorisieren/Import-Ablauf.",
+  "belege": [
+   "www/pages/content/welcome_settings.tpl:213",
+   "www/pages/welcome.php:3722",
+   "www/pages/welcome.php:3733"
+  ]
+ },
+ {
+  "id": "F06402",
+  "urteil": "BEHALTEN",
+  "begruendung": "gmail_address wird bei cmd=gmail-save gelesen und als Account-Property gespeichert; wird vom Gmail-Mailtransport gelesen.",
+  "belege": [
+   "www/pages/content/welcome_settings.tpl:238",
+   "www/pages/welcome.php:3441",
+   "www/pages/welcome.php:3463",
+   "classes/Modules/SystemMailer/Transport/PhpMailerGoogleAuthentification.php:59"
+  ]
+ },
+ {
+  "id": "F06459",
+  "urteil": "BEHALTEN",
+  "begruendung": "#alleworkspace change sendet AJAX command=gethtml; WikiAlle setzt wiki_workspace und liefert die Artikelliste des Workspace.",
+  "belege": [
+   "www/pages/content/wiki_alle.tpl:26",
+   "classes/Modules/Wiki/www/js/wiki.js:232",
+   "www/pages/wiki.php:1906"
+  ]
+ },
+ {
+  "id": "F06463",
+  "urteil": "BEHALTEN",
+  "begruendung": "#newfaq ruft getFaq(0) (AJAX getfaq) und oeffnet den FAQ-Dialog; Speichern ueber command=savefaq.",
+  "belege": [
+   "www/pages/content/wiki_faq.tpl:25",
+   "classes/Modules/Wiki/www/js/wiki.js:451",
+   "www/pages/wiki.php:901",
+   "www/pages/wiki.php:860"
+  ]
+ },
+ {
+  "id": "F06476",
+  "urteil": "BEHALTEN",
+  "begruendung": "#languagenew change (initnew, da #wikitabnew vorhanden) sendet command=changelanguage und setzt User-Parameter wiki_language, den getUserLanguage beim Anlegen liest.",
+  "belege": [
+   "www/pages/content/wiki_new.tpl:39",
+   "classes/Modules/Wiki/www/js/wiki.js:333",
+   "www/pages/wiki.php:2039",
+   "www/pages/wiki.php:2189"
+  ]
+ },
+ {
+  "id": "F06477",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Button #save hat auf der new-Seite keinen Handler: wiki.js bindet #save nur wenn #language existiert, das nur WikiList in den Submenue-Slot schreibt. Anlage laeuft ueber das Formular 'anlegen' (newname) in TAB1.",
+  "belege": [
+   "www/pages/content/wiki_new.tpl:46",
+   "classes/Modules/Wiki/www/js/wiki.js:219",
+   "classes/Modules/Wiki/www/js/wiki.js:222",
+   "www/pages/wiki.php:2684",
+   "www/pages/wiki.php:2107"
+  ]
+ },
+ {
+  "id": "F06484",
+  "urteil": "BEHALTEN",
+  "begruendung": "Workspace-Select im Submenue ist auf edit per WORSPACEDISABLED deaktiviert und zeigt nur den aktuellen Workspace (Statusanzeige); auf list/new wirkt dasselbe Control per AJAX.",
+  "belege": [
+   "www/pages/content/wiki_submenu.tpl:6",
+   "www/pages/wiki.php:2783",
+   "classes/Modules/Wiki/www/js/wiki.js:317",
+   "classes/Modules/Wiki/www/js/wiki.js:357"
+  ]
+ },
+ {
+  "id": "F06485",
+  "urteil": "BEHALTEN",
+  "begruendung": "createwizard_user wird bei cmd=jsoninput gelesen und als Ueberschreib-User an replaceWizard uebergeben.",
+  "belege": [
+   "www/pages/content/wizard_create.tpl:20",
+   "www/pages/wizard.php:149",
+   "www/pages/wizard.php:163"
+  ]
+ },
+ {
+  "id": "F06486",
+  "urteil": "BEHALTEN",
+  "begruendung": "createwizard_json wird dekodiert und per service->replaceWizard als Wizard gespeichert.",
+  "belege": [
+   "www/pages/content/wizard_create.tpl:28",
+   "www/pages/wizard.php:148",
+   "www/pages/wizard.php:164"
+  ]
+ },
+ {
+  "id": "F06488",
+  "urteil": "BEHALTEN",
+  "begruendung": "loadwizard_selected wird bei cmd=loadwizard gelesen und laedt das JSON des gewaehlten Wizards in das Textfeld.",
+  "belege": [
+   "www/pages/content/wizard_create.tpl:50",
+   "www/pages/wizard.php:183",
+   "www/pages/wizard.php:184"
+  ]
+ },
+ {
+  "id": "F06490",
+  "urteil": "BEHALTEN",
+  "begruendung": "deletewizard_selected wird bei cmd=deletewizard gelesen und per deleteWizardById geloescht.",
+  "belege": [
+   "www/pages/content/wizard_create.tpl:73",
+   "www/pages/wizard.php:196",
+   "www/pages/wizard.php:197"
+  ]
+ },
+ {
+  "id": "F06587",
+  "urteil": "REPARIEREN",
+  "begruendung": "Filter 'Ausgefuehrte' hat id='ausgef&uuml;hrte', der Handler bindet fnFilterColumn2 aber an #exportierte; Klick speichert nur den Userparameter, die Tabelle (more_data2 -> Status exportiert) wird nicht gefiltert. id auf 'exportierte' aendern.",
+  "belege": [
+   "www/pages/content/zahlungsverkehr_list.tpl:22",
+   "www/pages/zahlungsverkehr.php:336",
+   "www/pages/zahlungsverkehr.php:366",
+   "www/pages/zahlungsverkehr.php:368"
+  ]
+ },
+ {
+  "id": "F06589",
+  "urteil": "BEHALTEN",
+  "begruendung": "#autoalle markiert per JS alle Checkboxen in #zahlungsverkehr_list fuer die Stapelverarbeitung.",
+  "belege": [
+   "www/pages/content/zahlungsverkehr_list.tpl:43",
+   "www/pages/zahlungsverkehr.php:424"
+  ]
+ },
+ {
+  "id": "F06590",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=ausfuehren fuehrt die markierten Zahlungstransaktionen per zahlungsverkehr_ausfuehren_und_meldung aus.",
+  "belege": [
+   "www/pages/content/zahlungsverkehr_list.tpl:46",
+   "www/pages/zahlungsverkehr.php:416",
+   "www/pages/zahlungsverkehr.php:418"
+  ]
+ },
+ {
+  "id": "F06598",
+  "urteil": "BEHALTEN",
+  "begruendung": "#autoalle markiert per JS alle Checkboxen in #zahlungsverkehr_ueberweisung.",
+  "belege": [
+   "www/pages/content/zahlungsverkehr_ueberweisung.tpl:59",
+   "www/pages/zahlungsverkehr.php:471"
+  ]
+ },
+ {
+  "id": "F06599",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=anlegen gibt markierte Verbindlichkeiten/Gutschriften per zahlungsverkehr_anlegen in den Zahllauf.",
+  "belege": [
+   "www/pages/content/zahlungsverkehr_ueberweisung.tpl:62",
+   "www/pages/zahlungsverkehr.php:436",
+   "www/pages/zahlungsverkehr.php:453"
+  ]
+ },
+ {
+  "id": "F06600",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=ausfuehren legt an und fuehrt die Transaktionen anschliessend direkt aus.",
+  "belege": [
+   "www/pages/content/zahlungsverkehr_ueberweisung.tpl:63",
+   "www/pages/zahlungsverkehr.php:433",
+   "www/pages/zahlungsverkehr.php:466"
+  ]
+ }
+]

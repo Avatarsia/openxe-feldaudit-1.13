@@ -1,0 +1,810 @@
+[
+ {
+  "id": "F04601",
+  "pfad": "Mahnwesen",
+  "beschriftung": "Mahnstufe berechnen",
+  "schluessel": "mahnstufe_berechnen",
+  "typ": "submit",
+  "belege": [
+   "www/pages/content/mahnwesen_list.tpl:33",
+   "www/pages/mahnwesen.php:423"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=mahnwesen&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld mahnstufe_berechnen (input/submit) an www/pages/content/mahnwesen_list.tpl:33: Renderaufruf in www/pages/mahnwesen.php::mahnwesen_list (registrierte Action list,stufe_list). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von mahnstufe_berechnen bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ submit auf index.php?module=mahnwese",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ },
+ {
+  "id": "F04602",
+  "pfad": "Mahnwesen",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/mahnwesen_list.tpl:43",
+   "www/pages/mahnwesen.php:423"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=mahnwesen&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld auswahlalle (input/checkbox) an www/pages/content/mahnwesen_list.tpl:43: Renderaufruf in www/pages/mahnwesen.php::mahnwesen_list (registrierte Action list,stufe_list). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von auswahlalle bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ checkbox auf index.php?module=mahnwesen&action=lis",
+  "laufzeit": []
+ },
+ {
+  "id": "F04603",
+  "pfad": "Mahnwesen",
+  "beschriftung": "",
+  "schluessel": "sel_aktion",
+  "typ": "select",
+  "belege": [
+   "www/pages/content/mahnwesen_list.tpl:44",
+   "www/pages/mahnwesen.php:423"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=mahnwesen&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld sel_aktion (select/select) an www/pages/content/mahnwesen_list.tpl:44: Renderaufruf in www/pages/mahnwesen.php::mahnwesen_list (registrierte Action list,stufe_list). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von sel_aktion bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ select auf index.php?module=mahnwesen&action=list vor",
+  "laufzeit": []
+ },
+ {
+  "id": "F04604",
+  "pfad": "Mahnwesen",
+  "beschriftung": "",
+  "schluessel": "seldrucker",
+  "typ": "select",
+  "belege": [
+   "www/pages/content/mahnwesen_list.tpl:52",
+   "www/pages/mahnwesen.php:423"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=mahnwesen&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld seldrucker (select/select) an www/pages/content/mahnwesen_list.tpl:52: Renderaufruf in www/pages/mahnwesen.php::mahnwesen_list (registrierte Action list,stufe_list). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von seldrucker bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ select auf index.php?module=mahnwesen&action=list vor",
+  "laufzeit": []
+ },
+ {
+  "id": "F04605",
+  "pfad": "Mahnwesen",
+  "beschriftung": "ausführen",
+  "schluessel": "ausfuehren",
+  "typ": "submit",
+  "belege": [
+   "www/pages/content/mahnwesen_list.tpl:52",
+   "www/pages/mahnwesen.php:423"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=mahnwesen&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ausfuehren (input/submit) an www/pages/content/mahnwesen_list.tpl:52: Renderaufruf in www/pages/mahnwesen.php::mahnwesen_list (registrierte Action list,stufe_list). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von ausfuehren bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ submit auf index.php?module=mahnwesen&action=list vorh",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ },
+ {
+  "id": "F04609",
+  "pfad": "Management Board",
+  "beschriftung": "Jahr",
+  "schluessel": "jahr",
+  "typ": "select",
+  "belege": [
+   "www/pages/content/managementboard_cash.tpl:22",
+   "www/pages/managementboard.php:497"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=managementboard&action=cash&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld jahr (select/select) an www/pages/content/managementboard_cash.tpl:22: Renderaufruf in www/pages/managementboard.php::managementboardcash (registrierte Action cash). Formularziele: managementboard/cash (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer jahr ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04609 auf index.php?module=managementboard&action=cash&id=1: vorhan",
+  "laufzeit": []
+ },
+ {
+  "id": "F04610",
+  "pfad": "Management Board",
+  "beschriftung": "Vergleichsjahr",
+  "schluessel": "vergleichsjahr",
+  "typ": "select",
+  "belege": [
+   "www/pages/content/managementboard_cash.tpl:24",
+   "www/pages/managementboard.php:497"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=managementboard&action=cash&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld vergleichsjahr (select/select) an www/pages/content/managementboard_cash.tpl:24: Renderaufruf in www/pages/managementboard.php::managementboardcash (registrierte Action cash). Formularziele: managementboard/cash (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer vergleichsjahr ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04610 auf index.php?module=managementboard&acti",
+  "laufzeit": []
+ },
+ {
+  "id": "F04613",
+  "pfad": "matrixprodukt",
+  "beschriftung": "✚ Optionen übernehmen",
+  "schluessel": "",
+  "typ": "button",
+  "belege": [
+   "www/pages/content/matrixprodukt_article.tpl:24",
+   "www/pages/matrixprodukt.php:414"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=matrixprodukt&action=artikel&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/button) an www/pages/content/matrixprodukt_article.tpl:24: Renderaufruf in www/pages/matrixprodukt.php::actionarticle (registrierte Action artikel). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer ohne name/id muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04613 auf index.php?module=matrixprodukt&action=artikel&id",
+  "laufzeit": []
+ },
+ {
+  "id": "F04614",
+  "pfad": "matrixprodukt",
+  "beschriftung": "✚ Neuer Eintrag",
+  "schluessel": "",
+  "typ": "button",
+  "belege": [
+   "www/pages/content/matrixprodukt_article.tpl:25",
+   "www/pages/matrixprodukt.php:414"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=matrixprodukt&action=artikel&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/button) an www/pages/content/matrixprodukt_article.tpl:25: Renderaufruf in www/pages/matrixprodukt.php::actionarticle (registrierte Action artikel). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer ohne name/id muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04614 auf index.php?module=matrixprodukt&action=artikel&id",
+  "laufzeit": []
+ },
+ {
+  "id": "F04647",
+  "pfad": "matrixprodukt",
+  "beschriftung": "✚ Neue Übersetzung",
+  "schluessel": "",
+  "typ": "button",
+  "belege": [
+   "www/pages/content/matrixprodukt_translation.tpl:24",
+   "www/pages/matrixprodukt.php:447"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=matrixprodukt&action=translation&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/button) an www/pages/content/matrixprodukt_translation.tpl:24: Renderaufruf in www/pages/matrixprodukt.php::actiontranslation (registrierte Action translation). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer ohne name/id muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04647 auf index.php?module=matrixprodukt&actio",
+  "laufzeit": []
+ },
+ {
+  "id": "F04648",
+  "pfad": "matrixprodukt",
+  "beschriftung": "✚ Neue Übersetzung",
+  "schluessel": "",
+  "typ": "button",
+  "belege": [
+   "www/pages/content/matrixprodukt_translation.tpl:44",
+   "www/pages/matrixprodukt.php:447"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=matrixprodukt&action=translation&id=1",
+   "bedienzustand": "Register #tabs-2"
+  },
+  "befund": "Feld ohne name/id (input/button) an www/pages/content/matrixprodukt_translation.tpl:44: Renderaufruf in www/pages/matrixprodukt.php::actiontranslation (registrierte Action translation). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer ohne name/id muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04648 auf index.php?module=matrixprodukt&actio",
+  "laufzeit": []
+ },
+ {
+  "id": "F04742",
+  "pfad": "netzwerk",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:22",
+   "www/pages/netzwerk.php:60"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=netzwerk&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/text) an www/pages/content/netzwerk.tpl:22: Renderaufruf in www/pages/netzwerk.php::netzwerklist (registrierte Action list). Formularziele: netzwerk/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04742 auf index.php?module=netzwerk&action=list: vorhanden, sichtbar, aktivierbar; Even",
+  "laufzeit": []
+ },
+ {
+  "id": "F04743",
+  "pfad": "netzwerk",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:22",
+   "www/pages/netzwerk.php:60"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=netzwerk&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/text) an www/pages/content/netzwerk.tpl:22: Renderaufruf in www/pages/netzwerk.php::netzwerklist (registrierte Action list). Formularziele: netzwerk/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04743 auf index.php?module=netzwerk&action=list: vorhanden, sichtbar, aktivierbar; Even",
+  "laufzeit": []
+ },
+ {
+  "id": "F04744",
+  "pfad": "netzwerk",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:23",
+   "www/pages/netzwerk.php:60"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=netzwerk&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/checkbox) an www/pages/content/netzwerk.tpl:23: Renderaufruf in www/pages/netzwerk.php::netzwerklist (registrierte Action list). Formularziele: netzwerk/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04744 auf index.php?module=netzwerk&action=list: vorhanden, sichtbar, aktivierbar; ",
+  "laufzeit": []
+ },
+ {
+  "id": "F04745",
+  "pfad": "netzwerk",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:25",
+   "www/pages/netzwerk.php:60"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=netzwerk&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/text) an www/pages/content/netzwerk.tpl:25: Renderaufruf in www/pages/netzwerk.php::netzwerklist (registrierte Action list). Formularziele: netzwerk/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04745 auf index.php?module=netzwerk&action=list: vorhanden, sichtbar, aktivierbar; Even",
+  "laufzeit": []
+ },
+ {
+  "id": "F04746",
+  "pfad": "netzwerk",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:25",
+   "www/pages/netzwerk.php:60"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=netzwerk&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/text) an www/pages/content/netzwerk.tpl:25: Renderaufruf in www/pages/netzwerk.php::netzwerklist (registrierte Action list). Formularziele: netzwerk/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04746 auf index.php?module=netzwerk&action=list: vorhanden, sichtbar, aktivierbar; Even",
+  "laufzeit": []
+ },
+ {
+  "id": "F04747",
+  "pfad": "netzwerk",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:26",
+   "www/pages/netzwerk.php:60"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=netzwerk&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/checkbox) an www/pages/content/netzwerk.tpl:26: Renderaufruf in www/pages/netzwerk.php::netzwerklist (registrierte Action list). Formularziele: netzwerk/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04747 auf index.php?module=netzwerk&action=list: vorhanden, sichtbar, aktivierbar; ",
+  "laufzeit": []
+ },
+ {
+  "id": "F04748",
+  "pfad": "netzwerk",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:28",
+   "www/pages/netzwerk.php:60"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=netzwerk&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/text) an www/pages/content/netzwerk.tpl:28: Renderaufruf in www/pages/netzwerk.php::netzwerklist (registrierte Action list). Formularziele: netzwerk/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04748 auf index.php?module=netzwerk&action=list: vorhanden, sichtbar, aktivierbar; Even",
+  "laufzeit": []
+ },
+ {
+  "id": "F04749",
+  "pfad": "netzwerk",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:28",
+   "www/pages/netzwerk.php:60"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=netzwerk&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/text) an www/pages/content/netzwerk.tpl:28: Renderaufruf in www/pages/netzwerk.php::netzwerklist (registrierte Action list). Formularziele: netzwerk/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04749 auf index.php?module=netzwerk&action=list: vorhanden, sichtbar, aktivierbar; Even",
+  "laufzeit": []
+ },
+ {
+  "id": "F04750",
+  "pfad": "netzwerk",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:29",
+   "www/pages/netzwerk.php:60"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=netzwerk&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/checkbox) an www/pages/content/netzwerk.tpl:29: Renderaufruf in www/pages/netzwerk.php::netzwerklist (registrierte Action list). Formularziele: netzwerk/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04750 auf index.php?module=netzwerk&action=list: vorhanden, sichtbar, aktivierbar; ",
+  "laufzeit": []
+ },
+ {
+  "id": "F04751",
+  "pfad": "netzwerk",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:31",
+   "www/pages/netzwerk.php:60"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=netzwerk&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/text) an www/pages/content/netzwerk.tpl:31: Renderaufruf in www/pages/netzwerk.php::netzwerklist (registrierte Action list). Formularziele: netzwerk/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04751 auf index.php?module=netzwerk&action=list: vorhanden, sichtbar, aktivierbar; Even",
+  "laufzeit": []
+ },
+ {
+  "id": "F04752",
+  "pfad": "netzwerk",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:31",
+   "www/pages/netzwerk.php:60"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=netzwerk&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/text) an www/pages/content/netzwerk.tpl:31: Renderaufruf in www/pages/netzwerk.php::netzwerklist (registrierte Action list). Formularziele: netzwerk/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04752 auf index.php?module=netzwerk&action=list: vorhanden, sichtbar, aktivierbar; Even",
+  "laufzeit": []
+ },
+ {
+  "id": "F04753",
+  "pfad": "netzwerk",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:32",
+   "www/pages/netzwerk.php:60"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=netzwerk&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/checkbox) an www/pages/content/netzwerk.tpl:32: Renderaufruf in www/pages/netzwerk.php::netzwerklist (registrierte Action list). Formularziele: netzwerk/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04753 auf index.php?module=netzwerk&action=list: vorhanden, sichtbar, aktivierbar; ",
+  "laufzeit": []
+ },
+ {
+  "id": "F04759",
+  "pfad": "Online-Shops / Marktplätze",
+  "beschriftung": "Daten aus Shop",
+  "schluessel": "data",
+  "typ": "textarea",
+  "belege": [
+   "www/pages/content/onlineshop_appnew.tpl:22",
+   "www/pages/onlineshops.php:798"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=onlineshops&action=appnew&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld data (textarea/textarea) an www/pages/content/onlineshop_appnew.tpl:22: Renderaufruf in www/pages/onlineshops.php::shopexportappnew (registrierte Action appnew). Formularziele: onlineshops/appnew (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer data ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F04759 auf index.php?module=onlineshops&action=appnew&id=1: vorhanden, sic",
+  "laufzeit": []
+ },
+ {
+  "id": "F04761",
+  "pfad": "ungeklaert",
+  "beschriftung": "Firma:*",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/only_version.tpl:27",
+   "www/pages/adresse.php:968",
+   "www/pages/adresse_import.php:39",
+   "www/pages/lager.php:1539",
+   "www/pages/lager.php:1547"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=adresse_import&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld firma (input/text) an www/pages/content/only_version.tpl:27: Renderaufruf in www/pages/adresse.php::adresseabrechnungzeit (registrierte Action abrechnungzeit,abrechnungzeitabgeschlossen,abrechnungzeitdelete), www/pages/adresse_import.php::adresse_importlist (registrierte Action list), www/pages/lager.php::lagerdifferenzen (registrierte Action differenzen). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fu",
+  "laufzeit": []
+ },
+ {
+  "id": "F04762",
+  "pfad": "ungeklaert",
+  "beschriftung": "Anprechpartner",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/only_version.tpl:28",
+   "www/pages/adresse.php:968",
+   "www/pages/adresse_import.php:39",
+   "www/pages/lager.php:1539",
+   "www/pages/lager.php:1547"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=adresse_import&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ansprechpartner (input/text) an www/pages/content/only_version.tpl:28: Renderaufruf in www/pages/adresse.php::adresseabrechnungzeit (registrierte Action abrechnungzeit,abrechnungzeitabgeschlossen,abrechnungzeitdelete), www/pages/adresse_import.php::adresse_importlist (registrierte Action list), www/pages/lager.php::lagerdifferenzen (registrierte Action differenzen). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-",
+  "laufzeit": []
+ },
+ {
+  "id": "F04763",
+  "pfad": "ungeklaert",
+  "beschriftung": "Telefon",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/only_version.tpl:29",
+   "www/pages/adresse.php:968",
+   "www/pages/adresse_import.php:39",
+   "www/pages/lager.php:1539",
+   "www/pages/lager.php:1547"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=adresse_import&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld telefon (input/text) an www/pages/content/only_version.tpl:29: Renderaufruf in www/pages/adresse.php::adresseabrechnungzeit (registrierte Action abrechnungzeit,abrechnungzeitabgeschlossen,abrechnungzeitdelete), www/pages/adresse_import.php::adresse_importlist (registrierte Action list), www/pages/lager.php::lagerdifferenzen (registrierte Action differenzen). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung ",
+  "laufzeit": []
+ },
+ {
+  "id": "F04764",
+  "pfad": "ungeklaert",
+  "beschriftung": "Email",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/only_version.tpl:30",
+   "www/pages/adresse.php:968",
+   "www/pages/adresse_import.php:39",
+   "www/pages/lager.php:1539",
+   "www/pages/lager.php:1547"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=adresse_import&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld email (input/text) an www/pages/content/only_version.tpl:30: Renderaufruf in www/pages/adresse.php::adresseabrechnungzeit (registrierte Action abrechnungzeit,abrechnungzeitabgeschlossen,abrechnungzeitdelete), www/pages/adresse_import.php::adresse_importlist (registrierte Action list), www/pages/lager.php::lagerdifferenzen (registrierte Action differenzen). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fu",
+  "laufzeit": []
+ },
+ {
+  "id": "F04765",
+  "pfad": "ungeklaert",
+  "beschriftung": "Nachricht:*",
+  "schluessel": "",
+  "typ": "textarea",
+  "belege": [
+   "www/pages/content/only_version.tpl:31",
+   "www/pages/adresse.php:968",
+   "www/pages/adresse_import.php:39",
+   "www/pages/lager.php:1539",
+   "www/pages/lager.php:1547"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=adresse_import&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld nachricht (textarea/textarea) an www/pages/content/only_version.tpl:31: Renderaufruf in www/pages/adresse.php::adresseabrechnungzeit (registrierte Action abrechnungzeit,abrechnungzeitabgeschlossen,abrechnungzeitdelete), www/pages/adresse_import.php::adresse_importlist (registrierte Action list), www/pages/lager.php::lagerdifferenzen (registrierte Action differenzen). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component",
+  "laufzeit": []
+ },
+ {
+  "id": "F04766",
+  "pfad": "ungeklaert",
+  "beschriftung": "Teamview Termin",
+  "schluessel": "",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/only_version.tpl:32",
+   "www/pages/adresse.php:968",
+   "www/pages/adresse_import.php:39",
+   "www/pages/lager.php:1539",
+   "www/pages/lager.php:1547"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=adresse_import&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld teamview (input/checkbox) an www/pages/content/only_version.tpl:32: Renderaufruf in www/pages/adresse.php::adresseabrechnungzeit (registrierte Action abrechnungzeit,abrechnungzeitabgeschlossen,abrechnungzeitdelete), www/pages/adresse_import.php::adresse_importlist (registrierte Action list), www/pages/lager.php::lagerdifferenzen (registrierte Action differenzen). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bin",
+  "laufzeit": []
+ },
+ {
+  "id": "F04767",
+  "pfad": "ungeklaert",
+  "beschriftung": "Rückruf",
+  "schluessel": "",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/only_version.tpl:33",
+   "www/pages/adresse.php:968",
+   "www/pages/adresse_import.php:39",
+   "www/pages/lager.php:1539",
+   "www/pages/lager.php:1547"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=adresse_import&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ruf (input/checkbox) an www/pages/content/only_version.tpl:33: Renderaufruf in www/pages/adresse.php::adresseabrechnungzeit (registrierte Action abrechnungzeit,abrechnungzeitabgeschlossen,abrechnungzeitdelete), www/pages/adresse_import.php::adresse_importlist (registrierte Action list), www/pages/lager.php::lagerdifferenzen (registrierte Action differenzen). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung ",
+  "laufzeit": []
+ },
+ {
+  "id": "F04768",
+  "pfad": "ungeklaert",
+  "beschriftung": "Angebot",
+  "schluessel": "",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/only_version.tpl:34",
+   "www/pages/adresse.php:968",
+   "www/pages/adresse_import.php:39",
+   "www/pages/lager.php:1539",
+   "www/pages/lager.php:1547"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=adresse_import&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld angebot (input/checkbox) an www/pages/content/only_version.tpl:34: Renderaufruf in www/pages/adresse.php::adresseabrechnungzeit (registrierte Action abrechnungzeit,abrechnungzeitabgeschlossen,abrechnungzeitdelete), www/pages/adresse_import.php::adresse_importlist (registrierte Action list), www/pages/lager.php::lagerdifferenzen (registrierte Action differenzen). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bind",
+  "laufzeit": []
+ },
+ {
+  "id": "F04883",
+  "pfad": "placetel",
+  "beschriftung": "API-Key",
+  "schluessel": "apikey",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/placetel_einstellungen.tpl:40",
+   "www/pages/placetel.php:160"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=placetel&action=einstellungen",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld apikey (input/text) an www/pages/content/placetel_einstellungen.tpl:40: Renderaufruf in www/pages/placetel.php::placeteleinstellungen (registrierte Action einstellungen). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer apikey muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?mo",
+  "laufzeit": []
+ },
+ {
+  "id": "F04884",
+  "pfad": "placetel",
+  "beschriftung": "Accounts",
+  "schluessel": "accounts",
+  "typ": "textarea",
+  "belege": [
+   "www/pages/content/placetel_einstellungen.tpl:41",
+   "www/pages/placetel.php:160"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=placetel&action=einstellungen",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld accounts (textarea/textarea) an www/pages/content/placetel_einstellungen.tpl:41: Renderaufruf in www/pages/placetel.php::placeteleinstellungen (registrierte Action einstellungen). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer accounts muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ textarea a",
+  "laufzeit": []
+ },
+ {
+  "id": "F04885",
+  "pfad": "placetel",
+  "beschriftung": "Shared Secret",
+  "schluessel": "sharedsecret",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/placetel_einstellungen.tpl:42",
+   "www/pages/placetel.php:160"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=placetel&action=einstellungen",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld sharedsecret (input/text) an www/pages/content/placetel_einstellungen.tpl:42: Renderaufruf in www/pages/placetel.php::placeteleinstellungen (registrierte Action einstellungen). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer sharedsecret muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf ",
+  "laufzeit": []
+ },
+ {
+  "id": "F04886",
+  "pfad": "placetel",
+  "beschriftung": "Telefonnummer",
+  "schluessel": "telefon",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/placetel_list.tpl:41",
+   "www/pages/placetel.php:132"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=placetel&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld telefon (input/text) an www/pages/content/placetel_list.tpl:41: Renderaufruf in www/pages/placetel.php::placetellist (registrierte Action list). Formularziele: placetel/list (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer telefon ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=placetel&action=list vorh",
+  "laufzeit": []
+ },
+ {
+  "id": "F04916",
+  "pfad": "Produktion",
+  "beschriftung": "Status",
+  "schluessel": "status",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/produktion_edit.tpl:44",
+   "www/pages/_gen/produktion.php:40",
+   "www/pages/produktion.php:1241"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=produktion&action=edit&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld status (input/text) an www/pages/content/produktion_edit.tpl:44: Renderaufruf in www/pages/_gen/produktion.php::produktionedit (registrierte Action edit), www/pages/produktion.php::produktion_edit (registrierte Action create,edit,copy). Formularziele: produktion/edit (POST), produktion/create (POST), produktion/edit (POST), produktion/copy (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer status ist noch nicht belegt. Das disabled-At",
+  "laufzeit": []
+ },
+ {
+  "id": "F04927",
+  "pfad": "Produktion",
+  "beschriftung": "Unterseriennummer erfassen",
+  "schluessel": "unterseriennummer_erfassen",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/produktion_edit.tpl:77",
+   "www/pages/_gen/produktion.php:40",
+   "www/pages/produktion.php:1241"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=produktion&action=edit&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld unterseriennummer_erfassen (input/checkbox) an www/pages/content/produktion_edit.tpl:77: Renderaufruf in www/pages/_gen/produktion.php::produktionedit (registrierte Action edit), www/pages/produktion.php::produktion_edit (registrierte Action create,edit,copy). Formularziele: produktion/edit (POST), produktion/create (POST), produktion/edit (POST), produktion/copy (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer unterseriennummer_erf",
+  "laufzeit": []
+ },
+ {
+  "id": "F04935",
+  "pfad": "Produktion",
+  "beschriftung": "",
+  "schluessel": "artikel_planen_menge",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/produktion_edit.tpl:152",
+   "www/pages/_gen/produktion.php:40",
+   "www/pages/produktion.php:1241"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=produktion&action=edit&id=1",
+   "bedienzustand": "Register #tabs-2"
+  },
+  "befund": "Feld artikel_planen_menge (input/text) an www/pages/content/produktion_edit.tpl:152: Renderaufruf in www/pages/_gen/produktion.php::produktionedit (registrierte Action edit), www/pages/produktion.php::produktion_edit (registrierte Action create,edit,copy). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von artikel_planen_menge bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: glei",
+  "laufzeit": []
+ },
+ {
+  "id": "F04938",
+  "pfad": "Produktion",
+  "beschriftung": "Planen",
+  "schluessel": "submit",
+  "typ": "button",
+  "belege": [
+   "www/pages/content/produktion_edit.tpl:206",
+   "www/pages/_gen/produktion.php:40",
+   "www/pages/produktion.php:1241"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=produktion&action=edit&id=1",
+   "bedienzustand": "Register #tabs-2"
+  },
+  "befund": "Feld submit (button/button) an www/pages/content/produktion_edit.tpl:206: Renderaufruf in www/pages/_gen/produktion.php::produktionedit (registrierte Action edit), www/pages/produktion.php::produktion_edit (registrierte Action create,edit,copy). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von submit bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifizierte",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ },
+ {
+  "id": "F04948",
+  "pfad": "Produktion",
+  "beschriftung": "Menge",
+  "schluessel": "menge",
+  "typ": "number",
+  "belege": [
+   "www/pages/content/produktion_edit.tpl:261",
+   "www/pages/_gen/produktion.php:40",
+   "www/pages/produktion.php:1241"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=produktion&action=edit&id=1",
+   "bedienzustand": "Register #tabs-3"
+  },
+  "befund": "Feld menge (input/number) an www/pages/content/produktion_edit.tpl:261: Renderaufruf in www/pages/_gen/produktion.php::produktionedit (registrierte Action edit), www/pages/produktion.php::produktion_edit (registrierte Action create,edit,copy). Formularziele: produktion_position/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer menge ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobacht",
+  "laufzeit": []
+ },
+ {
+  "id": "F05085",
+  "pfad": "Projekte",
+  "beschriftung": "",
+  "schluessel": "auswahl",
+  "typ": "radio",
+  "belege": [
+   "www/pages/content/projekt_create_step1.tpl:15",
+   "www/pages/projekt.php:2609"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=projekt&action=create&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld auswahl (input/radio) an www/pages/content/projekt_create_step1.tpl:15: Renderaufruf in www/pages/projekt.php::projektcreate (registrierte Action create). Formularziele: projekt/create (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer auswahl ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F05085 auf index.php?module=projekt&action=create&id=1: vorhanden, sichtbar, aktiv",
+  "laufzeit": []
+ },
+ {
+  "id": "F05086",
+  "pfad": "Projekte",
+  "beschriftung": "",
+  "schluessel": "auswahl",
+  "typ": "radio",
+  "belege": [
+   "www/pages/content/projekt_create_step1.tpl:16",
+   "www/pages/projekt.php:2609"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=projekt&action=create&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld auswahl (input/radio) an www/pages/content/projekt_create_step1.tpl:16: Renderaufruf in www/pages/projekt.php::projektcreate (registrierte Action create). Formularziele: projekt/create (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer auswahl ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F05086 auf index.php?module=projekt&action=create&id=1: vorhanden, sichtbar, aktiv",
+  "laufzeit": []
+ },
+ {
+  "id": "F05145",
+  "pfad": "Projekte",
+  "beschriftung": "Kunde",
+  "schluessel": "kunde",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/projekt_uebersicht.tpl:43",
+   "www/pages/projekt.php:1896",
+   "www/pages/projekt.php:1903",
+   "www/pages/projekt.php:1905",
+   "www/pages/projekt.php:1932",
+   "www/pages/projekt.php:1933"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=projekt&action=uebersicht&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Die Spalte projekt.kunde existiert und der Handler berechnet eine numerische ID aus dem Autocomplete-Text. Allerdings uebergibt FormUpdateDatabase zunaechst den unveraenderten Secure->POST-Wert an die numerische Spalte; erst anschliessend schreibt ein explizites UPDATE die aufgeloeste ID. Ob der generische erste Schreibschritt bei den tatsaechlichen DB-/SQL-Mode-Einstellungen bis zum korrigierenden UPDATE durchlaeuft, ist mit der Schema-Pruefung allein nicht belegt. Zusatzlauf: Exakte Quell-ID j",
+  "laufzeit": []
+ },
+ {
+  "id": "F05146",
+  "pfad": "Projekte",
+  "beschriftung": "Verantwortlicher",
+  "schluessel": "verantwortlicher",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/projekt_uebersicht.tpl:49",
+   "www/pages/projekt.php:1896",
+   "www/pages/projekt.php:1903",
+   "www/pages/projekt.php:1905",
+   "www/pages/projekt.php:1932",
+   "www/pages/projekt.php:1933"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=projekt&action=uebersicht&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Die Spalte projekt.verantwortlicher existiert und der Handler berechnet eine numerische ID aus dem Autocomplete-Text. Allerdings uebergibt FormUpdateDatabase zunaechst den unveraenderten Secure->POST-Wert an die numerische Spalte; erst anschliessend schreibt ein explizites UPDATE die aufgeloeste ID. Ob der generische erste Schreibschritt bei den tatsaechlichen DB-/SQL-Mode-Einstellungen bis zum korrigierenden UPDATE durchlaeuft, ist mit der Schema-Pruefung allein nicht belegt. Zusatzlauf: Exakte",
+  "laufzeit": []
+ }
+]

@@ -1,0 +1,872 @@
+[
+ {
+  "id": "F01601",
+  "pfad": "Angebot",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/angebotuebersicht.tpl:52",
+   "www/pages/angebot.php:2181"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=angebot&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld auswahlalle (input/checkbox) an www/pages/content/angebotuebersicht.tpl:52: Renderaufruf in www/pages/angebot.php::angebotlist (registrierte Action list,pdf). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von auswahlalle bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ checkbox auf index.php?module=angebot&action=list vorhanden",
+  "laufzeit": []
+ },
+ {
+  "id": "F01602",
+  "pfad": "Angebot",
+  "beschriftung": "",
+  "schluessel": "sel_aktion",
+  "typ": "select",
+  "belege": [
+   "www/pages/content/angebotuebersicht.tpl:53",
+   "www/pages/angebot.php:2181"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=angebot&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld sel_aktion (select/select) an www/pages/content/angebotuebersicht.tpl:53: Renderaufruf in www/pages/angebot.php::angebotlist (registrierte Action list,pdf). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von sel_aktion bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ select auf index.php?module=angebot&action=list vorhanden; die",
+  "laufzeit": []
+ },
+ {
+  "id": "F01603",
+  "pfad": "Angebot",
+  "beschriftung": "",
+  "schluessel": "seldrucker",
+  "typ": "select",
+  "belege": [
+   "www/pages/content/angebotuebersicht.tpl:63",
+   "www/pages/angebot.php:2181"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=angebot&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld seldrucker (select/select) an www/pages/content/angebotuebersicht.tpl:63: Renderaufruf in www/pages/angebot.php::angebotlist (registrierte Action list,pdf). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von seldrucker bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ select auf index.php?module=angebot&action=list vorhanden; die",
+  "laufzeit": []
+ },
+ {
+  "id": "F01604",
+  "pfad": "Angebot",
+  "beschriftung": "ausführen",
+  "schluessel": "ausfuehren",
+  "typ": "submit",
+  "belege": [
+   "www/pages/content/angebotuebersicht.tpl:63",
+   "www/pages/angebot.php:2181"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=angebot&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ausfuehren (input/submit) an www/pages/content/angebotuebersicht.tpl:63: Renderaufruf in www/pages/angebot.php::angebotlist (registrierte Action list,pdf). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von ausfuehren bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ submit auf index.php?module=angebot&action=list vorhanden; die ",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ },
+ {
+  "id": "F01656",
+  "pfad": "Einstellungen › {|API-Account|}",
+  "beschriftung": "Aktiv",
+  "schluessel": "aktiv",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:27",
+   "www/pages/api_account.php:298"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=api_account&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog geöffnet"
+  },
+  "befund": "Feld aktiv (input/checkbox) an www/pages/content/api_account_list.tpl:27: Renderaufruf in www/pages/api_account.php::api_accountlist (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer aktiv muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ checkbox auf index.php?module=api_acc",
+  "laufzeit": []
+ },
+ {
+  "id": "F01657",
+  "pfad": "Einstellungen › {|API-Account|}",
+  "beschriftung": "Bezeichnung",
+  "schluessel": "bezeichnung",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:31",
+   "www/pages/api_account.php:298"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=api_account&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog geöffnet"
+  },
+  "befund": "Feld bezeichnung (input/text) an www/pages/content/api_account_list.tpl:31: Renderaufruf in www/pages/api_account.php::api_accountlist (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer bezeichnung muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=api",
+  "laufzeit": []
+ },
+ {
+  "id": "F01658",
+  "pfad": "Einstellungen › {|API-Account|}",
+  "beschriftung": "Projekt",
+  "schluessel": "projekt",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:35",
+   "www/pages/api_account.php:298"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=api_account&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog geöffnet"
+  },
+  "befund": "Feld projekt (input/text) an www/pages/content/api_account_list.tpl:35: Renderaufruf in www/pages/api_account.php::api_accountlist (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer projekt muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=api_account",
+  "laufzeit": []
+ },
+ {
+  "id": "F01659",
+  "pfad": "Einstellungen › {|API-Account|}",
+  "beschriftung": "App Name / Benutzername",
+  "schluessel": "remotedomain",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:39",
+   "www/pages/api_account.php:298"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=api_account&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog geöffnet"
+  },
+  "befund": "Feld remotedomain (input/text) an www/pages/content/api_account_list.tpl:39: Renderaufruf in www/pages/api_account.php::api_accountlist (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer remotedomain muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=a",
+  "laufzeit": []
+ },
+ {
+  "id": "F01660",
+  "pfad": "Einstellungen › {|API-Account|}",
+  "beschriftung": "Initkey / Passwort",
+  "schluessel": "initkey",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:43",
+   "www/pages/api_account.php:298"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=api_account&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog geöffnet"
+  },
+  "befund": "Feld initkey (input/text) an www/pages/content/api_account_list.tpl:43: Renderaufruf in www/pages/api_account.php::api_accountlist (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer initkey muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=api_account",
+  "laufzeit": []
+ },
+ {
+  "id": "F01661",
+  "pfad": "Einstellungen › {|API-Account|}",
+  "beschriftung": "Event URL",
+  "schluessel": "event_url",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:51",
+   "www/pages/api_account.php:298"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=api_account&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog geöffnet"
+  },
+  "befund": "Feld event_url (input/text) an www/pages/content/api_account_list.tpl:51: Renderaufruf in www/pages/api_account.php::api_accountlist (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer event_url muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=api_acc",
+  "laufzeit": []
+ },
+ {
+  "id": "F01662",
+  "pfad": "Einstellungen › {|API-Account|}",
+  "beschriftung": "Warteschlangename Bezeichnung",
+  "schluessel": "importwarteschlange_name",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:55",
+   "www/pages/api_account.php:298"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=api_account&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog geöffnet"
+  },
+  "befund": "Feld importwarteschlange_name (input/text) an www/pages/content/api_account_list.tpl:55: Renderaufruf in www/pages/api_account.php::api_accountlist (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer importwarteschlange_name muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ tex",
+  "laufzeit": []
+ },
+ {
+  "id": "F01663",
+  "pfad": "Einstellungen › {|API-Account|}",
+  "beschriftung": "Import Warteschlange",
+  "schluessel": "importwarteschlange",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:59",
+   "www/pages/api_account.php:298"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=api_account&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog geöffnet"
+  },
+  "befund": "Feld importwarteschlange (input/checkbox) an www/pages/content/api_account_list.tpl:59: Renderaufruf in www/pages/api_account.php::api_accountlist (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer importwarteschlange muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ checkbox ",
+  "laufzeit": []
+ },
+ {
+  "id": "F01664",
+  "pfad": "Einstellungen › {|API-Account|}",
+  "beschriftung": "UTF8 Clean",
+  "schluessel": "cleanutf8",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:63",
+   "www/pages/api_account.php:298"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=api_account&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog geöffnet"
+  },
+  "befund": "Feld cleanutf8 (input/checkbox) an www/pages/content/api_account_list.tpl:63: Renderaufruf in www/pages/api_account.php::api_accountlist (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer cleanutf8 muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ checkbox auf index.php?module",
+  "laufzeit": []
+ },
+ {
+  "id": "F01665",
+  "pfad": "Einstellungen › {|API-Account|}",
+  "beschriftung": "Ohne HTML Umwandlung",
+  "schluessel": "ishtmltransformation",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:67",
+   "www/pages/api_account.php:298"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=api_account&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog geöffnet"
+  },
+  "befund": "Feld ishtmltransformation (input/checkbox) an www/pages/content/api_account_list.tpl:67: Renderaufruf in www/pages/api_account.php::api_accountlist (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer ishtmltransformation muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ checkbo",
+  "laufzeit": []
+ },
+ {
+  "id": "F01666",
+  "pfad": "appstore",
+  "beschriftung": "Search by name or category (e.g. Accounting, Marketing)",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/appstore.tpl:12",
+   "www/pages/appstore.php:3372",
+   "www/pages/appstore.php:3815"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=appstore&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld appstore-search (input/text) an www/pages/content/appstore.tpl:12: Renderaufruf in www/pages/appstore.php::appstorelist (registrierte Action list), www/pages/appstore.php::displayappdetailpage (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer appstore-search muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnam",
+  "laufzeit": []
+ },
+ {
+  "id": "F01679",
+  "pfad": "Artikel",
+  "beschriftung": "✚ Neue Übersetzung",
+  "schluessel": "neueeigenschaftuebersetzung",
+  "typ": "button",
+  "belege": [
+   "www/pages/content/artikel_artikeleigenschaften.tpl:26",
+   "www/pages/artikel.php:2467"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=eigenschaften&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld neueeigenschaftuebersetzung (input/button) an www/pages/content/artikel_artikeleigenschaften.tpl:26: Renderaufruf in www/pages/artikel.php::artikeleigenschaften (registrierte Action eigenschaften). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer neueeigenschaftuebersetzung muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F01679 auf inde",
+  "laufzeit": [
+   "Der Browser startete synchron beim Auslösen den Request an artikel/eigenschaften. Der Interaktionstest fing den Request vor der Serververarbeitung ab."
+  ]
+ },
+ {
+  "id": "F01701",
+  "pfad": "Artikel",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/artikel_baum.tpl:17",
+   "www/pages/artikel.php:8938"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=baum&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld search (input/text) an www/pages/content/artikel_baum.tpl:17: Renderaufruf in www/pages/artikel.php::artikelbaum (registrierte Action baum). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer search muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F01701 auf index.php?module=artikel&action=baum&id=1: vorhanden, sichtbar, aktivierbar; Event",
+  "laufzeit": []
+ },
+ {
+  "id": "F01735",
+  "pfad": "Artikel",
+  "beschriftung": "Menge",
+  "schluessel": "menge",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/artikel_etiketten.tpl:29",
+   "www/pages/artikel.php:8006"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=etiketten&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld menge (input/text) an www/pages/content/artikel_etiketten.tpl:29: Renderaufruf in www/pages/artikel.php::artikeletiketten (registrierte Action etiketten). Formularziele: artikel/etiketten (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer menge ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F01735 auf index.php?module=artikel&action=etiketten&id=1: vorhanden, sichtbar, a",
+  "laufzeit": []
+ },
+ {
+  "id": "F01737",
+  "pfad": "Artikel",
+  "beschriftung": "Etikett",
+  "schluessel": "etikettenauswahl",
+  "typ": "select",
+  "belege": [
+   "www/pages/content/artikel_etiketten.tpl:32",
+   "www/pages/artikel.php:8006"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=etiketten&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld etikettenauswahl (select/select) an www/pages/content/artikel_etiketten.tpl:32: Renderaufruf in www/pages/artikel.php::artikeletiketten (registrierte Action etiketten). Formularziele: artikel/etiketten (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer etikettenauswahl ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F01737 auf index.php?module=artikel&action=etiketten&id=",
+  "laufzeit": []
+ },
+ {
+  "id": "F01738",
+  "pfad": "Artikel",
+  "beschriftung": "Drucker",
+  "schluessel": "etikettendrucker",
+  "typ": "select",
+  "belege": [
+   "www/pages/content/artikel_etiketten.tpl:33",
+   "www/pages/artikel.php:8006"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=etiketten&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld etikettendrucker (select/select) an www/pages/content/artikel_etiketten.tpl:33: Renderaufruf in www/pages/artikel.php::artikeletiketten (registrierte Action etiketten). Formularziele: artikel/etiketten (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer etikettendrucker ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F01738 auf index.php?module=artikel&action=etiketten&id=",
+  "laufzeit": []
+ },
+ {
+  "id": "F01739",
+  "pfad": "Artikel",
+  "beschriftung": "Etikett Auto-Druck",
+  "schluessel": "etikettautodruck",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/artikel_etiketten.tpl:47",
+   "www/pages/artikel.php:8006"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=etiketten&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld etikettautodruck (input/checkbox) an www/pages/content/artikel_etiketten.tpl:47: Renderaufruf in www/pages/artikel.php::artikeletiketten (registrierte Action etiketten). Formularziele: artikel/etiketten (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer etikettautodruck ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F01739 auf index.php?module=artikel&action=etiketten&id",
+  "laufzeit": []
+ },
+ {
+  "id": "F01855",
+  "pfad": "artikelbaum",
+  "beschriftung": "",
+  "schluessel": "bezeichnung",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/artikelbaum_detail.tpl:12",
+   "www/pages/artikelbaum.php:194"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikelbaum&action=detail&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld bezeichnung (input/text) an www/pages/content/artikelbaum_detail.tpl:12: Renderaufruf in www/pages/artikelbaum.php::artikelbaumdetail (registrierte Action detail). Formularziele: artikelbaum/detail (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer bezeichnung ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F01855 auf index.php?module=artikelbaum&action=detail&id=1: vorha",
+  "laufzeit": []
+ },
+ {
+  "id": "F01858",
+  "pfad": "artikelbaum",
+  "beschriftung": "löschen",
+  "schluessel": "",
+  "typ": "button",
+  "belege": [
+   "www/pages/content/artikelbaum_detail.tpl:14",
+   "www/pages/artikelbaum.php:194"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikelbaum&action=detail&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/button) an www/pages/content/artikelbaum_detail.tpl:14: Renderaufruf in www/pages/artikelbaum.php::artikelbaumdetail (registrierte Action detail). Formularziele: artikelbaum/detail (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F01858 auf index.php?module=artikelbaum&action=detail&id=1: v",
+  "laufzeit": []
+ },
+ {
+  "id": "F01859",
+  "pfad": "artikelbaum",
+  "beschriftung": "Name",
+  "schluessel": "bezeichnungunterkategorie",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/artikelbaum_detail.tpl:33",
+   "www/pages/artikelbaum.php:194"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikelbaum&action=detail&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld bezeichnungunterkategorie (input/text) an www/pages/content/artikelbaum_detail.tpl:33: Renderaufruf in www/pages/artikelbaum.php::artikelbaumdetail (registrierte Action detail). Formularziele: artikelbaum/detail (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer bezeichnungunterkategorie ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F01859 auf index.php?module=artikelba",
+  "laufzeit": []
+ },
+ {
+  "id": "F01862",
+  "pfad": "artikelbaum",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/artikelbaum_list.tpl:15",
+   "www/pages/artikelbaum.php:175"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikelbaum&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld search (input/text) an www/pages/content/artikelbaum_list.tpl:15: Renderaufruf in www/pages/artikelbaum.php::artikelbaumlist (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer search muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=artikelbaum&a",
+  "laufzeit": []
+ },
+ {
+  "id": "F01951",
+  "pfad": "Artikel (beobachteter Aufruf)",
+  "beschriftung": "Einkaufspreise",
+  "schluessel": "editeinkaufspreise",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:51",
+   "www/pages/adresse.php:6191",
+   "www/pages/artikel.php:5215",
+   "www/pages/artikel.php:7109",
+   "www/pages/content/artikeluebersicht.tpl:115"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Eintrag kopieren"
+  },
+  "befund": "Feld editeinkaufspreise (input/checkbox) an www/pages/content/artikeluebersicht.tpl:51: Renderaufruf in www/pages/adresse.php::adresseartikel (registrierte Action upartikel,downartikel), www/pages/artikel.php::artikelcopyedit (registrierte Action copyedit), www/pages/artikel.php::artikellist (registrierte Action list). Direkte AJAX-Zuordnung gefunden: artikel/copysave als POST:editeinkaufspreise, aber keine vollstaendige exakte Request-/Verbraucherkette belegt. Ein fehlender Regex-Treffer wird n",
+  "laufzeit": []
+ },
+ {
+  "id": "F01952",
+  "pfad": "Artikel (beobachteter Aufruf)",
+  "beschriftung": "Verkaufspreise",
+  "schluessel": "editverkaufspreise",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:55",
+   "www/pages/adresse.php:6191",
+   "www/pages/artikel.php:5215",
+   "www/pages/artikel.php:7109",
+   "www/pages/content/artikeluebersicht.tpl:116"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Eintrag kopieren"
+  },
+  "befund": "Feld editverkaufspreise (input/checkbox) an www/pages/content/artikeluebersicht.tpl:55: Renderaufruf in www/pages/adresse.php::adresseartikel (registrierte Action upartikel,downartikel), www/pages/artikel.php::artikelcopyedit (registrierte Action copyedit), www/pages/artikel.php::artikellist (registrierte Action list). Direkte AJAX-Zuordnung gefunden: artikel/copysave als POST:editverkaufspreise, aber keine vollstaendige exakte Request-/Verbraucherkette belegt. Ein fehlender Regex-Treffer wird n",
+  "laufzeit": []
+ },
+ {
+  "id": "F01953",
+  "pfad": "Artikel (beobachteter Aufruf)",
+  "beschriftung": "Dateien",
+  "schluessel": "editdateien",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:59",
+   "www/pages/adresse.php:6191",
+   "www/pages/artikel.php:5215",
+   "www/pages/artikel.php:7109",
+   "www/pages/content/artikeluebersicht.tpl:117"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Eintrag kopieren"
+  },
+  "befund": "Feld editdateien (input/checkbox) an www/pages/content/artikeluebersicht.tpl:59: Renderaufruf in www/pages/adresse.php::adresseartikel (registrierte Action upartikel,downartikel), www/pages/artikel.php::artikelcopyedit (registrierte Action copyedit), www/pages/artikel.php::artikellist (registrierte Action list). Direkte AJAX-Zuordnung gefunden: artikel/copysave als POST:editdateien, aber keine vollstaendige exakte Request-/Verbraucherkette belegt. Ein fehlender Regex-Treffer wird nicht als Inval",
+  "laufzeit": []
+ },
+ {
+  "id": "F01954",
+  "pfad": "Artikel (beobachteter Aufruf)",
+  "beschriftung": "Eigenschaften",
+  "schluessel": "editeigenschaften",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:63",
+   "www/pages/adresse.php:6191",
+   "www/pages/artikel.php:5215",
+   "www/pages/artikel.php:7109",
+   "www/pages/content/artikeluebersicht.tpl:118"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Eintrag kopieren"
+  },
+  "befund": "Feld editeigenschaften (input/checkbox) an www/pages/content/artikeluebersicht.tpl:63: Renderaufruf in www/pages/adresse.php::adresseartikel (registrierte Action upartikel,downartikel), www/pages/artikel.php::artikelcopyedit (registrierte Action copyedit), www/pages/artikel.php::artikellist (registrierte Action list). Direkte AJAX-Zuordnung gefunden: artikel/copysave als POST:editeigenschaften, aber keine vollstaendige exakte Request-/Verbraucherkette belegt. Ein fehlender Regex-Treffer wird nic",
+  "laufzeit": []
+ },
+ {
+  "id": "F01955",
+  "pfad": "Artikel (beobachteter Aufruf)",
+  "beschriftung": "Arbeitsanweisungen",
+  "schluessel": "editanweisungen",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:67",
+   "www/pages/adresse.php:6191",
+   "www/pages/artikel.php:5215",
+   "www/pages/artikel.php:7109",
+   "www/pages/content/artikeluebersicht.tpl:119"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Eintrag kopieren"
+  },
+  "befund": "Feld editanweisungen (input/checkbox) an www/pages/content/artikeluebersicht.tpl:67: Renderaufruf in www/pages/adresse.php::adresseartikel (registrierte Action upartikel,downartikel), www/pages/artikel.php::artikelcopyedit (registrierte Action copyedit), www/pages/artikel.php::artikellist (registrierte Action list). Direkte AJAX-Zuordnung gefunden: artikel/copysave als POST:editanweisungen, aber keine vollstaendige exakte Request-/Verbraucherkette belegt. Ein fehlender Regex-Treffer wird nicht a",
+  "laufzeit": []
+ },
+ {
+  "id": "F01956",
+  "pfad": "Artikel (beobachteter Aufruf)",
+  "beschriftung": "Stücklisten",
+  "schluessel": "editstuecklisten",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:71",
+   "www/pages/adresse.php:6191",
+   "www/pages/artikel.php:5215",
+   "www/pages/artikel.php:7109",
+   "www/pages/content/artikeluebersicht.tpl:120"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Eintrag kopieren"
+  },
+  "befund": "Feld editstuecklisten (input/checkbox) an www/pages/content/artikeluebersicht.tpl:71: Renderaufruf in www/pages/adresse.php::adresseartikel (registrierte Action upartikel,downartikel), www/pages/artikel.php::artikelcopyedit (registrierte Action copyedit), www/pages/artikel.php::artikellist (registrierte Action list). Direkte AJAX-Zuordnung gefunden: artikel/copysave als POST:editstuecklisten, aber keine vollstaendige exakte Request-/Verbraucherkette belegt. Ein fehlender Regex-Treffer wird nicht",
+  "laufzeit": []
+ },
+ {
+  "id": "F01957",
+  "pfad": "Artikel (beobachteter Aufruf)",
+  "beschriftung": "Freifelder Übersetzung",
+  "schluessel": "editfreifelderuebersetzung",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:75",
+   "www/pages/adresse.php:6191",
+   "www/pages/artikel.php:5215",
+   "www/pages/artikel.php:7109",
+   "www/pages/content/artikeluebersicht.tpl:121"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=artikel&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Eintrag kopieren"
+  },
+  "befund": "Feld editfreifelderuebersetzung (input/checkbox) an www/pages/content/artikeluebersicht.tpl:75: Renderaufruf in www/pages/adresse.php::adresseartikel (registrierte Action upartikel,downartikel), www/pages/artikel.php::artikelcopyedit (registrierte Action copyedit), www/pages/artikel.php::artikellist (registrierte Action list). Direkte AJAX-Zuordnung gefunden: artikel/copysave als POST:editfreifelderuebersetzung, aber keine vollstaendige exakte Request-/Verbraucherkette belegt. Ein fehlender Rege",
+  "laufzeit": []
+ },
+ {
+  "id": "F01966",
+  "pfad": "Aufgaben (Modulzuordnung aus Dateiname)",
+  "beschriftung": "Aufgabe",
+  "schluessel": "e_aufgabe",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:16",
+   "www/pages/content/aufgaben_popup.tpl:407",
+   "www/pages/aufgaben.php:486",
+   "www/pages/aufgaben.php:2057"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=aufgaben&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Bearbeiten"
+  },
+  "befund": "Die Feldverdrahtung fuehrt zu aufgaben/edit mit cmd=save und Requestkey aufgabe. Der passende case-Zweig ist vorhanden, aber eine vollstaendige fachliche Wertverwendung im selben Command ist nicht belegt; ein gleichnamiger Leser eines anderen Commands wurde ausdruecklich verworfen. Delegation, transformierte Variablen oder reine Steuerparameter bleiben moeglich. Exakter DOM-Quell-ID-Anker F01966 auf index.php?module=aufgaben&action=list: vorhanden, aktuell verborgen, aktivierbar; Events=focus,cl",
+  "laufzeit": []
+ },
+ {
+  "id": "F01969",
+  "pfad": "Aufgaben (Modulzuordnung aus Dateiname)",
+  "beschriftung": "Ansprechpartner",
+  "schluessel": "e_ansprechpartner",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:28",
+   "www/pages/aufgaben.php:1379",
+   "www/pages/kalender.php:527",
+   "www/pages/welcome.php:884",
+   "www/pages/welcome.php:1488",
+   "www/pages/content/aufgaben_popup.tpl:410"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=aufgaben&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Bearbeiten"
+  },
+  "befund": "Feld e_ansprechpartner (input/text) an www/pages/content/aufgaben_popup.tpl:28: Renderaufruf in www/pages/aufgaben.php::aufgabenlist (registrierte Action list), www/pages/kalender.php::kalenderlist (registrierte Action list), www/pages/welcome.php::welcomestartdesktop (registrierte Action list,start). Direkte AJAX-Zuordnung gefunden: aufgaben/edit als POST:ansprechpartner, aber keine vollstaendige exakte Request-/Verbraucherkette belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewert",
+  "laufzeit": []
+ },
+ {
+  "id": "F01973",
+  "pfad": "Aufgaben (Modulzuordnung aus Dateiname)",
+  "beschriftung": "Status",
+  "schluessel": "e_status",
+  "typ": "select",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:51",
+   "www/pages/content/aufgaben_popup.tpl:429",
+   "www/pages/aufgaben.php:486",
+   "www/pages/aufgaben.php:2057"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=aufgaben&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Bearbeiten"
+  },
+  "befund": "Die Feldverdrahtung fuehrt zu aufgaben/edit mit cmd=save und Requestkey status. Der passende case-Zweig ist vorhanden, aber eine vollstaendige fachliche Wertverwendung im selben Command ist nicht belegt; ein gleichnamiger Leser eines anderen Commands wurde ausdruecklich verworfen. Delegation, transformierte Variablen oder reine Steuerparameter bleiben moeglich. Exakter DOM-Quell-ID-Anker F01973 auf index.php?module=aufgaben&action=list: vorhanden, aktuell verborgen, aktivierbar; Events=change,cl",
+  "laufzeit": []
+ },
+ {
+  "id": "F01974",
+  "pfad": "Aufgaben (Modulzuordnung aus Dateiname)",
+  "beschriftung": "Prio",
+  "schluessel": "e_prio",
+  "typ": "select",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:61",
+   "www/pages/content/aufgaben_popup.tpl:414",
+   "www/pages/aufgaben.php:486",
+   "www/pages/aufgaben.php:2057"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=aufgaben&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Bearbeiten"
+  },
+  "befund": "Die Feldverdrahtung fuehrt zu aufgaben/edit mit cmd=save und Requestkey prio. Der passende case-Zweig ist vorhanden, aber eine vollstaendige fachliche Wertverwendung im selben Command ist nicht belegt; ein gleichnamiger Leser eines anderen Commands wurde ausdruecklich verworfen. Delegation, transformierte Variablen oder reine Steuerparameter bleiben moeglich. Exakter DOM-Quell-ID-Anker F01974 auf index.php?module=aufgaben&action=list: vorhanden, aktuell verborgen, aktivierbar; Events=click. Dies",
+  "laufzeit": []
+ },
+ {
+  "id": "F01975",
+  "pfad": "Aufgaben (Modulzuordnung aus Dateiname)",
+  "beschriftung": "Geplante Dauer in h",
+  "schluessel": "e_dauer",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:68",
+   "www/pages/content/aufgaben_popup.tpl:415",
+   "www/pages/aufgaben.php:486",
+   "www/pages/aufgaben.php:2057"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=aufgaben&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Bearbeiten"
+  },
+  "befund": "Die Feldverdrahtung fuehrt zu aufgaben/edit mit cmd=save und Requestkey dauer. Der passende case-Zweig ist vorhanden, aber eine vollstaendige fachliche Wertverwendung im selben Command ist nicht belegt; ein gleichnamiger Leser eines anderen Commands wurde ausdruecklich verworfen. Delegation, transformierte Variablen oder reine Steuerparameter bleiben moeglich. Exakter DOM-Quell-ID-Anker F01975 auf index.php?module=aufgaben&action=list: vorhanden, aktuell verborgen, aktivierbar; Events=click. Die",
+  "laufzeit": []
+ },
+ {
+  "id": "F01978",
+  "pfad": "Aufgaben (Modulzuordnung aus Dateiname)",
+  "beschriftung": "Regelmäßig (Intervall)",
+  "schluessel": "e_intervall",
+  "typ": "select",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:79",
+   "www/pages/aufgaben.php:1379",
+   "www/pages/kalender.php:527",
+   "www/pages/welcome.php:884",
+   "www/pages/welcome.php:1488",
+   "www/pages/content/aufgaben_popup.tpl:418"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=aufgaben&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Bearbeiten"
+  },
+  "befund": "Feld e_intervall (select/select) an www/pages/content/aufgaben_popup.tpl:79: Renderaufruf in www/pages/aufgaben.php::aufgabenlist (registrierte Action list), www/pages/kalender.php::kalenderlist (registrierte Action list), www/pages/welcome.php::welcomestartdesktop (registrierte Action list,start). Direkte AJAX-Zuordnung gefunden: aufgaben/edit als POST:intervall, aber keine vollstaendige exakte Request-/Verbraucherkette belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-",
+  "laufzeit": []
+ },
+ {
+  "id": "F01979",
+  "pfad": "Aufgaben (Modulzuordnung aus Dateiname)",
+  "beschriftung": "Zeiterfassung Pflicht",
+  "schluessel": "e_pflicht",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:88",
+   "www/pages/content/aufgaben_popup.tpl:419",
+   "www/pages/aufgaben.php:486",
+   "www/pages/aufgaben.php:2057"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=aufgaben&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Bearbeiten"
+  },
+  "befund": "Die Feldverdrahtung fuehrt zu aufgaben/edit mit cmd=save und Requestkey pflicht. Der passende case-Zweig ist vorhanden, aber eine vollstaendige fachliche Wertverwendung im selben Command ist nicht belegt; ein gleichnamiger Leser eines anderen Commands wurde ausdruecklich verworfen. Delegation, transformierte Variablen oder reine Steuerparameter bleiben moeglich. Exakter DOM-Quell-ID-Anker F01979 auf index.php?module=aufgaben&action=list: vorhanden, aktuell verborgen, aktivierbar; Events=click. D",
+  "laufzeit": []
+ },
+ {
+  "id": "F01980",
+  "pfad": "Aufgaben (Modulzuordnung aus Dateiname)",
+  "beschriftung": "Zeit wird abgerechnet",
+  "schluessel": "e_abgerechnet",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:90",
+   "www/pages/content/aufgaben_popup.tpl:420",
+   "www/pages/aufgaben.php:486",
+   "www/pages/aufgaben.php:2057"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=aufgaben&action=list",
+   "bedienzustand": "Seitenaufruf › Dialog Bearbeiten"
+  },
+  "befund": "Die Feldverdrahtung fuehrt zu aufgaben/edit mit cmd=save und Requestkey abgerechnet. Der passende case-Zweig ist vorhanden, aber eine vollstaendige fachliche Wertverwendung im selben Command ist nicht belegt; ein gleichnamiger Leser eines anderen Commands wurde ausdruecklich verworfen. Delegation, transformierte Variablen oder reine Steuerparameter bleiben moeglich. Exakter DOM-Quell-ID-Anker F01980 auf index.php?module=aufgaben&action=list: vorhanden, aktuell verborgen, aktivierbar; Events=clic",
+  "laufzeit": []
+ },
+ {
+  "id": "F02024",
+  "pfad": "Auftrag",
+  "beschriftung": "Menge",
+  "schluessel": "menge",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/auftrag_ean.tpl:6",
+   "www/pages/auftrag.php:1252"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=auftrag&action=ean&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld menge (input/text) an www/pages/content/auftrag_ean.tpl:6: Renderaufruf in www/pages/auftrag.php::auftragean (registrierte Action ean). Formularziele: auftrag/ean (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer menge ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=auftrag&action=positionen vorhanden; d",
+  "laufzeit": []
+ },
+ {
+  "id": "F02025",
+  "pfad": "Auftrag",
+  "beschriftung": "Scannen",
+  "schluessel": "scanner",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/auftrag_ean.tpl:7",
+   "www/pages/auftrag.php:1252"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=auftrag&action=ean&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld scanner (input/text) an www/pages/content/auftrag_ean.tpl:7: Renderaufruf in www/pages/auftrag.php::auftragean (registrierte Action ean). Formularziele: auftrag/ean (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer scanner ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F02025 auf index.php?module=auftrag&action=ean&id=1: vorhanden, sichtbar, aktivierbar; Events=click. D",
+  "laufzeit": []
+ },
+ {
+  "id": "F02026",
+  "pfad": "Auftrag",
+  "beschriftung": "Gleiche Artikel summieren bei nacheinander Eingabe",
+  "schluessel": "sumposition",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/auftrag_ean.tpl:9",
+   "www/pages/auftrag.php:1252"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=auftrag&action=ean&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld sumposition (input/checkbox) an www/pages/content/auftrag_ean.tpl:9: Renderaufruf in www/pages/auftrag.php::auftragean (registrierte Action ean). Formularziele: auftrag/ean (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer sumposition ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F02026 auf index.php?module=auftrag&action=ean&id=1: vorhanden, sichtbar, aktivierbar; Eve",
+  "laufzeit": []
+ },
+ {
+  "id": "F02080",
+  "pfad": "Auftrag",
+  "beschriftung": "Vorkommissionieren",
+  "schluessel": "submit",
+  "typ": "button",
+  "belege": [
+   "www/pages/content/auftrag_versandzentrum.tpl:14",
+   "www/pages/auftrag.php:6866"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=auftrag&action=versandzentrum&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld submit (button/button) an www/pages/content/auftrag_versandzentrum.tpl:14: Renderaufruf in www/pages/auftrag.php::auftragversandzentrum (registrierte Action versandzentrum). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von submit bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F02080 auf index.php?module=auftrag&action=versandzentrum&id=1: vorhanden, sichtbar, aktivi",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ },
+ {
+  "id": "F02081",
+  "pfad": "Auftrag",
+  "beschriftung": "Vorkommissionieren ohne Etiketten",
+  "schluessel": "submit",
+  "typ": "button",
+  "belege": [
+   "www/pages/content/auftrag_versandzentrum.tpl:15",
+   "www/pages/auftrag.php:6866"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=auftrag&action=versandzentrum&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld submit (button/button) an www/pages/content/auftrag_versandzentrum.tpl:15: Renderaufruf in www/pages/auftrag.php::auftragversandzentrum (registrierte Action versandzentrum). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von submit bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F02081 auf index.php?module=auftrag&action=versandzentrum&id=1: vorhanden, sichtbar, aktivi",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ },
+ {
+  "id": "F02082",
+  "pfad": "Auftrag",
+  "beschriftung": "Lieferschein, Rechnung und Lagerbuchung erzeugen",
+  "schluessel": "submit",
+  "typ": "button",
+  "belege": [
+   "www/pages/content/auftrag_versandzentrum.tpl:16",
+   "www/pages/auftrag.php:6866"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=auftrag&action=versandzentrum&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld submit (button/button) an www/pages/content/auftrag_versandzentrum.tpl:16: Renderaufruf in www/pages/auftrag.php::auftragversandzentrum (registrierte Action versandzentrum). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von submit bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F02082 auf index.php?module=auftrag&action=versandzentrum&id=1: vorhanden, sichtbar, aktivi",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ },
+ {
+  "id": "F02087",
+  "pfad": "Auftrag",
+  "beschriftung": "",
+  "schluessel": "",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/auftrag_versandzentrum.tpl:56",
+   "www/pages/auftrag.php:6866"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=auftrag&action=versandzentrum&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld autoalle (input/checkbox) an www/pages/content/auftrag_versandzentrum.tpl:56: Renderaufruf in www/pages/auftrag.php::auftragversandzentrum (registrierte Action versandzentrum). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von autoalle bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F02087 auf index.php?module=auftrag&action=versandzentrum&id=1: vorhanden, sichtbar, a",
+  "laufzeit": []
+ },
+ {
+  "id": "F02089",
+  "pfad": "Auftrag",
+  "beschriftung": "Gewählte Aufträge zurücksetzen",
+  "schluessel": "entfernen",
+  "typ": "submit",
+  "belege": [
+   "www/pages/content/auftrag_versandzentrum.tpl:70",
+   "www/pages/auftrag.php:6866"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=auftrag&action=versandzentrum&id=1",
+   "bedienzustand": "Register #tabs-2"
+  },
+  "befund": "Feld entfernen (input/submit) an www/pages/content/auftrag_versandzentrum.tpl:70: Renderaufruf in www/pages/auftrag.php::auftragversandzentrum (registrierte Action versandzentrum). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von entfernen bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F02089 auf index.php?module=auftrag&action=versandzentrum&id=1: vorhanden, aktuell ver",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ }
+]

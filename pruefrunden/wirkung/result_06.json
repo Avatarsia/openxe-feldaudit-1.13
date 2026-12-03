@@ -1,0 +1,514 @@
+[
+ {
+  "id": "F02803",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST angebot==1 haengt Angebotspositionen per getCSVData('angebot') an den CSV-Download an.",
+  "belege": [
+   "www/pages/content/exportbelegepositionen_export.tpl:20",
+   "www/pages/exportbelegepositionen.php:256",
+   "www/pages/exportbelegepositionen.php:257"
+  ]
+ },
+ {
+  "id": "F02804",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST auftrag==1 haengt Auftragspositionen an den CSV-Export an.",
+  "belege": [
+   "www/pages/content/exportbelegepositionen_export.tpl:23",
+   "www/pages/exportbelegepositionen.php:250"
+  ]
+ },
+ {
+  "id": "F02805",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST rechnung==1 haengt Rechnungspositionen an den CSV-Export an.",
+  "belege": [
+   "www/pages/content/exportbelegepositionen_export.tpl:26",
+   "www/pages/exportbelegepositionen.php:253"
+  ]
+ },
+ {
+  "id": "F02806",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST gutschrift==1 haengt Gutschriftpositionen an den CSV-Export an.",
+  "belege": [
+   "www/pages/content/exportbelegepositionen_export.tpl:29",
+   "www/pages/exportbelegepositionen.php:259",
+   "www/pages/exportbelegepositionen.php:260"
+  ]
+ },
+ {
+  "id": "F02807",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST lieferschein==1 haengt Lieferscheinpositionen an den CSV-Export an.",
+  "belege": [
+   "www/pages/content/exportbelegepositionen_export.tpl:32",
+   "www/pages/exportbelegepositionen.php:262",
+   "www/pages/exportbelegepositionen.php:263"
+  ]
+ },
+ {
+  "id": "F02812",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST rechnung -> $rgchecked -> typen()['do'] steuert, ob Rechnungen in den DATEV-Buchungsstapel exportiert werden.",
+  "belege": [
+   "www/pages/content/exportbuchhaltung_export.tpl:20",
+   "www/pages/exportbuchhaltung.php:179",
+   "www/pages/exportbuchhaltung.php:53",
+   "www/pages/exportbuchhaltung.php:266"
+  ]
+ },
+ {
+  "id": "F02813",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST gutschrift -> $gschecked -> typen() steuert Export der Gutschriften in den Buchungsstapel.",
+  "belege": [
+   "www/pages/content/exportbuchhaltung_export.tpl:24",
+   "www/pages/exportbuchhaltung.php:180",
+   "www/pages/exportbuchhaltung.php:266"
+  ]
+ },
+ {
+  "id": "F02814",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST verbindlichkeit -> $vbchecked -> typen()['do'] steuert Export der Verbindlichkeiten.",
+  "belege": [
+   "www/pages/content/exportbuchhaltung_export.tpl:28",
+   "www/pages/exportbuchhaltung.php:181",
+   "www/pages/exportbuchhaltung.php:98",
+   "www/pages/exportbuchhaltung.php:266"
+  ]
+ },
+ {
+  "id": "F02815",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST lieferantengutschrift -> $lgchecked -> typen() steuert Export der Lieferantengutschriften.",
+  "belege": [
+   "www/pages/content/exportbuchhaltung_export.tpl:32",
+   "www/pages/exportbuchhaltung.php:182",
+   "www/pages/exportbuchhaltung.php:266"
+  ]
+ },
+ {
+  "id": "F02819",
+  "urteil": "BEHALTEN",
+  "begruendung": "diffignore wird an DatevExport::createBuchungsstapelCSV uebergeben und unterdrueckt dort die Differenzbuchungen zwischen Kopf und Positionen.",
+  "belege": [
+   "www/pages/content/exportbuchhaltung_export.tpl:48",
+   "www/pages/exportbuchhaltung.php:183",
+   "www/pages/exportbuchhaltung.php:462",
+   "classes/Modules/DatevExport/DatevExport.php:313"
+  ]
+ },
+ {
+  "id": "F02822",
+  "urteil": "BEHALTEN",
+  "begruendung": "format wird an createBuchungsstapelCSV uebergeben und bestimmt die Zeichenkodierung der CSV (ISO-8859-1/UTF-8/UTF-8-BOM). Nebenbefund: Auswahl wird nach Submit nicht vorbelegt.",
+  "belege": [
+   "www/pages/content/exportbuchhaltung_export.tpl:61",
+   "www/pages/exportbuchhaltung.php:187",
+   "www/pages/exportbuchhaltung.php:465",
+   "classes/Modules/DatevExport/DatevExport.php:365"
+  ]
+ },
+ {
+  "id": "F02849",
+  "urteil": "BEHALTEN",
+  "begruendung": "GetInput liest betrag, edit speichert ihn per ReplaceBetrag in fibu_buchungen (INSERT ... ON DUPLICATE KEY UPDATE).",
+  "belege": [
+   "www/pages/content/fibu_buchungen_edit.tpl:48",
+   "www/pages/fibu_buchungen.php:769",
+   "www/pages/fibu_buchungen.php:647",
+   "www/pages/fibu_buchungen.php:670"
+  ]
+ },
+ {
+  "id": "F02850",
+  "urteil": "REPARIEREN",
+  "begruendung": "waehrung wird gespeichert, aber die Vorbelegung nutzt $result[0]['waehrung_von'], das die Abfrage nicht liefert (nur f.waehrung). Select steht daher immer auf der ersten Waehrung und ueberschreibt beim Speichern still die gespeicherte Waehrung.",
+  "belege": [
+   "www/pages/content/fibu_buchungen_edit.tpl:56",
+   "www/pages/fibu_buchungen.php:748",
+   "www/pages/fibu_buchungen.php:695",
+   "www/pages/fibu_buchungen.php:770",
+   "www/lib/class.erpapi.php:27107"
+  ]
+ },
+ {
+  "id": "F02852",
+  "urteil": "BEHALTEN",
+  "begruendung": "internebemerkung wird per GetInput gelesen, escaped und in fibu_buchungen gespeichert.",
+  "belege": [
+   "www/pages/content/fibu_buchungen_edit.tpl:80",
+   "www/pages/fibu_buchungen.php:773",
+   "www/pages/fibu_buchungen.php:648",
+   "www/pages/fibu_buchungen.php:670"
+  ]
+ },
+ {
+  "id": "F02866",
+  "urteil": "BEHALTEN",
+  "begruendung": "override erlaubt in einzelzuordnen das Buchen trotz Betragsabweichung (sonst Abbruch bei diff != 0).",
+  "belege": [
+   "www/pages/content/fibu_buchungen_einzelzuordnen.tpl:62",
+   "www/pages/fibu_buchungen.php:978",
+   "www/pages/fibu_buchungen.php:989"
+  ]
+ },
+ {
+  "id": "F02867",
+  "urteil": "BEHALTEN",
+  "begruendung": "#autoalle setzt per JS alle auswahl[]-Checkboxen der Tabelle, die der BUCHEN-Handler in einzelzuordnen verarbeitet.",
+  "belege": [
+   "www/pages/content/fibu_buchungen_einzelzuordnen.tpl:65",
+   "www/pages/content/fibu_buchungen_einzelzuordnen.tpl:99",
+   "www/pages/fibu_buchungen.php:966"
+  ]
+ },
+ {
+  "id": "F02868",
+  "urteil": "BEHALTEN",
+  "begruendung": "sel_aktion waehlt in einzelzuordnen zwischen buchen und buchen_diff_sachkonto (Buchungen in fibu_buchungen).",
+  "belege": [
+   "www/pages/content/fibu_buchungen_einzelzuordnen.tpl:66",
+   "www/pages/fibu_buchungen.php:937",
+   "www/pages/fibu_buchungen.php:1004",
+   "www/pages/fibu_buchungen.php:1013"
+  ]
+ },
+ {
+  "id": "F02874",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=neuberechnen ruft fibu_rebuild_tables() und baut die Buchungstabellen neu auf.",
+  "belege": [
+   "www/pages/content/fibu_buchungen_list.tpl:52",
+   "www/pages/fibu_buchungen.php:567",
+   "www/pages/fibu_buchungen.php:568"
+  ]
+ },
+ {
+  "id": "F02877",
+  "urteil": "BEHALTEN",
+  "begruendung": "#autoalle markiert per JS alle auswahl[]-Checkboxen der Zuordnungstabelle fuer die Stapelbuchung.",
+  "belege": [
+   "www/pages/content/fibu_buchungen_zuordnen.tpl:43",
+   "www/pages/content/fibu_buchungen_zuordnen.tpl:73",
+   "www/pages/fibu_buchungen.php:818"
+  ]
+ },
+ {
+  "id": "F02878",
+  "urteil": "BEHALTEN",
+  "begruendung": "sel_aktion (form=buchungenform) waehlt vorschlag/sachkonto/vorschlag_diff_sachkonto, jeweils fibu_buchungen_buchen().",
+  "belege": [
+   "www/pages/content/fibu_buchungen_zuordnen.tpl:44",
+   "www/pages/fibu_buchungen.php:820",
+   "www/pages/fibu_buchungen.php:856",
+   "www/pages/fibu_buchungen.php:864",
+   "www/pages/fibu_buchungen.php:870"
+  ]
+ },
+ {
+  "id": "F02880",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=BUCHEN startet die Stapelbuchung der ausgewaehlten Eintraege in fibu_buchungen_zuordnen.",
+  "belege": [
+   "www/pages/content/fibu_buchungen_zuordnen.tpl:50",
+   "www/pages/fibu_buchungen.php:812",
+   "www/pages/fibu_buchungen.php:861"
+  ]
+ },
+ {
+  "id": "F03653",
+  "urteil": "BEHALTEN",
+  "begruendung": "Kopierdialog: editsubjekt wird per AJAX an copysave gesendet, ist Pflicht und wird als subjekt der kopierten Vorlage gespeichert.",
+  "belege": [
+   "www/pages/content/geschaeftsbrief_vorlagen_list.tpl:41",
+   "www/pages/content/geschaeftsbrief_vorlagen_list.tpl:176",
+   "www/pages/geschaeftsbrief_vorlagen.php:245",
+   "www/pages/geschaeftsbrief_vorlagen.php:305"
+  ]
+ },
+ {
+  "id": "F03654",
+  "urteil": "BEHALTEN",
+  "begruendung": "editsprache wird an copysave gesendet und (DE/EN -> deutsch/englisch) als sprache der Kopie gespeichert. Nebenbefund: andere ISO-Codes (z. B. FR) werden ungemappt gespeichert.",
+  "belege": [
+   "www/pages/content/geschaeftsbrief_vorlagen_list.tpl:45",
+   "www/pages/content/geschaeftsbrief_vorlagen_list.tpl:177",
+   "www/pages/geschaeftsbrief_vorlagen.php:292",
+   "www/pages/geschaeftsbrief_vorlagen.php:305"
+  ]
+ },
+ {
+  "id": "F03656",
+  "urteil": "BEHALTEN",
+  "begruendung": "editbetreff wird an copysave gesendet und als betreff der kopierten Vorlage gespeichert.",
+  "belege": [
+   "www/pages/content/geschaeftsbrief_vorlagen_list.tpl:55",
+   "www/pages/content/geschaeftsbrief_vorlagen_list.tpl:179",
+   "www/pages/geschaeftsbrief_vorlagen.php:248",
+   "www/pages/geschaeftsbrief_vorlagen.php:305"
+  ]
+ },
+ {
+  "id": "F03658",
+  "urteil": "BEHALTEN",
+  "begruendung": "editdateien=1 kopiert die angehaengten Dateien und Stichwoerter der Quellvorlage auf die Kopie.",
+  "belege": [
+   "www/pages/content/geschaeftsbrief_vorlagen_list.tpl:63",
+   "www/pages/content/geschaeftsbrief_vorlagen_list.tpl:181",
+   "www/pages/geschaeftsbrief_vorlagen.php:250",
+   "www/pages/geschaeftsbrief_vorlagen.php:308"
+  ]
+ },
+ {
+  "id": "F03666",
+  "urteil": "BEHALTEN",
+  "begruendung": "client_id wird bei save ueber saveCredentials gespeichert und von GoogleAuthorizationService fuer OAuth-Autorisierung und Token-Abruf gelesen.",
+  "belege": [
+   "www/pages/content/googleapi_edit.tpl:22",
+   "www/pages/googleapi.php:280",
+   "www/pages/googleapi.php:508",
+   "classes/Modules/GoogleApi/Service/GoogleAuthorizationService.php:112"
+  ]
+ },
+ {
+  "id": "F03667",
+  "urteil": "BEHALTEN",
+  "begruendung": "secret wird gespeichert und als client_secret beim Google-Token-Request verwendet.",
+  "belege": [
+   "www/pages/content/googleapi_edit.tpl:26",
+   "www/pages/googleapi.php:509",
+   "classes/Modules/GoogleApi/Service/GoogleAuthorizationService.php:237"
+  ]
+ },
+ {
+  "id": "F03668",
+  "urteil": "BEHALTEN",
+  "begruendung": "redirect_uri wird gespeichert und in der OAuth-Autorisierungsanfrage verwendet (Fallback Default-URI).",
+  "belege": [
+   "www/pages/content/googleapi_edit.tpl:31",
+   "www/pages/googleapi.php:510",
+   "classes/Modules/GoogleApi/Service/GoogleAuthorizationService.php:115",
+   "classes/Modules/GoogleApi/Service/GoogleAuthorizationService.php:329"
+  ]
+ },
+ {
+  "id": "F03866",
+  "urteil": "BEHALTEN",
+  "begruendung": "#auswahlalle markiert per alleauswaehlen() alle auswahl[]-Checkboxen der Tabelle #gutschriften fuer die Stapelverarbeitung.",
+  "belege": [
+   "www/pages/content/gutschriftuebersicht.tpl:45",
+   "www/pages/content/gutschriftuebersicht.tpl:72",
+   "www/pages/gutschrift.php:1377"
+  ]
+ },
+ {
+  "id": "F03867",
+  "urteil": "BEHALTEN",
+  "begruendung": "sel_aktion steuert switch in GutschriftList (bezahlt/offen/mail/versendet/drucken/pdf) mit Statusaenderung, Mail, Druck oder Sammel-PDF.",
+  "belege": [
+   "www/pages/content/gutschriftuebersicht.tpl:46",
+   "www/pages/gutschrift.php:1376",
+   "www/pages/gutschrift.php:1391",
+   "www/pages/gutschrift.php:1424",
+   "www/pages/gutschrift.php:1573"
+  ]
+ },
+ {
+  "id": "F03868",
+  "urteil": "BEHALTEN",
+  "begruendung": "seldrucker bestimmt den Drucker fuer Aktion drucken (printer->Drucken) und deaktiviert Briefpapierhintergrund.",
+  "belege": [
+   "www/pages/content/gutschriftuebersicht.tpl:55",
+   "www/pages/gutschrift.php:1375",
+   "www/pages/gutschrift.php:1378",
+   "www/pages/gutschrift.php:1539",
+   "www/pages/gutschrift.php:1556"
+  ]
+ },
+ {
+  "id": "F03869",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST ausfuehren (mit Recht gutschrift/edit) startet die Stapelverarbeitung in GutschriftList.",
+  "belege": [
+   "www/pages/content/gutschriftuebersicht.tpl:56",
+   "www/pages/gutschrift.php:1374"
+  ]
+ },
+ {
+  "id": "F03870",
+  "urteil": "BEHALTEN",
+  "begruendung": "userfile wird bei upload per move_uploaded_file uebernommen und als CSV fuer den Import eingelesen.",
+  "belege": [
+   "www/pages/content/importvorlage_import.tpl:8",
+   "www/pages/importvorlage.php:1066",
+   "www/pages/importvorlage.php:1073"
+  ]
+ },
+ {
+  "id": "F03871",
+  "urteil": "BEHALTEN",
+  "begruendung": "charset (per JS aus #selcharset befuellt) wird bei upload gelesen und fuer iconv-Konvertierung der CSV-Daten verwendet.",
+  "belege": [
+   "www/pages/content/importvorlage_import.tpl:9",
+   "www/pages/importvorlage.php:1024",
+   "www/pages/importvorlage.php:1035",
+   "www/pages/importvorlage.php:1146",
+   "www/pages/importvorlage.php:1239"
+  ]
+ },
+ {
+  "id": "F03873",
+  "urteil": "BEHALTEN",
+  "begruendung": "Link auf action=create, registriert auf ImportvorlageCreate (Gen-Formular zum Anlegen einer Importvorlage).",
+  "belege": [
+   "www/pages/content/importvorlage_overview.tpl:23",
+   "www/pages/importvorlage.php:107",
+   "www/pages/importvorlage.php:540",
+   "www/pages/_gen/importvorlage.php:33"
+  ]
+ },
+ {
+  "id": "F03879",
+  "urteil": "BEHALTEN",
+  "begruendung": "#selectall setzt per import_masterdata.js (ueber $javascript/ModuleScriptCache geladen) alle Job-Checkboxen input.select der Tabelle importvorlage_list.",
+  "belege": [
+   "www/pages/content/importvorlage_overview.tpl:71",
+   "classes/Modules/ImportMasterdata/www/js/import_masterdata.js:107",
+   "www/pages/importvorlage.php:88",
+   "www/pages/importvorlage.php:195"
+  ]
+ },
+ {
+  "id": "F03880",
+  "urteil": "BEHALTEN",
+  "begruendung": "#selaction (activate/delete) wird per AJAX als selection an cmd=batch gesendet; batch() aktiviert oder loescht die Importjobs.",
+  "belege": [
+   "www/pages/content/importvorlage_overview.tpl:73",
+   "classes/Modules/ImportMasterdata/www/js/import_masterdata.js:34",
+   "www/pages/importvorlage.php:708",
+   "www/pages/importvorlage.php:669"
+  ]
+ },
+ {
+  "id": "F03881",
+  "urteil": "BEHALTEN",
+  "begruendung": "#send loest sendBatch() aus, das die ausgewaehlten Jobs an cmd=batch uebergibt.",
+  "belege": [
+   "www/pages/content/importvorlage_overview.tpl:77",
+   "classes/Modules/ImportMasterdata/www/js/import_masterdata.js:110",
+   "classes/Modules/ImportMasterdata/www/js/import_masterdata.js:51",
+   "www/pages/importvorlage.php:711"
+  ]
+ },
+ {
+  "id": "F03975",
+  "urteil": "BEHALTEN",
+  "begruendung": "AutoSaveUserParameter speichert adresse_kalender_aufgaben und laedt den Kalender neu; KalenderData blendet damit Aufgaben ein.",
+  "belege": [
+   "www/pages/content/kalender.tpl:24",
+   "www/pages/kalender.php:436",
+   "www/pages/kalender.php:820"
+  ]
+ },
+ {
+  "id": "F03976",
+  "urteil": "BEHALTEN",
+  "begruendung": "adresse_kalender_termine (AutoSaveUserParameter) filtert in KalenderData auf eigene Termine bzw. eigene Arbeitspakete.",
+  "belege": [
+   "www/pages/content/kalender.tpl:26",
+   "www/pages/kalender.php:443",
+   "www/pages/kalender.php:627",
+   "www/pages/kalender.php:882"
+  ]
+ },
+ {
+  "id": "F03977",
+  "urteil": "BEHALTEN",
+  "begruendung": "adresse_kalender_urlaub (AutoSaveUserParameter) blendet in KalenderData Urlaub/Abwesenheiten ein.",
+  "belege": [
+   "www/pages/content/kalender.tpl:28",
+   "www/pages/kalender.php:457",
+   "www/pages/kalender.php:846"
+  ]
+ },
+ {
+  "id": "F03978",
+  "urteil": "BEHALTEN",
+  "begruendung": "adresse_kalender_projekte (AutoSaveUserParameter) blendet in KalenderData Teilprojekte (arbeitspaket) ein.",
+  "belege": [
+   "www/pages/content/kalender.tpl:30",
+   "www/pages/kalender.php:450",
+   "www/pages/kalender.php:877"
+  ]
+ },
+ {
+  "id": "F04006",
+  "urteil": "BEHALTEN",
+  "begruendung": "editbezeichnung wird per calendargroups.js an gruppensave gesendet und in kalender_gruppen gespeichert (Pflichtfeld).",
+  "belege": [
+   "www/pages/content/kalender_gruppenlist.tpl:52",
+   "classes/Modules/Calendar/www/js/calendargroups.js:93",
+   "www/pages/kalender.php:1270",
+   "www/pages/kalender.php:1281"
+  ]
+ },
+ {
+  "id": "F04007",
+  "urteil": "BEHALTEN",
+  "begruendung": "editfarbe wird gespeichert und in KalenderData als Terminfarbe der Gruppe (kg.farbe -> color) sowie in der Gruppenliste verwendet.",
+  "belege": [
+   "www/pages/content/kalender_gruppenlist.tpl:56",
+   "classes/Modules/Calendar/www/js/calendargroups.js:94",
+   "www/pages/kalender.php:1281",
+   "www/pages/kalender.php:638",
+   "www/pages/kalender.php:658"
+  ]
+ },
+ {
+  "id": "F04008",
+  "urteil": "BEHALTEN",
+  "begruendung": "editausblenden wird gespeichert; ausblenden != 1 filtert die Gruppen, die im Kalender als eigene Gruppenkalender angeboten werden.",
+  "belege": [
+   "www/pages/content/kalender_gruppenlist.tpl:60",
+   "classes/Modules/Calendar/www/js/calendargroups.js:95",
+   "www/pages/kalender.php:1281",
+   "www/pages/kalender.php:221"
+  ]
+ },
+ {
+  "id": "F04045",
+  "urteil": "BEHALTEN",
+  "begruendung": "#autoalle markiert per JS alle auswahl[]-Checkboxen der Tabelle #kommissionierung_list; kommissionierung_list storniert die Auswahl (Positionen/Kopf loeschen, kommission_ok=0).",
+  "belege": [
+   "www/pages/content/kommissionierung_list.tpl:15",
+   "www/pages/content/kommissionierung_list.tpl:29",
+   "www/pages/kommissionierung.php:96",
+   "www/pages/kommissionierung.php:108"
+  ]
+ },
+ {
+  "id": "F04111",
+  "urteil": "BEHALTEN",
+  "begruendung": "#autoalle markiert per JS alle auswahl[]-Checkboxen der Tabelle #kontoauszuege_list fuer die Stapelaktion Importfehler.",
+  "belege": [
+   "www/pages/content/kontoauszuege_list.tpl:29",
+   "www/pages/content/kontoauszuege_list.tpl:40",
+   "www/pages/kontoauszuege.php:286"
+  ]
+ },
+ {
+  "id": "F04112",
+  "urteil": "BEHALTEN",
+  "begruendung": "ausfuehren=Importfehler setzt fuer ausgewaehlte Eintraege ohne Buchungen importfehler=1. Nebenbefund: Vergleich gegen uebersetzten Buttontext und Erfolgsmeldung wird als error-Box angezeigt.",
+  "belege": [
+   "www/pages/content/kontoauszuege_list.tpl:30",
+   "www/pages/kontoauszuege.php:296",
+   "www/pages/kontoauszuege.php:298",
+   "www/pages/kontoauszuege.php:275",
+   "www/pages/kontoauszuege.php:310"
+  ]
+ }
+]

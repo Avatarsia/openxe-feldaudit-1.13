@@ -1,0 +1,401 @@
+[
+ {
+  "id": "F03164",
+  "urteil": "BEHALTEN",
+  "begruendung": "Erloeskonto EU-Privatkunde normal: Fallback in Gegenkonto() fuer Rechnungs-/Gutschrift-Export und in getErloesFirmendaten() (Steuerposition aller Belege, via GetSteuerPosition).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1002",
+   "www/lib/class.erpapi.php:14828",
+   "www/lib/class.erpapi.php:35004",
+   "www/lib/class.erpapi.php:35382",
+   "www/pages/exportvorlage.php:992"
+  ]
+ },
+ {
+  "id": "F03165",
+  "urteil": "BEHALTEN",
+  "begruendung": "Erloeskonto EU ermaessigt wird in getErloesFirmendaten() als Firmen-Fallback gelesen (GetSteuerPosition, Belegerloese).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1005",
+   "www/lib/class.erpapi.php:35001",
+   "www/lib/class.erpapi.php:35382",
+   "www/lib/class.erpapi.php:35805"
+  ]
+ },
+ {
+  "id": "F03166",
+  "urteil": "BEHALTEN",
+  "begruendung": "Erloeskonto Export: Gegenkonto() case 2 (Exportvorlage) und getErloesFirmendaten() case 2.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1008",
+   "www/lib/class.erpapi.php:14833",
+   "www/lib/class.erpapi.php:35012",
+   "www/pages/exportvorlage.php:992"
+  ]
+ },
+ {
+  "id": "F03167",
+  "urteil": "BEHALTEN",
+  "begruendung": "Aufwandskonto Inland normal: getErloesFirmendaten() default-Zweig fuer Bestellung/Anfrage/Verbindlichkeit (aufwendung=true).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1023",
+   "www/lib/class.erpapi.php:35033",
+   "www/lib/class.erpapi.php:35377",
+   "www/lib/class.erpapi.php:35382"
+  ]
+ },
+ {
+  "id": "F03168",
+  "urteil": "BEHALTEN",
+  "begruendung": "Aufwandskonto Inland ermaessigt: getErloesFirmendaten() default-Zweig bei umsatzsteuer=ermaessigt.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1026",
+   "www/lib/class.erpapi.php:35026",
+   "www/lib/class.erpapi.php:35382"
+  ]
+ },
+ {
+  "id": "F03169",
+  "urteil": "BEHALTEN",
+  "begruendung": "Aufwandskonto steuerfrei: getErloesFirmendaten() case 3 und default bei umsatzsteuer=befreit.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1029",
+   "www/lib/class.erpapi.php:35017",
+   "www/lib/class.erpapi.php:35030",
+   "www/lib/class.erpapi.php:35382"
+  ]
+ },
+ {
+  "id": "F03170",
+  "urteil": "REPARIEREN",
+  "begruendung": "Firmenwert wird nie gelesen: im Firmen-Fallback (Aufwand, ust_befreit=1 mit USt-ID) liest getErloesFirmendaten() faelschlich steuer_aufwendung_inland_euermaessigt statt dieses Schluessels (Copy-Paste-Fehler); Artikelspalte gleichen Namens wird korrekt gelesen.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1032",
+   "www/lib/class.erpapi.php:34982",
+   "www/lib/class.erpapi.php:34984",
+   "www/lib/class.erpapi.php:35092",
+   "www/lib/class.erpapi.php:35182"
+  ]
+ },
+ {
+  "id": "F03171",
+  "urteil": "BEHALTEN",
+  "begruendung": "Aufwandskonto EU normal: getErloesFirmendaten() case 1 Aufwand ohne USt-ID, normaler Satz.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1035",
+   "www/lib/class.erpapi.php:34992",
+   "www/lib/class.erpapi.php:35382"
+  ]
+ },
+ {
+  "id": "F03172",
+  "urteil": "BEHALTEN",
+  "begruendung": "Aufwandskonto EU ermaessigt: getErloesFirmendaten() case 1 Aufwand (auch als Fehl-Fallback fuer USt-ID-Fall).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1038",
+   "www/lib/class.erpapi.php:34984",
+   "www/lib/class.erpapi.php:34989",
+   "www/lib/class.erpapi.php:35382"
+  ]
+ },
+ {
+  "id": "F03173",
+  "urteil": "BEHALTEN",
+  "begruendung": "Aufwandskonto Import: getErloesFirmendaten() case 2 bei Aufwand.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1041",
+   "www/lib/class.erpapi.php:35009",
+   "www/lib/class.erpapi.php:35382"
+  ]
+ },
+ {
+  "id": "F03174",
+  "urteil": "BEHALTEN",
+  "begruendung": "Standardkonto: Gegenkonto() nutzt es als Fallback, wenn kein Erloeskonto ermittelt wurde (Exportvorlage Rechnung/Gutschrift).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1058",
+   "www/lib/class.erpapi.php:14841",
+   "www/lib/class.erpapi.php:14842",
+   "www/pages/exportvorlage.php:1014"
+  ]
+ },
+ {
+  "id": "F03175",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Kein Leser ausserhalb Registrierung/Feldliste; gemeint fuer Modul buchhaltungexport, dessen Page in 7835fcbaa fehlt (loadModule in Gegenkonto liefert null).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1061",
+   "www/lib/class.erpapi.php:8348",
+   "www/lib/class.erpapi.php:26898",
+   "www/lib/class.erpapi.php:14817",
+   "languages/german/tooltip.php:676"
+  ]
+ },
+ {
+  "id": "F03180",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Kein Leser ausserhalb Registrierung/Feldliste; Tooltip verweist auf Buchhaltungsexport, Modul buchhaltungexport fehlt in 7835fcbaa.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1099",
+   "www/lib/class.erpapi.php:8362",
+   "www/lib/class.erpapi.php:26948",
+   "languages/german/tooltip.php:677"
+  ]
+ },
+ {
+  "id": "F03336",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Einziger Leser (Label im Auftrag/Lieferschein/Retoure) steckt hinter ModulVorhanden(kommissionskonsignationslager); www/pages/kommissionskonsignationslager.php existiert in 7835fcbaa nicht, ModulVorhanden liefert false.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1420",
+   "www/widgets/widget.auftrag.php:193",
+   "www/widgets/widget.auftrag.php:197",
+   "www/widgets/widget.lieferschein.php:75",
+   "www/lib/class.erpapi.php:6244"
+  ]
+ },
+ {
+  "id": "F03429",
+  "urteil": "BEHALTEN",
+  "begruendung": "Server-URL ueberschreibt im Location-Konstruktor (Framework-Plugin) die ermittelte Server-Adresse, genutzt von Acl/Redirects.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1655",
+   "www/lib/class.location.php:13",
+   "phpwf/class.application_core.php:84",
+   "phpwf/plugins/class.acl.php:435"
+  ]
+ },
+ {
+  "id": "F03430",
+  "urteil": "BEHALTEN",
+  "begruendung": "Port wird zusammen mit server_url im Location-Konstruktor verwendet.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1657",
+   "www/lib/class.location.php:15",
+   "phpwf/class.application_core.php:84"
+  ]
+ },
+ {
+  "id": "F03431",
+  "urteil": "BEHALTEN",
+  "begruendung": "LDAP-URI fuer ldap_connect beim Login von Benutzern mit hwtoken=5.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1673",
+   "phpwf/plugins/class.acl.php:834",
+   "phpwf/plugins/class.acl.php:836"
+  ]
+ },
+ {
+  "id": "F03434",
+  "urteil": "BEHALTEN",
+  "begruendung": "LDAP-Suchfilter wird beim LDAP-Login mit {USER} ersetzt und verwendet.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1676",
+   "phpwf/plugins/class.acl.php:840"
+  ]
+ },
+ {
+  "id": "F03436",
+  "urteil": "BEHALTEN",
+  "begruendung": "Steuert HtmlPurifier-Konfiguration (externe Ressourcen blockieren) im Sanitizer, u. a. Ticketsystem.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1701",
+   "classes/Components/Sanitizer/Bootstrap.php:34",
+   "classes/Components/Sanitizer/Bootstrap.php:35"
+  ]
+ },
+ {
+  "id": "F03438",
+  "urteil": "BEHALTEN",
+  "begruendung": "Unterdrueckt Systemmail des Cronjobs lagerzahlen.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1712",
+   "cronjobs/lagerzahlen.php:153"
+  ]
+ },
+ {
+  "id": "F03439",
+  "urteil": "BEHALTEN",
+  "begruendung": "Empfaenger der Lagerzahlen-Systemmail im Cronjob.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1713",
+   "cronjobs/lagerzahlen.php:155",
+   "cronjobs/lagerzahlen.php:159"
+  ]
+ },
+ {
+  "id": "F03447",
+  "urteil": "BEHALTEN",
+  "begruendung": "Beim Aktivieren wird der Prozessstarter versandmailsundrueckmeldung auf aktiv gesetzt und dessen Status geprueft.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1744",
+   "www/pages/firmendaten.php:882",
+   "www/pages/firmendaten.php:1313",
+   "www/pages/firmendaten.php:1315",
+   "www/pages/firmendaten.php:1322"
+  ]
+ },
+ {
+  "id": "F03448",
+  "urteil": "BEHALTEN",
+  "begruendung": "Begrenzt Mails pro Lauf im Cronjob versandmailsundrueckmeldung.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1744",
+   "cronjobs/versandmailsundrueckmeldung.php:393"
+  ]
+ },
+ {
+  "id": "F03452",
+  "urteil": "BEHALTEN",
+  "begruendung": "Limit gleichzeitiger Cronjobs in checkCronjobRunning (starter.php/command.php).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1748",
+   "www/pages/prozessstarter.php:1112",
+   "cronjobs/starter.php:175",
+   "www/lib/class.erpapi.php:162"
+  ]
+ },
+ {
+  "id": "F03453",
+  "urteil": "BEHALTEN",
+  "begruendung": "Erhoeht das JS-Polling-Intervall (max 25 s) in addPollJs.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1749",
+   "www/eproosystem.php:845",
+   "www/eproosystem.php:1047"
+  ]
+ },
+ {
+  "id": "F03455",
+  "urteil": "UNKLAR",
+  "begruendung": "Einziger erreichbarer Leser sendet die Lizenz an amazon.xentral.com (AmaInvoice-Cron, Modul vorhanden); Verfuegbarkeit dieses Xentral-Dienstes fuer OpenXE ist statisch nicht entscheidbar. Uebrige Leser tot: saveFileToServer ohne Aufrufer, welcome.php auskommentiert, Button verlinkt fehlendes update.php.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1775",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:125",
+   "cronjobs/amainvoice.php:3",
+   "www/lib/ShopimporterBase.php:95",
+   "www/pages/welcome.php:170",
+   "www/pages/firmendaten.php:1349"
+  ]
+ },
+ {
+  "id": "F03456",
+  "urteil": "UNKLAR",
+  "begruendung": "Nur AmaInvoiceService liest den Schluessel und sendet ihn an amazon.xentral.com; Wirksamkeit haengt vom externen Xentral-Dienst ab. welcome.php-Leser ist auskommentiert.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1776",
+   "classes/Modules/AmaInvoice/Service/AmaInvoiceService.php:130",
+   "www/pages/welcome.php:171"
+  ]
+ },
+ {
+  "id": "F03462",
+  "urteil": "BEHALTEN",
+  "begruendung": "Fuellt devicekey per generatePass(); devicekey wird von adapterbox.php zur Device-API-Authentifizierung gelesen.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1802",
+   "www/js/ajax_001.js:626",
+   "www/pages/adapterbox.php:470",
+   "www/pages/adapterbox.php:520"
+  ]
+ },
+ {
+  "id": "F03572",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeldNtabelle wird nur registriert und gespeichert; kein Leser (ProjektUebersicht liest nur typ/spalte/sort, keine Projekt-Tabelle wertet tabelle aus).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1963",
+   "www/pages/firmendaten.php:850",
+   "www/lib/class.erpapi.php:8518",
+   "www/pages/projekt.php:1961"
+  ]
+ },
+ {
+  "id": "F03573",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeldNbreite wird nur registriert und gespeichert; kein Leser fuer Spaltenbreite im Projektmodul oder Tabellen.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1963",
+   "www/pages/firmendaten.php:850",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1961"
+  ]
+ },
+ {
+  "id": "F03578",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeldNtabelle wird nur registriert und gespeichert; kein Leser (ProjektUebersicht liest nur typ/spalte/sort, keine Projekt-Tabelle wertet tabelle aus).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1964",
+   "www/pages/firmendaten.php:850",
+   "www/lib/class.erpapi.php:8518",
+   "www/pages/projekt.php:1961"
+  ]
+ },
+ {
+  "id": "F03579",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeldNbreite wird nur registriert und gespeichert; kein Leser fuer Spaltenbreite im Projektmodul oder Tabellen.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1964",
+   "www/pages/firmendaten.php:850",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1961"
+  ]
+ },
+ {
+  "id": "F03584",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeldNtabelle wird nur registriert und gespeichert; kein Leser (ProjektUebersicht liest nur typ/spalte/sort, keine Projekt-Tabelle wertet tabelle aus).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1965",
+   "www/pages/firmendaten.php:850",
+   "www/lib/class.erpapi.php:8518",
+   "www/pages/projekt.php:1961"
+  ]
+ },
+ {
+  "id": "F03585",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeldNbreite wird nur registriert und gespeichert; kein Leser fuer Spaltenbreite im Projektmodul oder Tabellen.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1965",
+   "www/pages/firmendaten.php:850",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1961"
+  ]
+ },
+ {
+  "id": "F03590",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeldNtabelle wird nur registriert und gespeichert; kein Leser (ProjektUebersicht liest nur typ/spalte/sort, keine Projekt-Tabelle wertet tabelle aus).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1966",
+   "www/pages/firmendaten.php:850",
+   "www/lib/class.erpapi.php:8518",
+   "www/pages/projekt.php:1961"
+  ]
+ },
+ {
+  "id": "F03591",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeldNbreite wird nur registriert und gespeichert; kein Leser fuer Spaltenbreite im Projektmodul oder Tabellen.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1966",
+   "www/pages/firmendaten.php:850",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1961"
+  ]
+ },
+ {
+  "id": "F03596",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeldNtabelle wird nur registriert und gespeichert; kein Leser (ProjektUebersicht liest nur typ/spalte/sort, keine Projekt-Tabelle wertet tabelle aus).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1967",
+   "www/pages/firmendaten.php:850",
+   "www/lib/class.erpapi.php:8518",
+   "www/pages/projekt.php:1961"
+  ]
+ }
+]

@@ -1,0 +1,422 @@
+[
+ {
+  "id": "F03597",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeld5breite wird nur registriert (AddNeuenFirmendatenWert) und in firmendaten.php gespeichert/angezeigt; einziger Projekt-Freifeld-Leser ProjektUebersicht liest nur typ/spalte/sort (0..10), ein Leser fuer '...tabelle'/'...breite' existiert in www/ und classes/ nicht.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1967",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/lib/class.erpapi.php:8518",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1959",
+   "www/pages/projekt.php:3376"
+  ]
+ },
+ {
+  "id": "F03602",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeld6tabelle wird nur registriert (AddNeuenFirmendatenWert) und in firmendaten.php gespeichert/angezeigt; einziger Projekt-Freifeld-Leser ProjektUebersicht liest nur typ/spalte/sort (0..10), ein Leser fuer '...tabelle'/'...breite' existiert in www/ und classes/ nicht.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1968",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/lib/class.erpapi.php:8518",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1959",
+   "www/pages/projekt.php:3376"
+  ]
+ },
+ {
+  "id": "F03603",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeld6breite wird nur registriert (AddNeuenFirmendatenWert) und in firmendaten.php gespeichert/angezeigt; einziger Projekt-Freifeld-Leser ProjektUebersicht liest nur typ/spalte/sort (0..10), ein Leser fuer '...tabelle'/'...breite' existiert in www/ und classes/ nicht.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1968",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/lib/class.erpapi.php:8518",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1959",
+   "www/pages/projekt.php:3376"
+  ]
+ },
+ {
+  "id": "F03608",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeld7tabelle wird nur registriert (AddNeuenFirmendatenWert) und in firmendaten.php gespeichert/angezeigt; einziger Projekt-Freifeld-Leser ProjektUebersicht liest nur typ/spalte/sort (0..10), ein Leser fuer '...tabelle'/'...breite' existiert in www/ und classes/ nicht.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1969",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/lib/class.erpapi.php:8518",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1959",
+   "www/pages/projekt.php:3376"
+  ]
+ },
+ {
+  "id": "F03609",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeld7breite wird nur registriert (AddNeuenFirmendatenWert) und in firmendaten.php gespeichert/angezeigt; einziger Projekt-Freifeld-Leser ProjektUebersicht liest nur typ/spalte/sort (0..10), ein Leser fuer '...tabelle'/'...breite' existiert in www/ und classes/ nicht.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1969",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/lib/class.erpapi.php:8518",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1959",
+   "www/pages/projekt.php:3376"
+  ]
+ },
+ {
+  "id": "F03614",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeld8tabelle wird nur registriert (AddNeuenFirmendatenWert) und in firmendaten.php gespeichert/angezeigt; einziger Projekt-Freifeld-Leser ProjektUebersicht liest nur typ/spalte/sort (0..10), ein Leser fuer '...tabelle'/'...breite' existiert in www/ und classes/ nicht.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1970",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/lib/class.erpapi.php:8518",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1959",
+   "www/pages/projekt.php:3376"
+  ]
+ },
+ {
+  "id": "F03615",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeld8breite wird nur registriert (AddNeuenFirmendatenWert) und in firmendaten.php gespeichert/angezeigt; einziger Projekt-Freifeld-Leser ProjektUebersicht liest nur typ/spalte/sort (0..10), ein Leser fuer '...tabelle'/'...breite' existiert in www/ und classes/ nicht.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1970",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/lib/class.erpapi.php:8518",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1959",
+   "www/pages/projekt.php:3376"
+  ]
+ },
+ {
+  "id": "F03620",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeld9tabelle wird nur registriert (AddNeuenFirmendatenWert) und in firmendaten.php gespeichert/angezeigt; einziger Projekt-Freifeld-Leser ProjektUebersicht liest nur typ/spalte/sort (0..10), ein Leser fuer '...tabelle'/'...breite' existiert in www/ und classes/ nicht.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1971",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/lib/class.erpapi.php:8518",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1959",
+   "www/pages/projekt.php:3376"
+  ]
+ },
+ {
+  "id": "F03621",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeld9breite wird nur registriert (AddNeuenFirmendatenWert) und in firmendaten.php gespeichert/angezeigt; einziger Projekt-Freifeld-Leser ProjektUebersicht liest nur typ/spalte/sort (0..10), ein Leser fuer '...tabelle'/'...breite' existiert in www/ und classes/ nicht.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1971",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/lib/class.erpapi.php:8518",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1959",
+   "www/pages/projekt.php:3376"
+  ]
+ },
+ {
+  "id": "F03626",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeld10tabelle wird nur registriert (AddNeuenFirmendatenWert) und in firmendaten.php gespeichert/angezeigt; einziger Projekt-Freifeld-Leser ProjektUebersicht liest nur typ/spalte/sort (0..10), ein Leser fuer '...tabelle'/'...breite' existiert in www/ und classes/ nicht.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1972",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/lib/class.erpapi.php:8518",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1959",
+   "www/pages/projekt.php:3376"
+  ]
+ },
+ {
+  "id": "F03627",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "projektfreifeld10breite wird nur registriert (AddNeuenFirmendatenWert) und in firmendaten.php gespeichert/angezeigt; einziger Projekt-Freifeld-Leser ProjektUebersicht liest nur typ/spalte/sort (0..10), ein Leser fuer '...tabelle'/'...breite' existiert in www/ und classes/ nicht.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1972",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/lib/class.erpapi.php:8518",
+   "www/lib/class.erpapi.php:8519",
+   "www/pages/projekt.php:1959",
+   "www/pages/projekt.php:3376"
+  ]
+ },
+ {
+  "id": "F02926",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Firmendaten('brieftext') wird nur in Zweigen doctype=='brief' von Dokumentenvorlage/Arbeitszeitnachweis/DSGVO gelesen; doctype 'brief' setzt nur BriefPDF, das von Briefpapier erbt und dort getStyleElement('betreffszeile'/'dokumententext') nutzt; dsgvo setzt doctype='adresse' direkt davor. Kein erreichbarer Leser.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:325",
+   "www/lib/dokumente/class.dokumentenvorlage.php:724",
+   "www/lib/dokumente/class.dokumentenvorlage.php:761",
+   "www/lib/dokumente/class.brief.php:16",
+   "www/lib/dokumente/class.brief.php:28",
+   "www/lib/dokumente/class.briefpapier.php:2344",
+   "www/lib/dokumente/class.arbeitszeitnachweis.php:38",
+   "www/pages/dsgvo.php:233"
+  ]
+ },
+ {
+  "id": "F03003",
+  "urteil": "BEHALTEN",
+  "begruendung": "Beim Angebot-Anlegen wird der Wert als Beleg-Default ohnebriefpapier gelesen (PDF ohne Briefpapier/Logo).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:594",
+   "www/lib/class.erpapi.php:31608"
+  ]
+ },
+ {
+  "id": "F03006",
+  "urteil": "BEHALTEN",
+  "begruendung": "Beim Auftrag-Anlegen als Default ohnebriefpapier gelesen.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:598",
+   "www/lib/class.erpapi.php:30747"
+  ]
+ },
+ {
+  "id": "F03009",
+  "urteil": "BEHALTEN",
+  "begruendung": "Rechnungsanlage/Rechnung-PDF liest den Wert (Default ohnebriefpapier).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:602",
+   "www/lib/class.erpapi.php:32864",
+   "www/pages/rechnung.php:2692",
+   "www/pages/rechnung.php:2882"
+  ]
+ },
+ {
+  "id": "F03012",
+  "urteil": "BEHALTEN",
+  "begruendung": "Lieferschein-Modul liest den Wert als Default ohnebriefpapier.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:606",
+   "www/pages/lieferschein.php:2538"
+  ]
+ },
+ {
+  "id": "F03015",
+  "urteil": "BEHALTEN",
+  "begruendung": "Gutschrift-Anlage liest den Wert als Default ohnebriefpapier.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:610",
+   "www/lib/class.erpapi.php:32922",
+   "www/lib/class.erpapi.php:33682"
+  ]
+ },
+ {
+  "id": "F03018",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Einziger Leser ArbeitsnachweisPDF::GetArbeitsnachweis; Modul www/pages/arbeitsnachweis.php fehlt (nur _gen-Stub), Belege entstehen nicht; projekt&action=arbeitsnachweispdf ist nirgends verlinkt und uebergibt ein Datum als id.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:615",
+   "www/lib/dokumente/class.arbeitsnachweis.php:71",
+   "www/pages/projekt.php:651",
+   "www/pages/projekt.php:1221",
+   "www/lib/class.erpapi.php:7041"
+  ]
+ },
+ {
+  "id": "F03019",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Wie arbeitsnachweis_header: Leser nur in ArbeitsnachweisPDF, Arbeitsnachweis-Modul fehlt in 1.13.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:616",
+   "www/lib/dokumente/class.arbeitsnachweis.php:66",
+   "www/pages/projekt.php:1221"
+  ]
+ },
+ {
+  "id": "F03020",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Kein Leser ausserhalb Registrierung/firmendaten.php; ArbeitsnachweisPDF nutzt die Belegspalte arbeitsnachweis.ohne_briefpapier statt Firmendaten; Modul fehlt zudem.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:617",
+   "www/lib/class.erpapi.php:8430",
+   "www/pages/firmendaten.php:1566",
+   "www/lib/dokumente/class.arbeitsnachweis.php:34"
+  ]
+ },
+ {
+  "id": "F03021",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Leser nur in ProvisionsgutschriftPDF; diese Klasse wird nirgends instanziiert (kein new ProvisionsgutschriftPDF in www/ oder classes/).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:619",
+   "www/lib/dokumente/class.provisionsgutschrift.php:16",
+   "www/lib/dokumente/class.provisionsgutschrift.php:102"
+  ]
+ },
+ {
+  "id": "F03022",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Leser nur in nie instanziiertem ProvisionsgutschriftPDF.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:620",
+   "www/lib/dokumente/class.provisionsgutschrift.php:127"
+  ]
+ },
+ {
+  "id": "F03025",
+  "urteil": "BEHALTEN",
+  "begruendung": "Proformarechnung-Anlage/-PDF liest den Wert.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:625",
+   "www/lib/class.erpapi.php:28446",
+   "www/lib/class.erpapi.php:29771"
+  ]
+ },
+ {
+  "id": "F03026",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Nur Registrierung und Checkbox-Feldliste GetFirmaFieldsCheckbox; ReisekostenPDF/Dokumentenvorlage lesen den Schluessel nicht.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:627",
+   "www/lib/class.erpapi.php:8424",
+   "www/lib/class.erpapi.php:26909",
+   "www/lib/dokumente/class.reisekosten.php:16"
+  ]
+ },
+ {
+  "id": "F03027",
+  "urteil": "BEHALTEN",
+  "begruendung": "Wird via Beschriftung() als Steuervermerk in Angebot/Auftrag/Rechnung/Gutschrift-PDFs gedruckt.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:629",
+   "www/lib/dokumente/class.rechnung.php:358",
+   "www/lib/dokumente/class.angebot.php:247"
+  ]
+ },
+ {
+  "id": "F03028",
+  "urteil": "BEHALTEN",
+  "begruendung": "Wird via Beschriftung() als Drittland-Vermerk in Beleg-PDFs gedruckt.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:630",
+   "www/lib/dokumente/class.rechnung.php:354",
+   "www/lib/dokumente/class.auftrag.php:211"
+  ]
+ },
+ {
+  "id": "F03045",
+  "urteil": "BEHALTEN",
+  "begruendung": "JS-Click leitet auf firmendaten&action=testmail; FirmendatenTestmail versendet per MailSend eine Testmail an testmailempfaenger.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:663",
+   "www/pages/content/firmendaten.tpl:5",
+   "www/pages/firmendaten.php:140",
+   "www/pages/firmendaten.php:459"
+  ]
+ },
+ {
+  "id": "F03048",
+  "urteil": "BEHALTEN",
+  "begruendung": "Standardsignatur wird beim Mailversand per Beschriftung('signatur') angehaengt, falls kein Account-eigene Signatur, und im Abo-Brief genutzt.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:682",
+   "www/lib/class.erpapi.php:26137",
+   "classes/Modules/SubscriptionCycle/Wrapper/BusinessLetterWrapper.php:268"
+  ]
+ },
+ {
+  "id": "F03050",
+  "urteil": "BEHALTEN",
+  "begruendung": "MailSend schickt bei gesetztem bcc1 eine Kopie an diese Adresse.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:684",
+   "www/lib/class.erpapi.php:25312"
+  ]
+ },
+ {
+  "id": "F03051",
+  "urteil": "BEHALTEN",
+  "begruendung": "MailSend schickt bei gesetztem bcc2 eine Kopie an diese Adresse.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:685",
+   "www/lib/class.erpapi.php:25313"
+  ]
+ },
+ {
+  "id": "F03091",
+  "urteil": "BEHALTEN",
+  "begruendung": "Zentraler Artikelnummernkreis: GetNextArtikelnummer liest und fortschreibt den Wert.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:795",
+   "www/lib/class.erpapi.php:28100",
+   "www/lib/class.erpapi.php:28119"
+  ]
+ },
+ {
+  "id": "F03111",
+  "urteil": "BEHALTEN",
+  "begruendung": "Skontosatz in Rechnungen per Beschriftung('eigener_skontotext_re').",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:850",
+   "www/lib/class.erpapi.php:3993",
+   "www/lib/zahlungsweisen/rechnung.php:225"
+  ]
+ },
+ {
+  "id": "F03157",
+  "urteil": "BEHALTEN",
+  "begruendung": "GetStandardMarge() wird in Artikel-Preiskalkulation und Projekt-VK-Summe verwendet.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:967",
+   "www/lib/class.erpapi.php:24996",
+   "www/pages/artikel.php:4104",
+   "www/pages/projekt.php:2359"
+  ]
+ },
+ {
+  "id": "F03158",
+  "urteil": "BEHALTEN",
+  "begruendung": "Default-Erloeskonto in getErloesFirmendaten (Buchhaltung/Kontierung von Rechnungen/Gutschriften).",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:986",
+   "www/lib/class.erpapi.php:35044",
+   "www/lib/class.erpapi.php:35382"
+  ]
+ },
+ {
+  "id": "F03159",
+  "urteil": "BEHALTEN",
+  "begruendung": "Erloeskonto ermaessigt in getErloesFirmendaten und Positions-Kontierung.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:989",
+   "www/lib/class.erpapi.php:35037",
+   "www/lib/class.erpapi.php:35802"
+  ]
+ },
+ {
+  "id": "F03160",
+  "urteil": "BEHALTEN",
+  "begruendung": "Erloeskonto steuerfrei in getErloesFirmendaten.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:992",
+   "www/lib/class.erpapi.php:35020",
+   "www/lib/class.erpapi.php:35041"
+  ]
+ },
+ {
+  "id": "F03163",
+  "urteil": "BEHALTEN",
+  "begruendung": "Erloeskonto EU in getErloesFirmendaten und Positions-Kontierung.",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:999",
+   "www/lib/class.erpapi.php:34996",
+   "www/lib/class.erpapi.php:35808"
+  ]
+ }
+]

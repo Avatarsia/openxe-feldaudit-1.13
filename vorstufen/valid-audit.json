@@ -1,0 +1,103 @@
+[
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Artikel",
+    "label": "Artikelbilder in Übersicht",
+    "key": "artikel_bilder_uebersicht",
+    "status": "Valide",
+    "reason": "Statische End-to-End-Pruefung auf SHA 7835fcbaa99115d6a429e2f9d917e6e084bdbef0: Darstellung als benanntes Formfeld; POST wird ueber GetFirmaFieldsCheckbox in firmendaten.php:2203-2205 gelesen und als Integer in firmendaten_werte gespeichert (1238-1252). Checkbox steuert in ArtikelList die Auswahl der TableSearch artikeltabellebilder und anschliessendes Thumbnail-JavaScript; damit aendert sich die Artikeluebersicht. Kein Live-Test ausgefuehrt.",
+    "evidence": [
+      "www/pages/content/firmendaten.tpl:1251",
+      "www/pages/firmendaten.php:2203",
+      "www/pages/firmendaten.php:1252",
+      "www/pages/artikel.php:7000",
+      "www/pages/artikel.php:7002"
+    ],
+    "check": "Option speichern, Artikeluebersicht neu oeffnen; mit aktivierter Option Bildtabelle/Thumbnails vergleichen."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Belege",
+    "label": "Verkaufspreise auf VPE anpassen",
+    "key": "verkaufspreisevpe",
+    "status": "Valide",
+    "reason": "Statische End-to-End-Pruefung auf SHA 7835fcbaa99115d6a429e2f9d917e6e084bdbef0: Darstellung als benanntes Formfeld; POST wird ueber GetFirmaFieldsCheckbox in firmendaten.php:2203-2205 gelesen und als Integer in firmendaten_werte gespeichert (1238-1252). Inline-Mengeneditor ruft PruefeMengeVPE auf. Fuer Verkaufspositionen liest die Funktion diese Checkbox, bestimmt VPE und Staffelpreis, schreibt den Preis und liefert auf VPE gerundete Menge zurueck; YUI persistiert die Menge. Kein Live-Test ausgefuehrt.",
+    "evidence": [
+      "www/pages/content/firmendaten.tpl:1357",
+      "www/pages/firmendaten.php:2203",
+      "www/pages/firmendaten.php:1252",
+      "phpwf/plugins/class.yui.php:561",
+      "www/lib/class.erpapi.php:37909",
+      "www/lib/class.erpapi.php:37919",
+      "phpwf/plugins/class.yui.php:583"
+    ],
+    "check": "VK mit VPE 10 anlegen, Auftrag-Menge auf 13 setzen; mit Option 20 und angepassten Preis gegen deaktivierte Option 13 vergleichen."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Belege",
+    "label": "Einkaufspreise auf VPE anpassen",
+    "key": "einkaufspreisevpe",
+    "status": "Valide",
+    "reason": "Statische End-to-End-Pruefung auf SHA 7835fcbaa99115d6a429e2f9d917e6e084bdbef0: Darstellung als benanntes Formfeld; POST wird ueber GetFirmaFieldsCheckbox in firmendaten.php:2203-2205 gelesen und als Integer in firmendaten_werte gespeichert (1238-1252). Inline-Mengeneditor ruft PruefeMengeVPE auf. Im Zweig bestellung_position schaltet diese Checkbox die EK-VPE-Pruefung; GetEinkaufspreisArr liefert VPE, Preis wird aktualisiert und gerundete Menge zurueckgegeben und persistiert. Kein Live-Test ausgefuehrt.",
+    "evidence": [
+      "www/pages/content/firmendaten.tpl:1358",
+      "www/pages/firmendaten.php:2203",
+      "www/pages/firmendaten.php:1252",
+      "phpwf/plugins/class.yui.php:561",
+      "www/lib/class.erpapi.php:37925",
+      "www/lib/class.erpapi.php:37930",
+      "www/lib/class.erpapi.php:37935",
+      "phpwf/plugins/class.yui.php:583"
+    ],
+    "check": "EK mit VPE 10 anlegen, Bestellposition von Menge 13 bearbeiten; Option an/aus ergibt 20/13 und gegebenenfalls anderen Staffelpreis."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Sonstiges",
+    "label": "Paketmarke mit Waage",
+    "key": "paketmarke_mit_waage",
+    "status": "Valide",
+    "reason": "Statische End-to-End-Pruefung auf SHA 7835fcbaa99115d6a429e2f9d917e6e084bdbef0: Darstellung als benanntes Formfeld; POST wird ueber GetFirmaFieldsCheckbox in firmendaten.php:2203-2205 gelesen und als Integer in firmendaten_werte gespeichert (1238-1252). PaketmarkeGewichtForm liest die Checkbox; nur dann wird eine Adapterbox mit verwendenals=waage gesucht. Bei vorhandenem Geraet rendert die Funktion einen Waage-Button, Seriennummer und paketmarke_waage.tpl. Kein Live-Test ausgefuehrt.",
+    "evidence": [
+      "www/pages/content/firmendaten.tpl:1320",
+      "www/pages/firmendaten.php:2203",
+      "www/pages/firmendaten.php:1252",
+      "www/lib/class.erpapi.php:14548",
+      "www/lib/class.erpapi.php:14550",
+      "www/lib/class.erpapi.php:14558",
+      "www/lib/class.erpapi.php:14562"
+    ],
+    "check": "Mit eingerichteter Waagen-Adapterbox Option speichern und Paketmarkenformular oeffnen; Waage-Button erscheint nur aktiviert."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > Steuer / Währung > Währung",
+    "label": "Wechselkurs aus Rechnung für Gutschrift/[BEZEICHNUNGSTORNORECHNUNG]",
+    "key": "gutschriftkursvonrechnung",
+    "status": "Valide",
+    "reason": "Statische End-to-End-Pruefung auf SHA 7835fcbaa99115d6a429e2f9d917e6e084bdbef0: Darstellung als benanntes Formfeld; POST wird ueber GetFirmaFieldsCheckbox in firmendaten.php:2203-2205 gelesen und als Integer in firmendaten_werte gespeichert (1238-1252). Bei Typ gutschrift liest die Kursroutine rechnungid und den Kurs der Ursprungsrechnung. Wenn loadcurrencyrate deaktiviert bleibt und der Kurs der Gutschrift 0 ist, schreibt sie diesen Wert persistent in gutschrift.kurs. Kein Live-Test ausgefuehrt.",
+    "evidence": [
+      "www/pages/content/firmendaten.tpl:966",
+      "www/pages/firmendaten.php:2203",
+      "www/pages/firmendaten.php:1252",
+      "www/lib/class.erpapi.php:33636",
+      "www/lib/class.erpapi.php:33638",
+      "www/lib/class.erpapi.php:33641",
+      "www/lib/class.erpapi.php:33646",
+      "www/lib/class.erpapi.php:33653"
+    ],
+    "check": "loadcurrencyrate deaktivieren; Gutschrift mit kurs=0 aus Fremdwaehrungsrechnung erzeugen. Aktivierte Option uebernimmt Rechnungskurs; Ergebnis in gutschrift.kurs vergleichen."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > Nummernkreise",
+    "label": "Belegnummer numerisch sortieren",
+    "key": "belegnummersortierungint",
+    "status": "Valide",
+    "reason": "Statische End-to-End-Pruefung auf SHA 7835fcbaa99115d6a429e2f9d917e6e084bdbef0: Darstellung als benanntes Formfeld; POST wird ueber GetFirmaFieldsCheckbox in firmendaten.php:2203-2205 gelesen und als Integer in firmendaten_werte gespeichert (1238-1252). BelegnummerSortierung liefert bei aktiver Checkbox cast(belegnr as UNSIGNED) statt belegnr; AJAX-Livetabellensortierung ersetzt die Belegnummer-Sortierspalte durch diesen Ausdruck. Kein Live-Test ausgefuehrt.",
+    "evidence": [
+      "www/pages/content/firmendaten.tpl:817",
+      "www/pages/firmendaten.php:2203",
+      "www/pages/firmendaten.php:1252",
+      "www/lib/class.erpapi.php:1137",
+      "www/lib/class.erpapi.php:1139",
+      "www/pages/ajax.php:4564"
+    ],
+    "check": "Belege mit Nummern 10, 11, 100 sortieren; mit Option numerische Reihenfolge 10/11/100, ohne Option lexikalische Reihenfolge vergleichen."
+  }
+]

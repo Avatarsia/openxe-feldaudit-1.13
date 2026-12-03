@@ -1,0 +1,507 @@
+[
+ {
+  "id": "F01601",
+  "urteil": "BEHALTEN",
+  "begruendung": "JS alleauswaehlen() setzt alle Checkboxen der Tabelle #angebote, deren auswahl[] die Stapelverarbeitung in AngebotList verarbeitet.",
+  "belege": [
+   "www/pages/content/angebotuebersicht.tpl:52",
+   "www/pages/content/angebotuebersicht.tpl:78",
+   "www/pages/angebot.php:1885"
+  ]
+ },
+ {
+  "id": "F01602",
+  "urteil": "BEHALTEN",
+  "begruendung": "sel_aktion steuert switch in AngebotList (freigeben/storniert/versendet/beauftragt/abgelehnt/pdf/drucken) mit Statusaenderung/PDF/Druck.",
+  "belege": [
+   "www/pages/content/angebotuebersicht.tpl:53",
+   "www/pages/angebot.php:1884",
+   "www/pages/angebot.php:1899"
+  ]
+ },
+ {
+  "id": "F01603",
+  "urteil": "BEHALTEN",
+  "begruendung": "seldrucker wird gelesen und fuer BriefpapierHintergrundDisable sowie printer->Drucken im Fall drucken verwendet.",
+  "belege": [
+   "www/pages/content/angebotuebersicht.tpl:63",
+   "www/pages/angebot.php:1883",
+   "www/pages/angebot.php:1895",
+   "www/pages/angebot.php:2020"
+  ]
+ },
+ {
+  "id": "F01604",
+  "urteil": "BEHALTEN",
+  "begruendung": "Submit ausfuehren loest Stapelverarbeitung in AngebotList aus (GetPOST('ausfuehren') + Recht angebot/edit).",
+  "belege": [
+   "www/pages/content/angebotuebersicht.tpl:63",
+   "www/pages/angebot.php:1881"
+  ]
+ },
+ {
+  "id": "F01656",
+  "urteil": "BEHALTEN",
+  "begruendung": "aktiv wird gespeichert und von DigestAuth (nur aktive Accounts authentifizieren) sowie Event-Versand (a.aktiv=1) gelesen.",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:27",
+   "www/pages/api_account.php:230",
+   "classes/Modules/Api/Auth/DigestAuth.php:105",
+   "www/pages/api.php:12368"
+  ]
+ },
+ {
+  "id": "F01657",
+  "urteil": "BEHALTEN",
+  "begruendung": "bezeichnung ist Anzeigename des Accounts in Liste und Autocomplete (ajax.php) zur Auswahl in Uebertragungen.",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:31",
+   "www/pages/api_account.php:192",
+   "www/pages/ajax.php:3863"
+  ]
+ },
+ {
+  "id": "F01658",
+  "urteil": "BEHALTEN",
+  "begruendung": "projekt des API-Accounts wird in api.php gelesen, um den eigenen Nummernkreis des Projekts fuer per API angelegte Belege zu bestimmen.",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:35",
+   "www/pages/api_account.php:196",
+   "www/pages/api.php:4260"
+  ]
+ },
+ {
+  "id": "F01659",
+  "urteil": "BEHALTEN",
+  "begruendung": "remotedomain ist App-Name/Benutzername fuer Digest-Auth der API.",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:39",
+   "www/pages/api_account.php:182",
+   "classes/Modules/Api/Auth/DigestAuth.php:105"
+  ]
+ },
+ {
+  "id": "F01660",
+  "urteil": "BEHALTEN",
+  "begruendung": "initkey ist Passwort/Key fuer Digest-Auth und Hashbildung der API.",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:43",
+   "www/pages/api_account.php:183",
+   "classes/Modules/Api/Auth/DigestAuth.php:105",
+   "www/pages/api_account.php:149"
+  ]
+ },
+ {
+  "id": "F01661",
+  "urteil": "BEHALTEN",
+  "begruendung": "event_url wird in EventSendRequest als Ziel-URL fuer Event-Callbacks gelesen.",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:51",
+   "www/pages/api_account.php:185",
+   "www/pages/api.php:12488"
+  ]
+ },
+ {
+  "id": "F01662",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "importwarteschlange_name wird nur gespeichert/geladen; Getter getImportQueueName() und GetImportwarteschlange_Name() haben keine Aufrufer, api.php liest nur die alte Firmendaten-Migration.",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:55",
+   "www/pages/api_account.php:184",
+   "classes/Modules/ApiAccount/Data/ApiAccountData.php:164",
+   "www/pages/api.php:297"
+  ]
+ },
+ {
+  "id": "F01663",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "api_account.importwarteschlange hat keinen Leser: isImportQueueActive()/GetImportwarteschlange() ohne Aufrufer; nur Migration aus Firmendaten in api.php.",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:59",
+   "www/pages/api_account.php:180",
+   "classes/Modules/ApiAccount/Data/ApiAccountData.php:196",
+   "www/pages/api.php:296"
+  ]
+ },
+ {
+  "id": "F01664",
+  "urteil": "BEHALTEN",
+  "begruendung": "cleanutf8 wird ueber isCleanUtf8Active() in api.php gelesen und steuert die UTF8-Bereinigung eingehender XML-Daten.",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:63",
+   "www/pages/api_account.php:181",
+   "www/pages/api.php:8392",
+   "www/pages/api.php:8427"
+  ]
+ },
+ {
+  "id": "F01665",
+  "urteil": "BEHALTEN",
+  "begruendung": "ishtmltransformation wird ueber isHtmlTransformationActive() in api.php gelesen und schaltet HTML-Umwandlung der API-Daten.",
+  "belege": [
+   "www/pages/content/api_account_list.tpl:67",
+   "www/pages/api_account.php:186",
+   "www/pages/api.php:8393"
+  ]
+ },
+ {
+  "id": "F01666",
+  "urteil": "BEHALTEN",
+  "begruendung": "Suchfeld #appstore-search filtert per keyup clientseitig die App-Kacheln (searchAppsByPhrase in Appstore entry.js).",
+  "belege": [
+   "www/pages/content/appstore.tpl:12",
+   "classes/Modules/Appstore/www/js/entry.js:8",
+   "classes/Modules/Appstore/www/js/entry.js:65",
+   "classes/Modules/Appstore/www/js/entry.js:195"
+  ]
+ },
+ {
+  "id": "F01679",
+  "urteil": "BEHALTEN",
+  "begruendung": "Button ruft editUebersetzung(0) auf: AJAX cmd=getuebersetzung, Dialog speichert per cmd=saveuebersetzung in article_property_translation.",
+  "belege": [
+   "www/pages/content/artikel_artikeleigenschaften.tpl:26",
+   "www/pages/content/artikel_artikeleigenschaften.tpl:515",
+   "www/pages/artikel.php:2279",
+   "www/pages/artikel.php:2325",
+   "www/pages/artikel.php:2395"
+  ]
+ },
+ {
+  "id": "F01701",
+  "urteil": "BEHALTEN",
+  "begruendung": "Suchfeld #search filtert per keyup den aciTree der Artikelbaum-Ansicht (api.filter mit filterHook).",
+  "belege": [
+   "www/pages/content/artikel_baum.tpl:17",
+   "www/pages/content/artikel_baum.tpl:82",
+   "www/pages/content/artikel_baum.tpl:118"
+  ]
+ },
+ {
+  "id": "F01735",
+  "urteil": "BEHALTEN",
+  "begruendung": "menge wird in ArtikelEtiketten gelesen und als Druckmenge an EtikettenDrucker uebergeben.",
+  "belege": [
+   "www/pages/content/artikel_etiketten.tpl:29",
+   "www/pages/artikel.php:7767",
+   "www/pages/artikel.php:7866",
+   "www/pages/artikel.php:7889"
+  ]
+ },
+ {
+  "id": "F01737",
+  "urteil": "BEHALTEN",
+  "begruendung": "etikettenauswahl bestimmt die Etikettenvorlage fuer EtikettenDrucker.",
+  "belege": [
+   "www/pages/content/artikel_etiketten.tpl:32",
+   "www/pages/artikel.php:7773",
+   "www/pages/artikel.php:7889"
+  ]
+ },
+ {
+  "id": "F01738",
+  "urteil": "BEHALTEN",
+  "begruendung": "etikettendrucker wird als Zieldrucker an EtikettenDrucker uebergeben.",
+  "belege": [
+   "www/pages/content/artikel_etiketten.tpl:33",
+   "www/pages/artikel.php:7774",
+   "www/pages/artikel.php:7889"
+  ]
+ },
+ {
+  "id": "F01739",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "artikel.etikettautodruck wird nur gespeichert/angezeigt und in der API-Artikelressource ausgegeben; laut Hinweis nur fuer 'Schneller Wareneingang', dessen Modul (schneller_wareneingang.php) in 1.13 fehlt und das ohnehin nur autodrucketikett liest.",
+  "belege": [
+   "www/pages/content/artikel_etiketten.tpl:47",
+   "www/pages/artikel.php:7787",
+   "www/lib/class.erpapi.php:10163",
+   "classes/Modules/Api/Resource/ArticleResource.php:341"
+  ]
+ },
+ {
+  "id": "F01855",
+  "urteil": "BEHALTEN",
+  "begruendung": "Detail wird per AJAX in die Artikelbaum-Liste geladen; Formular artikelbaumfrm postet an action=list, wo bezeichnung bei speichern die Kategorie umbenennt bzw. anlegt.",
+  "belege": [
+   "www/pages/content/artikelbaum_detail.tpl:12",
+   "www/pages/content/artikelbaum_list.tpl:159",
+   "www/pages/artikelbaum.php:131",
+   "www/pages/artikelbaum.php:142"
+  ]
+ },
+ {
+  "id": "F01858",
+  "urteil": "BEHALTEN",
+  "begruendung": "Button ruft katloeschen() (setzt #loeschen=1, submit), ArtikelbaumList setzt artikelkategorien.geloescht=1.",
+  "belege": [
+   "www/pages/content/artikelbaum_detail.tpl:14",
+   "www/pages/content/artikelbaum_list.tpl:63",
+   "www/pages/artikelbaum.php:149",
+   "www/pages/artikelbaum.php:156"
+  ]
+ },
+ {
+  "id": "F01859",
+  "urteil": "BEHALTEN",
+  "begruendung": "bezeichnungunterkategorie legt bei speichernunter eine neue Unterkategorie mit parent=kat an.",
+  "belege": [
+   "www/pages/content/artikelbaum_detail.tpl:33",
+   "www/pages/artikelbaum.php:160",
+   "www/pages/artikelbaum.php:169"
+  ]
+ },
+ {
+  "id": "F01862",
+  "urteil": "BEHALTEN",
+  "begruendung": "Suchfeld #search filtert per keyup den aciTree der Kategorien (api.filter/filterHook).",
+  "belege": [
+   "www/pages/content/artikelbaum_list.tpl:15",
+   "www/pages/content/artikelbaum_list.tpl:84",
+   "www/pages/content/artikelbaum_list.tpl:120"
+  ]
+ },
+ {
+  "id": "F01951",
+  "urteil": "BEHALTEN",
+  "begruendung": "Checkbox wird per AJAX an action=copysave gesendet; ArtikelCopySave -> ArticleService::CopyArticle kopiert bei purchasePrices die Einkaufspreise.",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:51",
+   "www/pages/content/artikeluebersicht.tpl:115",
+   "www/pages/artikel.php:5220",
+   "classes/Modules/Article/Service/ArticleService.php:51"
+  ]
+ },
+ {
+  "id": "F01952",
+  "urteil": "REPARIEREN",
+  "begruendung": "editverkaufspreise wird an CopyArticle(sellingPrices) weitergereicht, aber ArtikelCopySave prueft faelschlich $einkaufspreise <= 0: Verkaufspreise werden nur kopiert, wenn auch Einkaufspreise angehakt sind (Copy-Paste-Fehler).",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:55",
+   "www/pages/artikel.php:5233",
+   "www/pages/artikel.php:5253",
+   "classes/Modules/Article/Service/ArticleService.php:61"
+  ]
+ },
+ {
+  "id": "F01953",
+  "urteil": "BEHALTEN",
+  "begruendung": "editdateien steuert in CopyArticle das Kopieren der Dateiverknuepfungen.",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:59",
+   "www/pages/artikel.php:5222",
+   "classes/Modules/Article/Service/ArticleService.php:71"
+  ]
+ },
+ {
+  "id": "F01954",
+  "urteil": "BEHALTEN",
+  "begruendung": "editeigenschaften steuert in CopyArticle das Kopieren der Artikeleigenschaften.",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:63",
+   "www/pages/artikel.php:5223",
+   "classes/Modules/Article/Service/ArticleService.php:96"
+  ]
+ },
+ {
+  "id": "F01955",
+  "urteil": "BEHALTEN",
+  "begruendung": "editanweisungen steuert in CopyArticle das Kopieren der artikel_arbeitsanweisung-Zeilen.",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:67",
+   "www/pages/artikel.php:5224",
+   "classes/Modules/Article/Service/ArticleService.php:105"
+  ]
+ },
+ {
+  "id": "F01956",
+  "urteil": "BEHALTEN",
+  "begruendung": "editstuecklisten steuert in CopyArticle das Kopieren der Stueckliste.",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:71",
+   "www/pages/artikel.php:5225",
+   "classes/Modules/Article/Service/ArticleService.php:34"
+  ]
+ },
+ {
+  "id": "F01957",
+  "urteil": "BEHALTEN",
+  "begruendung": "editfreifelderuebersetzung steuert in CopyArticle (customFields) das Kopieren der artikel_freifelder.",
+  "belege": [
+   "www/pages/content/artikeluebersicht.tpl:75",
+   "www/pages/artikel.php:5226",
+   "classes/Modules/Article/Service/ArticleService.php:115"
+  ]
+ },
+ {
+  "id": "F01966",
+  "urteil": "BEHALTEN",
+  "begruendung": "aufgabe wird per AufgabenEditSave (cmd=save) in aufgabe.aufgabe gespeichert und ist Titel in allen Aufgabenlisten.",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:16",
+   "www/pages/content/aufgaben_popup.tpl:407",
+   "www/pages/aufgaben.php:2058",
+   "www/pages/aufgaben.php:1917"
+  ]
+ },
+ {
+  "id": "F01969",
+  "urteil": "BEHALTEN",
+  "begruendung": "Ansprechpartner wird validiert, als aufgabe.ansprechpartner_id gespeichert und beim Oeffnen der Aufgabe wieder angezeigt; nur Informationsfeld ohne Folgeverarbeitung (Liste/PDF/Mail lesen es nicht).",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:28",
+   "www/pages/aufgaben.php:1810",
+   "www/pages/aufgaben.php:1918",
+   "www/pages/aufgaben.php:1578",
+   "www/pages/aufgaben.php:1650"
+  ]
+ },
+ {
+  "id": "F01973",
+  "urteil": "BEHALTEN",
+  "begruendung": "status wird gespeichert; abgeschlossen loest Abschlusslogik aus, Listenfilter werten status aus.",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:51",
+   "www/pages/aufgaben.php:1829",
+   "www/pages/aufgaben.php:1925",
+   "www/pages/aufgaben.php:180"
+  ]
+ },
+ {
+  "id": "F01974",
+  "urteil": "BEHALTEN",
+  "begruendung": "prio wird gespeichert und in der Aufgabenliste zur Hervorhebung ausgewertet (a.prio=1).",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:61",
+   "www/pages/aufgaben.php:1814",
+   "www/pages/aufgaben.php:150"
+  ]
+ },
+ {
+  "id": "F01975",
+  "urteil": "BEHALTEN",
+  "begruendung": "dauer wird als aufgabe.stunden gespeichert und in Aufgabenlisten/Pinwand angezeigt.",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:68",
+   "www/pages/aufgaben.php:1815",
+   "www/pages/aufgaben.php:154",
+   "www/pages/aufgaben.php:646"
+  ]
+ },
+ {
+  "id": "F01978",
+  "urteil": "BEHALTEN",
+  "begruendung": "intervall_tage steuert AbschlussAufgabe (Wiederholung kopieren) und Listenfilter fuer wiederkehrende Aufgaben.",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:79",
+   "www/pages/aufgaben.php:1818",
+   "www/lib/class.erpapi.php:30560",
+   "www/pages/aufgaben.php:177"
+  ]
+ },
+ {
+  "id": "F01979",
+  "urteil": "BEHALTEN",
+  "begruendung": "zeiterfassung_pflicht: beim Abschliessen wird automatisch eine Arbeitszeit (AddArbeitszeit) gebucht.",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:88",
+   "www/pages/aufgaben.php:1819",
+   "www/pages/aufgaben.php:805",
+   "www/pages/aufgaben.php:812"
+  ]
+ },
+ {
+  "id": "F01980",
+  "urteil": "BEHALTEN",
+  "begruendung": "zeiterfassung_abrechnung wird als Abrechnen-Flag an AddArbeitszeit uebergeben und in der Liste angezeigt.",
+  "belege": [
+   "www/pages/content/aufgaben_popup.tpl:90",
+   "www/pages/aufgaben.php:1820",
+   "www/pages/aufgaben.php:813",
+   "www/pages/aufgaben.php:581"
+  ]
+ },
+ {
+  "id": "F02024",
+  "urteil": "BEHALTEN",
+  "begruendung": "menge wird in AuftragEAN gelesen (Default 1) und mit dem Scan via writeArticleToSession als Positionsmenge vorgemerkt.",
+  "belege": [
+   "www/pages/content/auftrag_ean.tpl:6",
+   "www/pages/auftrag.php:1178",
+   "www/pages/auftrag.php:1200"
+  ]
+ },
+ {
+  "id": "F02025",
+  "urteil": "BEHALTEN",
+  "begruendung": "scanner (Artikelnummer/EAN) wird in AuftragEAN gelesen und per ScanArticleService in die Session-Positionsliste geschrieben, spaeter als Auftragspositionen gespeichert.",
+  "belege": [
+   "www/pages/content/auftrag_ean.tpl:7",
+   "www/pages/auftrag.php:1177",
+   "www/pages/auftrag.php:1200",
+   "www/pages/auftrag.php:1218"
+  ]
+ },
+ {
+  "id": "F02026",
+  "urteil": "BEHALTEN",
+  "begruendung": "sumposition waehlt beim Positionen-hinzufuegen saveSumedPositions (gleiche Artikel summiert) statt savePositions.",
+  "belege": [
+   "www/pages/content/auftrag_ean.tpl:9",
+   "www/pages/auftrag.php:1181",
+   "www/pages/auftrag.php:1215"
+  ]
+ },
+ {
+  "id": "F02080",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=vorkommissionieren startet fuer markierte Auftraege die Kommissionierung (Kommissionieren() mit Lagerplatz, Scheindruck, Etikettendruck).",
+  "belege": [
+   "www/pages/content/auftrag_versandzentrum.tpl:14",
+   "www/pages/auftrag.php:6550",
+   "www/pages/auftrag.php:6705",
+   "www/pages/auftrag.php:6766"
+  ]
+ },
+ {
+  "id": "F02081",
+  "urteil": "REPARIEREN",
+  "begruendung": "submit=vorkommissionieren_ohne_etiketten setzt nur $vorkommissionieren_ohne_etiketten=true, die Variable wird nie gelesen; Kommissionieren_etiketten_drucken() laeuft trotzdem unbedingt, Button verhaelt sich identisch zu Vorkommissionieren.",
+  "belege": [
+   "www/pages/content/auftrag_versandzentrum.tpl:15",
+   "www/pages/auftrag.php:6702",
+   "www/pages/auftrag.php:6703",
+   "www/pages/auftrag.php:6777"
+  ]
+ },
+ {
+  "id": "F02082",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=versandstarten (Autoversand: Lieferschein, Rechnung, Lagerbuchung bzw. Markierung fuer Cronjob) wird in case 'versandstarten' verarbeitet.",
+  "belege": [
+   "www/pages/content/auftrag_versandzentrum.tpl:16",
+   "www/pages/auftrag.php:6579"
+  ]
+ },
+ {
+  "id": "F02087",
+  "urteil": "BEHALTEN",
+  "begruendung": "#autoalle markiert per change-Handler alle auswahl[]-Checkboxen der Tabelle auftraegeoffeneauto fuer die Stapelverarbeitung.",
+  "belege": [
+   "www/pages/content/auftrag_versandzentrum.tpl:56",
+   "www/pages/content/auftrag_versandzentrum.tpl:98",
+   "www/pages/auftrag.php:6563"
+  ]
+ },
+ {
+  "id": "F02089",
+  "urteil": "BEHALTEN",
+  "begruendung": "entfernen setzt fuer markierte auswahlcronjob[] (Tabelle auftraegeoffeneautowartend) cronjobkommissionierung=0 zurueck.",
+  "belege": [
+   "www/pages/content/auftrag_versandzentrum.tpl:70",
+   "www/pages/auftrag.php:717",
+   "www/pages/auftrag.php:6553",
+   "www/pages/auftrag.php:6557"
+  ]
+ }
+]

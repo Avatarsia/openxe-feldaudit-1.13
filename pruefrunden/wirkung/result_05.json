@@ -1,0 +1,477 @@
+[
+ {
+  "id": "F02120",
+  "urteil": "BEHALTEN",
+  "begruendung": "alleauswaehlen() markiert alle Checkboxen in #auftraege; die auswahl[] werden von der Stapelverarbeitung in AuftragList gelesen.",
+  "belege": [
+   "www/pages/content/auftraguebersicht.tpl:84",
+   "www/pages/content/auftraguebersicht.tpl:145",
+   "www/pages/auftrag.php:6884"
+  ]
+ },
+ {
+  "id": "F02121",
+  "urteil": "BEHALTEN",
+  "begruendung": "sel_aktion steuert switch der Stapelverarbeitung (freigeben, storniert, fastlane, mail, drucken, pdf ...) mit Statusaenderung/Druck/PDF.",
+  "belege": [
+   "www/pages/content/auftraguebersicht.tpl:85",
+   "www/pages/auftrag.php:6883",
+   "www/pages/auftrag.php:6899"
+  ]
+ },
+ {
+  "id": "F02122",
+  "urteil": "BEHALTEN",
+  "begruendung": "seldrucker wird gelesen und fuer BriefpapierHintergrundDisable sowie printer->Drucken bei Aktion drucken verwendet.",
+  "belege": [
+   "www/pages/content/auftraguebersicht.tpl:99",
+   "www/pages/auftrag.php:6882",
+   "www/pages/auftrag.php:7110"
+  ]
+ },
+ {
+  "id": "F02123",
+  "urteil": "BEHALTEN",
+  "begruendung": "Submit ausfuehren ist die Bedingung fuer die gesamte Stapelverarbeitung in auftrag.php.",
+  "belege": [
+   "www/pages/content/auftraguebersicht.tpl:99",
+   "www/pages/auftrag.php:6880"
+  ]
+ },
+ {
+  "id": "F02324",
+  "urteil": "BEHALTEN",
+  "begruendung": "alleauswaehlen() markiert alle Checkboxen in #bestellungen; auswahl[] wird von der Stapelverarbeitung in bestellung.php gelesen.",
+  "belege": [
+   "www/pages/content/bestellunguebersicht.tpl:69",
+   "www/pages/content/bestellunguebersicht.tpl:90",
+   "www/pages/bestellung.php:1798"
+  ]
+ },
+ {
+  "id": "F02325",
+  "urteil": "BEHALTEN",
+  "begruendung": "sel_aktion steuert switch (mail, freigeben, versendet, abgeschlossen, drucken, pdf) der Bestell-Stapelverarbeitung.",
+  "belege": [
+   "www/pages/content/bestellunguebersicht.tpl:70",
+   "www/pages/bestellung.php:1797",
+   "www/pages/bestellung.php:1805"
+  ]
+ },
+ {
+  "id": "F02326",
+  "urteil": "BEHALTEN",
+  "begruendung": "seldrucker wird gelesen und bei Aktion drucken an printer->Drucken uebergeben.",
+  "belege": [
+   "www/pages/content/bestellunguebersicht.tpl:78",
+   "www/pages/bestellung.php:1796",
+   "www/pages/bestellung.php:1954"
+  ]
+ },
+ {
+  "id": "F02327",
+  "urteil": "BEHALTEN",
+  "begruendung": "Submit ausfuehren ist die Bedingung der Bestell-Stapelverarbeitung.",
+  "belege": [
+   "www/pages/content/bestellunguebersicht.tpl:78",
+   "www/pages/bestellung.php:1794"
+  ]
+ },
+ {
+  "id": "F02335",
+  "urteil": "BEHALTEN",
+  "begruendung": "#autoalle markiert alle auswahl[]-Checkboxen der Tabelle bestellvorschlag_list; diese verarbeitet die Aktion bestellungen_erzeugen.",
+  "belege": [
+   "www/pages/content/bestellvorschlag_list.tpl:98",
+   "www/pages/content/bestellvorschlag_list.tpl:114",
+   "www/pages/bestellvorschlag.php:405"
+  ]
+ },
+ {
+  "id": "F02149",
+  "urteil": "BEHALTEN",
+  "begruendung": "#backup-importer wird von automatisch geladenem backup.js per chunkedUpload an backup/importer&cmd=upload gesendet; BackupImporter speichert die Datei in backup/snapshots und legt bei cmd=completed einen backup-Datensatz an. Hinweis: Menue-Eintrag zur Action ist auskommentiert, Route aber registriert.",
+  "belege": [
+   "www/pages/content/backup_upload.tpl:14",
+   "classes/Modules/Backup/www/js/backup.js:494",
+   "www/pages/backup.php:147",
+   "www/pages/backup.php:172",
+   "phpwf/plugins/class.modulescriptcache.php:470"
+  ]
+ },
+ {
+  "id": "F02175",
+  "urteil": "BEHALTEN",
+  "begruendung": "username[] wird gefiltert (erstes befuelltes Element) und per UPDATE user SET username gespeichert.",
+  "belege": [
+   "www/pages/content/benutzer_create.tpl:36",
+   "www/pages/benutzer.php:600",
+   "www/pages/benutzer.php:397"
+  ]
+ },
+ {
+  "id": "F02179",
+  "urteil": "BEHALTEN",
+  "begruendung": "repassword wird gegen password validiert (Fehlermeldung bei Abweichung) und von PasswordCheck genutzt.",
+  "belege": [
+   "www/pages/content/benutzer_create.tpl:40",
+   "www/pages/benutzer.php:628",
+   "www/pages/benutzer.php:338",
+   "www/pages/benutzer.php:550"
+  ]
+ },
+ {
+  "id": "F02188",
+  "urteil": "BEHALTEN",
+  "begruendung": "#rfidsel waehlt die Adapterbox; loadrfid sendet seriennummer an cmd=getrfid, das damit das Geraet filtert und die RFID ausliest.",
+  "belege": [
+   "www/pages/content/benutzer_create.tpl:61",
+   "www/pages/content/benutzer_create.tpl:361",
+   "www/pages/benutzer.php:259"
+  ]
+ },
+ {
+  "id": "F02189",
+  "urteil": "BEHALTEN",
+  "begruendung": "Einlesen ruft loadrfid(0) -> AJAX cmd=getrfid liest RFID von Adapterbox und fuellt #rfidtag, das gespeichert wird.",
+  "belege": [
+   "www/pages/content/benutzer_create.tpl:61",
+   "www/pages/content/benutzer_create.tpl:354",
+   "www/pages/benutzer.php:255",
+   "www/pages/benutzer.php:617"
+  ]
+ },
+ {
+  "id": "F02196",
+  "urteil": "BEHALTEN",
+  "begruendung": "sprachebevorzugen wird gespeichert und von ACL/User-Plugin fuer die Sprachauswahl gelesen.",
+  "belege": [
+   "www/pages/content/benutzer_create.tpl:78",
+   "www/pages/benutzer.php:641",
+   "www/pages/benutzer.php:409",
+   "phpwf/plugins/class.acl.php:385"
+  ]
+ },
+ {
+  "id": "F02216",
+  "urteil": "BEHALTEN",
+  "begruendung": "Hochgeladene JSON-Rechtedatei wird ausgewertet und in userrights eingefuegt/aktualisiert (Formular multipart). Schleife laeuft mit <= einen Index zu weit (nur Warnung).",
+  "belege": [
+   "www/pages/content/benutzer_create.tpl:116",
+   "www/pages/content/benutzer_create.tpl:26",
+   "www/pages/benutzer.php:277",
+   "www/pages/benutzer.php:284"
+  ]
+ },
+ {
+  "id": "F02231",
+  "urteil": "BEHALTEN",
+  "begruendung": "menge wird mit dem gescannten Artikel per writeArticleToSession gemerkt und spaeter per savePositions als Bestellposition gespeichert (Default 1).",
+  "belege": [
+   "www/pages/content/bestellung_ean.tpl:5",
+   "www/pages/bestellung.php:2468",
+   "www/pages/bestellung.php:2485",
+   "www/pages/bestellung.php:2499"
+  ]
+ },
+ {
+  "id": "F02232",
+  "urteil": "BEHALTEN",
+  "begruendung": "scanner (Artikelnummer/EAN) wird gelesen und der Artikel in die Scan-Session geschrieben, die als Positionen gespeichert wird.",
+  "belege": [
+   "www/pages/content/bestellung_ean.tpl:6",
+   "www/pages/bestellung.php:2467",
+   "www/pages/bestellung.php:2478"
+  ]
+ },
+ {
+  "id": "F02413",
+  "urteil": "BEHALTEN",
+  "begruendung": "#chckHead markiert alle .chcktbl-Checkboxen (artikelmarkiert[]) der Tabelle manuellagerlampe; die Ampel-Buttons aktualisieren diese Artikel.",
+  "belege": [
+   "www/pages/content/checkbox.tpl:2",
+   "www/pages/content/checkbox.tpl:21",
+   "www/pages/artikel.php:184",
+   "www/pages/artikel.php:3009"
+  ]
+ },
+ {
+  "id": "F02414",
+  "urteil": "BEHALTEN",
+  "begruendung": "#chckHead2 setzt die .chcktbl2-Checkboxen der Tabelle autolagerlampe, die per Speichern (aktivieren) autolagerlampe schreiben. Schwaeche: nutzt attr('checked') statt prop, wirkt daher nicht auf bereits manuell geklickte Checkboxen.",
+  "belege": [
+   "www/pages/content/checkbox2.tpl:2",
+   "www/pages/content/checkbox2.tpl:18",
+   "www/pages/artikel.php:263",
+   "www/pages/artikel.php:3030"
+  ]
+ },
+ {
+  "id": "F02418",
+  "urteil": "BEHALTEN",
+  "begruendung": "surcharge-position-type wird per setConfigurationData gespeichert; der Kalkulator (Hook ANABREGSNeuberechnen_1) waehlt damit Einzel- vs. Sammelposition.",
+  "belege": [
+   "www/pages/content/coppersurcharge_list.tpl:23",
+   "www/pages/coppersurcharge.php:95",
+   "classes/Modules/CopperSurcharge/Service/CopperSurchargeCalculator.php:75",
+   "www/pages/coppersurcharge.php:76"
+  ]
+ },
+ {
+  "id": "F02419",
+  "urteil": "BEHALTEN",
+  "begruendung": "surcharge-document-conversion wird gespeichert und im Kalkulator fuer das Bezugsdatum bei Angebot->Auftrag ausgewertet.",
+  "belege": [
+   "www/pages/content/coppersurcharge_list.tpl:33",
+   "www/pages/coppersurcharge.php:96",
+   "classes/Modules/CopperSurcharge/Service/CopperSurchargeCalculator.php:609"
+  ]
+ },
+ {
+  "id": "F02420",
+  "urteil": "BEHALTEN",
+  "begruendung": "surcharge-invoice wird gespeichert und im Kalkulator fuer die Datumsbasis der Rechnungs-Kupferzuschlaege ausgewertet.",
+  "belege": [
+   "www/pages/content/coppersurcharge_list.tpl:42",
+   "www/pages/coppersurcharge.php:97",
+   "classes/Modules/CopperSurcharge/Service/CopperSurchargeCalculator.php:579"
+  ]
+ },
+ {
+  "id": "F02421",
+  "urteil": "BEHALTEN",
+  "begruendung": "Radio surcharge-maintenance-type=0 (Pflege in App) wird gespeichert und steuert in HandleCopperSurcharge die Positionsermittlung.",
+  "belege": [
+   "www/pages/content/coppersurcharge_list.tpl:54",
+   "www/pages/coppersurcharge.php:109",
+   "www/pages/coppersurcharge.php:213"
+  ]
+ },
+ {
+  "id": "F02422",
+  "urteil": "BEHALTEN",
+  "begruendung": "Radio surcharge-maintenance-type=1 (Pflege im Artikel) wird gespeichert und steuert in HandleCopperSurcharge die Positionsermittlung.",
+  "belege": [
+   "www/pages/content/coppersurcharge_list.tpl:57",
+   "www/pages/coppersurcharge.php:109",
+   "www/pages/coppersurcharge.php:217"
+  ]
+ },
+ {
+  "id": "F02424",
+  "urteil": "BEHALTEN",
+  "begruendung": "surcharge-delivery-costs wird gespeichert und als Prozentaufschlag in der Zuschlagsberechnung verwendet.",
+  "belege": [
+   "www/pages/content/coppersurcharge_list.tpl:72",
+   "www/pages/coppersurcharge.php:101",
+   "classes/Modules/CopperSurcharge/Service/CopperSurchargeCalculator.php:509"
+  ]
+ },
+ {
+  "id": "F02425",
+  "urteil": "BEHALTEN",
+  "begruendung": "surcharge-copper-base-standard wird gespeichert und in getCopperBase als Standard-Kupferbasis verwendet.",
+  "belege": [
+   "www/pages/content/coppersurcharge_list.tpl:76",
+   "www/pages/coppersurcharge.php:107",
+   "classes/Modules/CopperSurcharge/Service/CopperSurchargeCalculator.php:550"
+  ]
+ },
+ {
+  "id": "F02426",
+  "urteil": "BEHALTEN",
+  "begruendung": "surcharge-copper-base (Artikel-Freifeld) wird gespeichert und in getCopperBase als artikelspezifische Kupferbasis gelesen.",
+  "belege": [
+   "www/pages/content/coppersurcharge_list.tpl:81",
+   "www/pages/coppersurcharge.php:103",
+   "classes/Modules/CopperSurcharge/Service/CopperSurchargeCalculator.php:552"
+  ]
+ },
+ {
+  "id": "F02432",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Wert wird als systemconfig dataprotection/googleanalytics gespeichert, aber isGoogleAnalyticsActive() wird nirgends aufgerufen; kein Analytics-Code im Repo.",
+  "belege": [
+   "www/pages/content/dataprotection_services.tpl:27",
+   "www/pages/dataprotection.php:60",
+   "www/pages/dataprotection.php:113"
+  ]
+ },
+ {
+  "id": "F02433",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Wert dataprotection/improvement wird gespeichert, isImprovementProgramActive() hat keinen Aufrufer (Xentral-Altlast).",
+  "belege": [
+   "www/pages/content/dataprotection_services.tpl:42",
+   "www/pages/dataprotection.php:65",
+   "www/pages/dataprotection.php:143"
+  ]
+ },
+ {
+  "id": "F02434",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Wert dataprotection/hubspot wird gespeichert, isHubspotActive() hat keinen Aufrufer; das Hubspot-CRM-Modul liest den Schluessel nicht.",
+  "belege": [
+   "www/pages/content/dataprotection_services.tpl:57",
+   "www/pages/dataprotection.php:70",
+   "www/pages/dataprotection.php:158"
+  ]
+ },
+ {
+  "id": "F02435",
+  "urteil": "REPARIEREN",
+  "begruendung": "Einziger Leser isZenDeskActive() in eproosystem blendet bei aktivem ZenDesk (Default 1) nur den Sidebar-Eintrag Hilfe aus; ein ZenDesk-Chat existiert nicht. Effekt ist fachlich verdreht; beim Entfernen bliebe Hilfe dauerhaft versteckt, daher Leser mitkorrigieren.",
+  "belege": [
+   "www/pages/content/dataprotection_services.tpl:73",
+   "www/pages/dataprotection.php:75",
+   "www/pages/dataprotection.php:128",
+   "www/eproosystem.php:497",
+   "www/eproosystem.php:502"
+  ]
+ },
+ {
+  "id": "F02444",
+  "urteil": "BEHALTEN",
+  "begruendung": "datatablelabel_title wird per datatablelabel-module.js an DataTableLabelsEdit (title) gesendet und in label_type.title gespeichert (Label-Anzeige).",
+  "belege": [
+   "www/pages/content/datatablelabels_list.tpl:24",
+   "classes/Modules/Label/www/js/datatablelabel-module.js:182",
+   "www/pages/datatablelabels.php:382",
+   "www/pages/datatablelabels.php:651"
+  ]
+ },
+ {
+  "id": "F02445",
+  "urteil": "BEHALTEN",
+  "begruendung": "datatablelabel_type wird als Kennung (type) gesendet, validiert und in label_type.type gespeichert; Labels werden ueber type referenziert.",
+  "belege": [
+   "www/pages/content/datatablelabels_list.tpl:29",
+   "classes/Modules/Label/www/js/datatablelabel-module.js:181",
+   "www/pages/datatablelabels.php:381",
+   "www/pages/datatablelabels.php:651"
+  ]
+ },
+ {
+  "id": "F02446",
+  "urteil": "BEHALTEN",
+  "begruendung": "datatablelabel_group wird als label_group_id gespeichert; LabelGateway filtert verfuegbare Labels pro Referenztabelle ueber diese Gruppe.",
+  "belege": [
+   "www/pages/content/datatablelabels_list.tpl:36",
+   "classes/Modules/Label/www/js/datatablelabel-module.js:183",
+   "www/pages/datatablelabels.php:383",
+   "classes/Modules/Label/LabelGateway.php:63"
+  ]
+ },
+ {
+  "id": "F02452",
+  "urteil": "BEHALTEN",
+  "begruendung": "sortmodus ist TableSearchFilter der Tabelle datei_list_referer; aktiv sortiert er nach s.sort und blendet Hoch/Runter-Pfeile (dateiup/dateidown) ein.",
+  "belege": [
+   "www/pages/content/datei_list_referer_filter.tpl:7",
+   "phpwf/plugins/class.yui.php:4240",
+   "phpwf/plugins/class.yui.php:4292"
+  ]
+ },
+ {
+  "id": "F02467",
+  "urteil": "BEHALTEN",
+  "begruendung": "upload wird in DateienEdit per DateiUploadNeuVersion -> FilesFromUploadtoDMS als neue Dateiversion (AddDateiVersion) gespeichert.",
+  "belege": [
+   "www/pages/content/datei_neudirekt.tpl:22",
+   "www/pages/dateien.php:320",
+   "www/pages/dateien.php:418",
+   "phpwf/plugins/class.yui.php:14636"
+  ]
+ },
+ {
+  "id": "F02470",
+  "urteil": "BEHALTEN",
+  "begruendung": "stichwort wird bei Einzel-Upload gelesen und per AddDateiStichwort als Dateityp-Zuordnung zum Objekt gespeichert; Optionen werden auch fuer Drag&Drop-Zeilen kopiert.",
+  "belege": [
+   "www/pages/content/datei_neudirekt.tpl:39",
+   "phpwf/plugins/class.yui.php:14291",
+   "phpwf/plugins/class.yui.php:14623"
+  ]
+ },
+ {
+  "id": "F02477",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Abbrechen schaltet nur per JS auf Tab 0 zurueck, ohne Formular-Reset oder Serveraktion; derselbe Effekt per Tab-Klick. Reine Navigationshilfe.",
+  "belege": [
+   "www/pages/content/datei_neudirekt.tpl:86",
+   "www/pages/content/datei.tpl:1"
+  ]
+ },
+ {
+  "id": "F02489",
+  "urteil": "BEHALTEN",
+  "begruendung": "upload wird in DocscanUploadHandling gelesen und per CreateDatei + AddDateiStichwort('DocScan') gespeichert.",
+  "belege": [
+   "www/pages/content/datei_neudirekt2.tpl:21",
+   "www/pages/docscan.php:137",
+   "www/pages/docscan.php:176",
+   "www/pages/docscan.php:192"
+  ]
+ },
+ {
+  "id": "F02491",
+  "urteil": "BEHALTEN",
+  "begruendung": "beschreibung wird gelesen und als Dateibeschreibung an CreateDatei uebergeben.",
+  "belege": [
+   "www/pages/content/datei_neudirekt2.tpl:30",
+   "www/pages/docscan.php:179",
+   "www/pages/docscan.php:192"
+  ]
+ },
+ {
+  "id": "F02492",
+  "urteil": "BEHALTEN",
+  "begruendung": "stichwort wird gelesen und per AddDateiStichwort als Dateityp gespeichert.",
+  "belege": [
+   "www/pages/content/datei_neudirekt2.tpl:38",
+   "www/pages/docscan.php:180",
+   "www/pages/docscan.php:196"
+  ]
+ },
+ {
+  "id": "F02535",
+  "urteil": "BEHALTEN",
+  "begruendung": "datatable-filter show-all fuer docscan_files; DocScanFilesDataTable entfernt bei aktivem Filter die Einschraenkung auf nicht zugeordnete Dateien.",
+  "belege": [
+   "www/pages/content/docscan_list.tpl:19",
+   "classes/Modules/DocumentScanner/DataTable/DocScanFilesDataTable.php:157"
+  ]
+ },
+ {
+  "id": "F02522",
+  "urteil": "BEHALTEN",
+  "begruendung": "optionen wird bei Vorschau gelesen und leitet auf die registrierten Actions lager/adresse/artikel (Bereinigung bzw. Wiederherstellung) weiter.",
+  "belege": [
+   "www/pages/content/datenbankbereinigen_list.tpl:14",
+   "www/pages/datenbankbereinigen.php:137",
+   "www/pages/datenbankbereinigen.php:142",
+   "www/pages/datenbankbereinigen.php:112"
+  ]
+ },
+ {
+  "id": "F02730",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "beta-agreement ruft sendBeta(), das upgradesystemclient2_includekey.php einbindet; die Datei fehlt im Repo, $updateResultStatus bleibt null und es folgt immer die Fehlermeldung. Xentral-Beta-Programm ohne Backend.",
+  "belege": [
+   "www/pages/content/einstellungen_betaprogram.tpl:73",
+   "www/pages/einstellungen.php:114",
+   "www/pages/einstellungen.php:66",
+   "www/pages/einstellungen.php:77"
+  ]
+ },
+ {
+  "id": "F02785",
+  "urteil": "BEHALTEN",
+  "begruendung": "Hochgeladenes Bild wird per getimagesize/base64 in einen fertigen <image>-Etikettenbefehl umgewandelt und angezeigt (Hilfswerkzeug fuer Etikettenvorlagen).",
+  "belege": [
+   "www/pages/content/etiketten_bild.tpl:15",
+   "www/pages/etiketten.php:94",
+   "www/pages/etiketten.php:103"
+  ]
+ }
+]

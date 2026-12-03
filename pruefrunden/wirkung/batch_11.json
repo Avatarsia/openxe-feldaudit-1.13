@@ -1,0 +1,315 @@
+[
+ {
+  "id": "F06601",
+  "pfad": "Einstellungen › {|Zahlungsweisen|}",
+  "beschriftung": "Bezeichnung",
+  "schluessel": "bezeichnung",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/zahlungsweisen_edit.tpl:14",
+   "www/pages/_gen/zahlungsweisen.php:40",
+   "www/pages/zahlungsweisen.php:1161",
+   "www/pages/zahlungsweisen.php:840"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=zahlungsweisen&action=edit&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld bezeichnung (input/text) an www/pages/content/zahlungsweisen_edit.tpl:14: Renderaufruf in www/pages/_gen/zahlungsweisen.php::zahlungsweisenedit (registrierte Action edit), www/pages/zahlungsweisen.php::zahlungsweisenedit (registrierte Action edit). Formularziele: zahlungsweisen/edit (POST), zahlungsweisen/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer bezeichnung ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht a",
+  "laufzeit": []
+ },
+ {
+  "id": "F06604",
+  "pfad": "Einstellungen › {|Zahlungsweisen|}",
+  "beschriftung": "Text auf Beleg",
+  "schluessel": "freitext",
+  "typ": "textarea",
+  "belege": [
+   "www/pages/content/zahlungsweisen_edit.tpl:17",
+   "www/pages/_gen/zahlungsweisen.php:40",
+   "www/pages/zahlungsweisen.php:1161",
+   "www/pages/zahlungsweisen.php:849"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=zahlungsweisen&action=edit&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld freitext (textarea/textarea) an www/pages/content/zahlungsweisen_edit.tpl:17: Renderaufruf in www/pages/_gen/zahlungsweisen.php::zahlungsweisenedit (registrierte Action edit), www/pages/zahlungsweisen.php::zahlungsweisenedit (registrierte Action edit). Formularziele: zahlungsweisen/edit (POST), zahlungsweisen/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer freitext ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht ",
+  "laufzeit": []
+ },
+ {
+  "id": "F06606",
+  "pfad": "Einstellungen › {|Zahlungsweisen|}",
+  "beschriftung": "Autom. bezahlt (Rechnung)",
+  "schluessel": "automatischbezahlt",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/zahlungsweisen_edit.tpl:19",
+   "www/pages/_gen/zahlungsweisen.php:40",
+   "www/pages/zahlungsweisen.php:1161"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=zahlungsweisen&action=edit&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld automatischbezahlt (input/checkbox) an www/pages/content/zahlungsweisen_edit.tpl:19: Renderaufruf in www/pages/_gen/zahlungsweisen.php::zahlungsweisenedit (registrierte Action edit), www/pages/zahlungsweisen.php::zahlungsweisenedit (registrierte Action edit). Formularziele: zahlungsweisen/edit (POST), zahlungsweisen/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer automatischbezahlt ist noch nicht belegt. Ein fehlender Regex-Tr",
+  "laufzeit": []
+ },
+ {
+  "id": "F06607",
+  "pfad": "Einstellungen › {|Zahlungsweisen|}",
+  "beschriftung": "Autom. bezahlt (Verbindlichkeit)",
+  "schluessel": "automatischbezahltverbindlichkeit",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/zahlungsweisen_edit.tpl:20",
+   "www/pages/_gen/zahlungsweisen.php:40",
+   "www/pages/zahlungsweisen.php:1161"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=zahlungsweisen&action=edit&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld automatischbezahltverbindlichkeit (input/checkbox) an www/pages/content/zahlungsweisen_edit.tpl:20: Renderaufruf in www/pages/_gen/zahlungsweisen.php::zahlungsweisenedit (registrierte Action edit), www/pages/zahlungsweisen.php::zahlungsweisenedit (registrierte Action edit). Formularziele: zahlungsweisen/edit (POST), zahlungsweisen/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer automatischbezahltverbindlichkeit ist noch nicht ",
+  "laufzeit": []
+ },
+ {
+  "id": "F06608",
+  "pfad": "Einstellungen › {|Zahlungsweisen|}",
+  "beschriftung": "Verhalten wie",
+  "schluessel": "verhalten",
+  "typ": "select",
+  "belege": [
+   "www/pages/content/zahlungsweisen_edit.tpl:21",
+   "www/pages/_gen/zahlungsweisen.php:40",
+   "www/pages/zahlungsweisen.php:1161",
+   "www/pages/zahlungsweisen.php:847"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=zahlungsweisen&action=edit&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld verhalten (select/select) an www/pages/content/zahlungsweisen_edit.tpl:21: Renderaufruf in www/pages/_gen/zahlungsweisen.php::zahlungsweisenedit (registrierte Action edit), www/pages/zahlungsweisen.php::zahlungsweisenedit (registrierte Action edit). Formularziele: zahlungsweisen/edit (POST), zahlungsweisen/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer verhalten ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht al",
+  "laufzeit": []
+ },
+ {
+  "id": "F06609",
+  "pfad": "Einstellungen › {|Zahlungsweisen|}",
+  "beschriftung": "Aktiv",
+  "schluessel": "aktiv",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/zahlungsweisen_edit.tpl:22",
+   "www/pages/_gen/zahlungsweisen.php:40",
+   "www/pages/zahlungsweisen.php:1161"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=zahlungsweisen&action=edit&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld aktiv (input/checkbox) an www/pages/content/zahlungsweisen_edit.tpl:22: Renderaufruf in www/pages/_gen/zahlungsweisen.php::zahlungsweisenedit (registrierte Action edit), www/pages/zahlungsweisen.php::zahlungsweisenedit (registrierte Action edit). Formularziele: zahlungsweisen/edit (POST), zahlungsweisen/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer aktiv ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Inval",
+  "laufzeit": []
+ },
+ {
+  "id": "F06611",
+  "pfad": "Einstellungen › {|Zahlungsweisen|}",
+  "beschriftung": "Suche",
+  "schluessel": "",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/zahlungsweisen_neu.tpl:16",
+   "www/pages/zahlungsweisen.php:806"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=zahlungsweisen&action=create&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld suche (input/text) an www/pages/content/zahlungsweisen_neu.tpl:16: Renderaufruf in www/pages/zahlungsweisen.php::zahlungsweisencreate (registrierte Action create). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer suche muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F06611 auf index.php?module=zahlungsweisen&action=create&id=1: vorhande",
+  "laufzeit": []
+ },
+ {
+  "id": "F06619",
+  "pfad": "Zeitkonten",
+  "beschriftung": "",
+  "schluessel": "zeiterfassung_buchen_termine",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/zeiterfassung_buchen.tpl:33",
+   "www/pages/zeiterfassung.php:1802"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=zeiterfassung&action=create&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld zeiterfassung_buchen_termine (input/checkbox) an www/pages/content/zeiterfassung_buchen.tpl:33: Renderaufruf in www/pages/zeiterfassung.php::zeiterfassungmanuell (registrierte Action create,edit). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer zeiterfassung_buchen_termine muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Weitere fehlende Voraussetzung: ein positi",
+  "laufzeit": []
+ },
+ {
+  "id": "F06620",
+  "pfad": "Zeitkonten",
+  "beschriftung": "",
+  "schluessel": "zeiterfassung_buchen_stechuhr",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/zeiterfassung_buchen.tpl:34",
+   "www/pages/zeiterfassung.php:1802"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=zeiterfassung&action=create&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld zeiterfassung_buchen_stechuhr (input/checkbox) an www/pages/content/zeiterfassung_buchen.tpl:34: Renderaufruf in www/pages/zeiterfassung.php::zeiterfassungmanuell (registrierte Action create,edit). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer zeiterfassung_buchen_stechuhr muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Weitere fehlende Voraussetzung: ein posi",
+  "laufzeit": []
+ },
+ {
+  "id": "F06621",
+  "pfad": "Zeitkonten",
+  "beschriftung": "Neue Zeit buchen",
+  "schluessel": "",
+  "typ": "button",
+  "belege": [
+   "www/pages/content/zeiterfassung_buchen.tpl:38",
+   "www/pages/zeiterfassung.php:1802"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=zeiterfassung&action=create&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld ohne name/id (input/button) an www/pages/content/zeiterfassung_buchen.tpl:38: Renderaufruf in www/pages/zeiterfassung.php::zeiterfassungmanuell (registrierte Action create,edit). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer ohne name/id muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Weitere fehlende Voraussetzung: ein positiver Renderbeleg genau dieser Quell",
+  "laufzeit": []
+ },
+ {
+  "id": "F06697",
+  "pfad": "Projekte (beobachteter Aufruf)",
+  "beschriftung": "Nur auf Kundenkonto gebuchte Zeiten",
+  "schluessel": "",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/zeiterfassunguebersicht.tpl:54",
+   "www/pages/projekt.php:2203",
+   "www/pages/zeiterfassung.php:1030",
+   "www/pages/ajax.php:1118",
+   "phpwf/plugins/class.user.php:348"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=zeiterfassung&action=list",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "Feld kunden (input/checkbox) an www/pages/content/zeiterfassunguebersicht.tpl:54: Renderaufruf in www/pages/projekt.php::projektzeit (registrierte Action zeit), www/pages/zeiterfassung.php::zeiterfassunglist (registrierte Action list). Kein umschliessendes statisches Formular am Feldvorkommen. JS-Event, uebergeordnetes Template-Formular oder Widget-/Component-Bindung fuer kunden muss nachgewiesen werden. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichna",
+  "laufzeit": [
+   "Der Browser startete synchron beim Auslösen den Request an ajax/autosaveuserparameter, ajax/table. Der Interaktionstest fing den Request vor der Serververarbeitung ab."
+  ]
+ },
+ {
+  "id": "F06699",
+  "pfad": "Projekte (beobachteter Aufruf)",
+  "beschriftung": "übernehmen",
+  "schluessel": "",
+  "typ": "submit",
+  "belege": [
+   "www/pages/content/zeiterfassunguebersicht.tpl:83",
+   "www/pages/projekt.php:2203",
+   "www/pages/zeiterfassung.php:1030"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=zeiterfassung&action=list",
+   "bedienzustand": "Register #tabs-3"
+  },
+  "befund": "Feld ohne name/id (input/submit) an www/pages/content/zeiterfassunguebersicht.tpl:83: Renderaufruf in www/pages/projekt.php::projektzeit (registrierte Action zeit), www/pages/zeiterfassung.php::zeiterfassunglist (registrierte Action list). Umgebendes Formular erkannt, dessen Action-/Method-Verknuepfung zum registrierten Verbraucher von ohne name/id bleibt dynamisch oder unaufgeloest. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F06699 auf index.php?mod",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ },
+ {
+  "id": "F07438",
+  "pfad": "Online-Shops / Marktplätze (beobachteter Aufruf)",
+  "beschriftung": "Speichern",
+  "schluessel": "speichern",
+  "typ": "submit",
+  "belege": [
+   "www/widgets/templates/_gen/shopexport.tpl:107",
+   "www/widgets/_gen/widget.gen.shopexport.php:67",
+   "www/widgets/_gen/widget.gen.shopexport.php:68",
+   "www/pages/onlineshops.php:24",
+   "www/pages/onlineshops.php:232",
+   "www/pages/onlineshops.php:3938"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=onlineshops&action=edit&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "UseTable=shopexport; Template=www/widgets/templates/_gen/shopexport.tpl. Kein vollstaendiges passendes Getter/Setter-Paar im erwarteten generierten Objekt www/objectapi/mysql/_gen/object.gen.shopexport.php belegt; explizite Sonderbehandlung bleibt zu pruefen. Aktiver Template-Platzhalter bzw. gleichnamiges Markup gefunden. Abweichender wirksamer Einstieg nachgewiesen: Onlineshops extends GenShopexport, registriert edit als ShopexportEdit und ruft parent::ShopexportEdit auf. Die generierte Seite ",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ },
+ {
+  "id": "F07439",
+  "pfad": "Online-Shops / Marktplätze (beobachteter Aufruf)",
+  "beschriftung": "Verbindung prüfen",
+  "schluessel": "",
+  "typ": "submit",
+  "belege": [
+   "www/widgets/templates/_gen/shopexport.tpl:117",
+   "www/widgets/_gen/widget.gen.shopexport.php:67",
+   "www/widgets/_gen/widget.gen.shopexport.php:68",
+   "www/pages/onlineshops.php:24",
+   "www/pages/onlineshops.php:232",
+   "www/pages/onlineshops.php:3938"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=onlineshops&action=edit&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "UseTable=shopexport; Template=www/widgets/templates/_gen/shopexport.tpl. Kein vollstaendiges passendes Getter/Setter-Paar im erwarteten generierten Objekt www/objectapi/mysql/_gen/object.gen.shopexport.php belegt; explizite Sonderbehandlung bleibt zu pruefen. Aktive Templateverwendung dieses konkreten Feldnamens nicht belegt; abweichender Parsetarget oder dynamische Erweiterung moeglich. Abweichender wirksamer Einstieg nachgewiesen: Onlineshops extends GenShopexport, registriert edit als Shopexp",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ },
+ {
+  "id": "F07440",
+  "pfad": "Online-Shops / Marktplätze (beobachteter Aufruf)",
+  "beschriftung": "Aufträge abholen",
+  "schluessel": "",
+  "typ": "submit",
+  "belege": [
+   "www/widgets/templates/_gen/shopexport.tpl:118",
+   "www/widgets/_gen/widget.gen.shopexport.php:67",
+   "www/widgets/_gen/widget.gen.shopexport.php:68",
+   "www/pages/onlineshops.php:24",
+   "www/pages/onlineshops.php:232",
+   "www/pages/onlineshops.php:3938"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=onlineshops&action=edit&id=1",
+   "bedienzustand": "Seitenaufruf"
+  },
+  "befund": "UseTable=shopexport; Template=www/widgets/templates/_gen/shopexport.tpl. Kein vollstaendiges passendes Getter/Setter-Paar im erwarteten generierten Objekt www/objectapi/mysql/_gen/object.gen.shopexport.php belegt; explizite Sonderbehandlung bleibt zu pruefen. Aktive Templateverwendung dieses konkreten Feldnamens nicht belegt; abweichender Parsetarget oder dynamische Erweiterung moeglich. Abweichender wirksamer Einstieg nachgewiesen: Onlineshops extends GenShopexport, registriert edit als Shopexp",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ },
+ {
+  "id": "F07441",
+  "pfad": "Online-Shops / Marktplätze (beobachteter Aufruf)",
+  "beschriftung": "Speichern",
+  "schluessel": "speichern",
+  "typ": "submit",
+  "belege": [
+   "www/widgets/templates/_gen/shopexport.tpl:370",
+   "www/widgets/_gen/widget.gen.shopexport.php:67",
+   "www/widgets/_gen/widget.gen.shopexport.php:68",
+   "www/pages/onlineshops.php:24",
+   "www/pages/onlineshops.php:232",
+   "www/pages/onlineshops.php:3938"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=onlineshops&action=edit&id=1",
+   "bedienzustand": "Register #tabs-2"
+  },
+  "befund": "UseTable=shopexport; Template=www/widgets/templates/_gen/shopexport.tpl. Kein vollstaendiges passendes Getter/Setter-Paar im erwarteten generierten Objekt www/objectapi/mysql/_gen/object.gen.shopexport.php belegt; explizite Sonderbehandlung bleibt zu pruefen. Aktiver Template-Platzhalter bzw. gleichnamiges Markup gefunden. Abweichender wirksamer Einstieg nachgewiesen: Onlineshops extends GenShopexport, registriert edit als ShopexportEdit und ruft parent::ShopexportEdit auf. Die generierte Seite ",
+  "laufzeit": [
+   "Im Einzeltest löste das Control das Submit-Ereignis seines Formulars aus. Der Browsertest fing die Übermittlung ab."
+  ]
+ }
+]

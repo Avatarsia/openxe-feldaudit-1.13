@@ -1,0 +1,472 @@
+[
+ {
+  "id": "F04134",
+  "urteil": "BEHALTEN",
+  "begruendung": "JS-Handler auf #autoalle setzt alle auswahl[]-Checkboxen der Tabelle kontorahmen_list, die dann beim POST zum Loeschen gelesen werden.",
+  "belege": [
+   "www/pages/content/kontorahmen_list.tpl:24",
+   "www/pages/kontorahmen.php:53",
+   "www/pages/kontorahmen.php:90"
+  ]
+ },
+ {
+  "id": "F04135",
+  "urteil": "BEHALTEN",
+  "begruendung": "Submit sendet frmauto mit auswahl[]; kontorahmen_list loescht die markierten Konten per DELETE (Name ausfuehren selbst wird nicht gelesen, Aktion haengt nur an auswahl).",
+  "belege": [
+   "www/pages/content/kontorahmen_list.tpl:13",
+   "www/pages/kontorahmen.php:90",
+   "www/pages/kontorahmen.php:100"
+  ]
+ },
+ {
+  "id": "F04136",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST von wird in dokumente.von gespeichert und als Bearbeiter ins Korrespondenz-PDF sowie als Absendername in MailSend uebernommen. Hinweis: Modul korrespondenz hat keinen Navigationseinstieg, nur Direkt-URL.",
+  "belege": [
+   "www/pages/korrespondenz.php:278",
+   "www/pages/korrespondenz.php:211",
+   "www/pages/korrespondenz.php:191",
+   "www/pages/korrespondenz.php:146"
+  ]
+ },
+ {
+  "id": "F04137",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST datum wird konvertiert in dokumente.datum gespeichert und als Detail Datum ins PDF geschrieben.",
+  "belege": [
+   "www/pages/korrespondenz.php:288",
+   "www/pages/korrespondenz.php:209",
+   "www/pages/korrespondenz.php:190"
+  ]
+ },
+ {
+  "id": "F04138",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST firma wird gespeichert und per setAbsender als Absender ins PDF uebernommen.",
+  "belege": [
+   "www/pages/korrespondenz.php:279",
+   "www/pages/korrespondenz.php:211",
+   "www/pages/korrespondenz.php:198"
+  ]
+ },
+ {
+  "id": "F04143",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST adresse wird in dokumente.adresse gespeichert und als Empfaenger-Strasse ins PDF geschrieben.",
+  "belege": [
+   "www/pages/korrespondenz.php:284",
+   "www/pages/korrespondenz.php:212",
+   "www/pages/korrespondenz.php:195"
+  ]
+ },
+ {
+  "id": "F04144",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST plz wird gespeichert und in der Empfaengeranschrift des PDF verwendet.",
+  "belege": [
+   "www/pages/korrespondenz.php:285",
+   "www/pages/korrespondenz.php:212",
+   "www/pages/korrespondenz.php:195"
+  ]
+ },
+ {
+  "id": "F04146",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST land wird gespeichert und in der Empfaengeranschrift des PDF verwendet.",
+  "belege": [
+   "www/pages/korrespondenz.php:287",
+   "www/pages/korrespondenz.php:212",
+   "www/pages/korrespondenz.php:196"
+  ]
+ },
+ {
+  "id": "F04148",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST content wird gespeichert und als Brieftext ins PDF bzw. als Mailtext an MailSend gegeben.",
+  "belege": [
+   "www/pages/korrespondenz.php:290",
+   "www/pages/korrespondenz.php:213",
+   "www/pages/korrespondenz.php:197",
+   "www/pages/korrespondenz.php:146"
+  ]
+ },
+ {
+  "id": "F04151",
+  "urteil": "BEHALTEN",
+  "begruendung": "Radio art=email wird als send_as gespeichert; KorrespondenzSend verschickt bei 'email' per MailSend.",
+  "belege": [
+   "www/pages/content/korrespondenz_create.tpl:46",
+   "www/pages/korrespondenz.php:292",
+   "www/pages/korrespondenz.php:145"
+  ]
+ },
+ {
+  "id": "F04152",
+  "urteil": "BEHALTEN",
+  "begruendung": "Select email (Absenderkonto aus emailbackup) wird in dokumente.email gespeichert und als Absenderadresse an MailSend uebergeben. Kleiner Markup-Fehler: fehlendes </select> in tpl:46.",
+  "belege": [
+   "www/pages/korrespondenz.php:293",
+   "www/pages/korrespondenz.php:336",
+   "www/pages/korrespondenz.php:146"
+  ]
+ },
+ {
+  "id": "F04155",
+  "urteil": "BEHALTEN",
+  "begruendung": "Radio art=fax wird als send_as gespeichert; KorrespondenzSend erzeugt bei 'fax' das PDF und druckt es auf den gewaehlten Fax-Drucker.",
+  "belege": [
+   "www/pages/content/korrespondenz_create.tpl:48",
+   "www/pages/korrespondenz.php:292",
+   "www/pages/korrespondenz.php:159"
+  ]
+ },
+ {
+  "id": "F04239",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST nachartikel=1 waehlt beim PDF-Button LagerPDFArtikel (nach Artikel gruppiert) statt LagerPDF.",
+  "belege": [
+   "www/pages/content/lager_inhaltneu.tpl:40",
+   "www/pages/lager.php:3766",
+   "www/pages/lager.php:3768"
+  ]
+ },
+ {
+  "id": "F04271",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST menge wird geprueft und an LagerAutoAuslagernArtikel uebergeben; Artikel wird in dieser Menge ausgelagert.",
+  "belege": [
+   "www/pages/lager.php:1663",
+   "www/pages/lager.php:1684",
+   "www/pages/lager.php:1687"
+  ]
+ },
+ {
+  "id": "F04275",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "LagerSchnellEinlagern liest menge, aber der if($submit)-Block ist leer; es wird nichts gebucht. Die Action ist zudem in LagerBuchenMenu nicht verlinkt (nur Direkt-URL) - ganze Seite ist Attrappe.",
+  "belege": [
+   "www/pages/lager.php:1348",
+   "www/pages/lager.php:1351",
+   "www/pages/lager.php:1354",
+   "www/pages/lager.php:3330"
+  ]
+ },
+ {
+  "id": "F04279",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST menge wird beim Schnell-Umlagern ausgelagert (LagerAutoAuslagernArtikel) und am Zielplatz eingelagert (LagerEinlagern).",
+  "belege": [
+   "www/pages/lager.php:1558",
+   "www/pages/lager.php:1601",
+   "www/pages/lager.php:1604"
+  ]
+ },
+ {
+  "id": "F04300",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Filter-Checkbox #reserviert hat keinen JS-Handler: manuellagerlampe bindet nur green/yellow/red/imlager/nichtimlager an fnFilterColumn1-5, more_data6 wird nicht ausgewertet.",
+  "belege": [
+   "www/pages/content/lagerlampen.tpl:23",
+   "www/pages/artikel.php:164",
+   "www/pages/artikel.php:168",
+   "www/pages/artikel.php:235"
+  ]
+ },
+ {
+  "id": "F04301",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Filter-Checkbox #nichtreservier hat keinen JS-Handler und keinen more_data-Leser in manuellagerlampe.",
+  "belege": [
+   "www/pages/content/lagerlampen.tpl:24",
+   "www/pages/artikel.php:164",
+   "www/pages/artikel.php:168",
+   "www/pages/artikel.php:247"
+  ]
+ },
+ {
+  "id": "F04302",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST jetztgruen setzt fuer alle markierten artikelmarkiert[] lieferzeit='green', ausverkauft=0.",
+  "belege": [
+   "www/pages/artikel.php:3000",
+   "www/pages/artikel.php:3009",
+   "www/pages/artikel.php:3012"
+  ]
+ },
+ {
+  "id": "F04303",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST jetztgelb setzt fuer markierte Artikel lieferzeit='yellow'.",
+  "belege": [
+   "www/pages/artikel.php:3001",
+   "www/pages/artikel.php:3016",
+   "www/pages/artikel.php:3019"
+  ]
+ },
+ {
+  "id": "F04304",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST jetztrot setzt fuer markierte Artikel lieferzeit='red'.",
+  "belege": [
+   "www/pages/artikel.php:3002",
+   "www/pages/artikel.php:3023",
+   "www/pages/artikel.php:3026"
+  ]
+ },
+ {
+  "id": "F04305",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST aktivieren setzt autolagerlampe je Zeile der Tabelle autolagerlampe gemaess artikelmarkiert/artikelmarkierthidden.",
+  "belege": [
+   "www/pages/artikel.php:2996",
+   "www/pages/artikel.php:3030",
+   "www/pages/artikel.php:3036",
+   "www/pages/artikel.php:263"
+  ]
+ },
+ {
+  "id": "F04306",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST neuweg setzt neu=0 fuer die in artikeltabelleneu markierten Artikel.",
+  "belege": [
+   "www/pages/artikel.php:3004",
+   "www/pages/artikel.php:3044",
+   "www/pages/artikel.php:3047",
+   "www/pages/artikel.php:292"
+  ]
+ },
+ {
+  "id": "F04307",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST lagerimport wird bei import zerlegt (Komma/Zeile) und fehlende Lagerplaetze per CreateLagerplatz angelegt.",
+  "belege": [
+   "www/pages/lager.php:4067",
+   "www/pages/lager.php:4072",
+   "www/pages/lager.php:4114"
+  ]
+ },
+ {
+  "id": "F04308",
+  "urteil": "BEHALTEN",
+  "begruendung": "Submit import loest in LagerPlatz den Schnellimport der Lagerplaetze aus.",
+  "belege": [
+   "www/pages/lager.php:4061",
+   "www/pages/lager.php:4065",
+   "www/pages/lager.php:4114"
+  ]
+ },
+ {
+  "id": "F04309",
+  "urteil": "BEHALTEN",
+  "begruendung": "Upload csv wird per $_FILES gelesen; Spalte 1 legt Lagerplaetze an, Spalte 2 setzt lager_platz.rownumber.",
+  "belege": [
+   "www/pages/lager.php:4075",
+   "www/pages/lager.php:4085",
+   "www/pages/lager.php:4121"
+  ]
+ },
+ {
+  "id": "F04310",
+  "urteil": "BEHALTEN",
+  "begruendung": "Submit importcsv startet den CSV-Import der Lagerplaetze in LagerPlatz.",
+  "belege": [
+   "www/pages/lager.php:4062",
+   "www/pages/lager.php:4074",
+   "www/pages/lager.php:4114"
+  ]
+ },
+ {
+  "id": "F04323",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST kategorie wird beim Anlegen in layoutvorlagen.kategorie gespeichert; adresse.php liest Vorlagen mit kategorie 'Besuchsbericht' fuer den Besuchsbericht.",
+  "belege": [
+   "www/pages/layoutvorlagen.php:509",
+   "www/pages/layoutvorlagen.php:513",
+   "www/pages/adresse.php:4320"
+  ]
+ },
+ {
+  "id": "F04324",
+  "urteil": "BEHALTEN",
+  "begruendung": "Upload pdf_hintergrund wird base64 in layoutvorlagen.pdf_hintergrund gespeichert und von class.layoutvorlagen als PDF-Hintergrund eingesetzt.",
+  "belege": [
+   "www/pages/layoutvorlagen.php:534",
+   "www/pages/layoutvorlagen.php:539",
+   "www/lib/dokumente/class.layoutvorlagen.php:193"
+  ]
+ },
+ {
+  "id": "F04371",
+  "urteil": "BEHALTEN",
+  "begruendung": "Bei cmd=import wird importfile gelesen und per importJson als Layoutvorlage importiert.",
+  "belege": [
+   "www/pages/layoutvorlagen.php:133",
+   "www/pages/layoutvorlagen.php:135",
+   "www/pages/layoutvorlagen.php:136"
+  ]
+ },
+ {
+  "id": "F04372",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST ueberschreiben wird als $overwrite an importJson gegeben und steuert, ob gleichnamige Layouts ersetzt werden.",
+  "belege": [
+   "www/pages/layoutvorlagen.php:136",
+   "www/pages/layoutvorlagen.php:158",
+   "www/pages/layoutvorlagen.php:175"
+  ]
+ },
+ {
+  "id": "F04449",
+  "urteil": "BEHALTEN",
+  "begruendung": "Deaktiviertes Anzeigefeld ohne name; zeigt den Belegstatus, der per Tpl->Set(strtoupper($key)) aus dem Datensatz gefuellt wird. Keine Eingabewirkung, aber einzige Statusanzeige im Kopf.",
+  "belege": [
+   "www/pages/content/lieferantengutschrift_edit.tpl:47",
+   "www/pages/lieferantengutschrift.php:965"
+  ]
+ },
+ {
+  "id": "F04457",
+  "urteil": "BEHALTEN",
+  "begruendung": "Deaktivierte Anzeige der berechneten Positionssumme brutto (pos_check), Grundlage fuer den Abgleich mit dem Belegbetrag; disabled, daher nie gepostet.",
+  "belege": [
+   "www/pages/content/lieferantengutschrift_edit.tpl:104",
+   "www/pages/lieferantengutschrift.php:978"
+  ]
+ },
+ {
+  "id": "F04458",
+  "urteil": "BEHALTEN",
+  "begruendung": "Deaktivierte Anzeige der berechneten Positionssumme netto aus pos_check; reine Information, nie gepostet.",
+  "belege": [
+   "www/pages/content/lieferantengutschrift_edit.tpl:112",
+   "www/pages/lieferantengutschrift.php:977"
+  ]
+ },
+ {
+  "id": "F04463",
+  "urteil": "BEHALTEN",
+  "begruendung": "Deaktivierte Statusanzeige freigabe (Einkauf), gesetzt aus dem Datensatz; Aenderung erfolgt ueber die Links freigabeeinkauf/ruecksetzeneinkauf daneben.",
+  "belege": [
+   "www/pages/content/lieferantengutschrift_edit.tpl:152",
+   "www/pages/lieferantengutschrift.php:1076"
+  ]
+ },
+ {
+  "id": "F04464",
+  "urteil": "BEHALTEN",
+  "begruendung": "Deaktivierte Statusanzeige rechnungsfreigabe (Buchhaltung) aus dem Datensatz; Aenderung ueber benachbarte Freigabe-Links.",
+  "belege": [
+   "www/pages/content/lieferantengutschrift_edit.tpl:163",
+   "www/pages/lieferantengutschrift.php:1077"
+  ]
+ },
+ {
+  "id": "F04465",
+  "urteil": "BEHALTEN",
+  "begruendung": "Deaktivierte Statusanzeige bezahlt aus dem Datensatz; Aenderung ueber freigabebezahlt/ruecksetzenbezahlt-Links.",
+  "belege": [
+   "www/pages/content/lieferantengutschrift_edit.tpl:173",
+   "www/pages/lieferantengutschrift.php:1078"
+  ]
+ },
+ {
+  "id": "F04477",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=status_berechnen ruft fuer alle nicht abgeschlossenen/stornierten Lieferantengutschriften lieferantengutschrift_abschliessen auf.",
+  "belege": [
+   "www/pages/content/lieferantengutschrift_list.tpl:64",
+   "www/pages/lieferantengutschrift.php:471",
+   "www/pages/lieferantengutschrift.php:477"
+  ]
+ },
+ {
+  "id": "F04478",
+  "urteil": "BEHALTEN",
+  "begruendung": "alleauswaehlen() markiert alle Checkboxen (auswahl[]) der Tabelle, die von der Stapelverarbeitung gelesen werden.",
+  "belege": [
+   "www/pages/content/lieferantengutschrift_list.tpl:89",
+   "www/pages/lieferantengutschrift.php:88",
+   "www/pages/lieferantengutschrift.php:482"
+  ]
+ },
+ {
+  "id": "F04479",
+  "urteil": "BEHALTEN",
+  "begruendung": "sel_aktion waehlt die Stapelaktion (freigabeeinkauf, freigabebuchhaltung, bezahlt, drucken) fuer die markierten Belege.",
+  "belege": [
+   "www/pages/lieferantengutschrift.php:483",
+   "www/pages/lieferantengutschrift.php:494",
+   "www/pages/lieferantengutschrift.php:519"
+  ]
+ },
+ {
+  "id": "F04480",
+  "urteil": "BEHALTEN",
+  "begruendung": "seldrucker bestimmt bei Aktion drucken den Drucker fuer printer->Drucken der PDF-Anhaenge.",
+  "belege": [
+   "www/pages/lieferantengutschrift.php:520",
+   "www/pages/lieferantengutschrift.php:535"
+  ]
+ },
+ {
+  "id": "F04481",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=ausfuehren startet die Stapelverarbeitung mit auswahl und sel_aktion.",
+  "belege": [
+   "www/pages/content/lieferantengutschrift_list.tpl:81",
+   "www/pages/lieferantengutschrift.php:481"
+  ]
+ },
+ {
+  "id": "F04552",
+  "urteil": "BEHALTEN",
+  "begruendung": "alleauswaehlen() markiert alle auswahl[]-Checkboxen der Tabelle lieferscheine, die LieferscheinList fuer die Stapelaktion liest.",
+  "belege": [
+   "www/pages/content/lieferscheinuebersicht.tpl:47",
+   "phpwf/plugins/class.yui.php:5967",
+   "www/pages/lieferschein.php:2243"
+  ]
+ },
+ {
+  "id": "F04553",
+  "urteil": "BEHALTEN",
+  "begruendung": "sel_aktion waehlt die Stapelaktion (offen, storniert, versendet, drucken, pdf, versanduebergabe) fuer markierte Lieferscheine.",
+  "belege": [
+   "www/pages/lieferschein.php:2242",
+   "www/pages/lieferschein.php:2256",
+   "www/pages/lieferschein.php:2415"
+  ]
+ },
+ {
+  "id": "F04555",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST ausfuehren (mit Recht lieferschein/edit) startet die Stapelverarbeitung in LieferscheinList.",
+  "belege": [
+   "www/pages/content/lieferscheinuebersicht.tpl:35",
+   "www/pages/lieferschein.php:2239"
+  ]
+ },
+ {
+  "id": "F04569",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST level wird via LoggerConfigService::setLogLevel gespeichert; Logger-Bootstrap liest getLogLevel als Schwelle fuer das System-Log.",
+  "belege": [
+   "www/pages/log.php:210",
+   "www/pages/log.php:260",
+   "www/pages/log.php:261",
+   "classes/Components/Logger/Bootstrap.php:40"
+  ]
+ },
+ {
+  "id": "F04571",
+  "urteil": "BEHALTEN",
+  "begruendung": "#btn_delete wird von delete_logs.js (Modul-$javascript) gebunden, fragt nach und ruft action=deleteall auf, das removeAllLogs ausfuehrt.",
+  "belege": [
+   "www/pages/log.php:32",
+   "classes/Modules/Log/www/js/delete_logs.js:11",
+   "classes/Modules/Log/www/js/delete_logs.js:36",
+   "www/pages/log.php:180"
+  ]
+ }
+]

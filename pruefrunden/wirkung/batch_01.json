@@ -1,0 +1,700 @@
+[
+ {
+  "id": "F03164",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "EU (normal)",
+  "schluessel": "steuer_erloese_inland_eunormal",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1002",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_erloese_inland_eunormal (input/text) an www/pages/content/firmendaten.tpl:1002: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_erloese_inland_eunormal ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom ",
+  "laufzeit": []
+ },
+ {
+  "id": "F03165",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "EU (ermäßigt)",
+  "schluessel": "steuer_erloese_inland_euermaessigt",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1005",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_erloese_inland_euermaessigt (input/text) an www/pages/content/firmendaten.tpl:1005: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_erloese_inland_euermaessigt ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Cont",
+  "laufzeit": []
+ },
+ {
+  "id": "F03166",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Export",
+  "schluessel": "steuer_erloese_inland_export",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1008",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_erloese_inland_export (input/text) an www/pages/content/firmendaten.tpl:1008: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_erloese_inland_export ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ ",
+  "laufzeit": []
+ },
+ {
+  "id": "F03167",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Inland (normal)",
+  "schluessel": "steuer_aufwendung_inland_normal",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1023",
+   "www/pages/firmendaten.php:1389",
+   "www/lib/class.erpapi.php:35033",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_aufwendung_inland_normal (input/text) an www/pages/content/firmendaten.tpl:1023: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_aufwendung_inland_normal ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vo",
+  "laufzeit": [
+   "Laufzeitabruf dieses Konfigurationsschlüssels in bestellung/pdf (Leser beobachtet)."
+  ]
+ },
+ {
+  "id": "F03168",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Inland (ermäßigt)",
+  "schluessel": "steuer_aufwendung_inland_ermaessigt",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1026",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_aufwendung_inland_ermaessigt (input/text) an www/pages/content/firmendaten.tpl:1026: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_aufwendung_inland_ermaessigt ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Co",
+  "laufzeit": []
+ },
+ {
+  "id": "F03169",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Inland (steuerfrei)",
+  "schluessel": "steuer_aufwendung_inland_nichtsteuerbar",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1029",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_aufwendung_inland_nichtsteuerbar (input/text) an www/pages/content/firmendaten.tpl:1029: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_aufwendung_inland_nichtsteuerbar ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifizi",
+  "laufzeit": []
+ },
+ {
+  "id": "F03170",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Innergemeinschaftlich EU",
+  "schluessel": "steuer_aufwendung_inland_innergemeinschaftlich",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1032",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_aufwendung_inland_innergemeinschaftlich (input/text) an www/pages/content/firmendaten.tpl:1032: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_aufwendung_inland_innergemeinschaftlich ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamig",
+  "laufzeit": []
+ },
+ {
+  "id": "F03171",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "EU (normal)",
+  "schluessel": "steuer_aufwendung_inland_eunormal",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1035",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_aufwendung_inland_eunormal (input/text) an www/pages/content/firmendaten.tpl:1035: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_aufwendung_inland_eunormal ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Contro",
+  "laufzeit": []
+ },
+ {
+  "id": "F03172",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "EU (ermäßigt)",
+  "schluessel": "steuer_aufwendung_inland_euermaessigt",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1038",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_aufwendung_inland_euermaessigt (input/text) an www/pages/content/firmendaten.tpl:1038: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_aufwendung_inland_euermaessigt ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifizierte",
+  "laufzeit": []
+ },
+ {
+  "id": "F03173",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Import",
+  "schluessel": "steuer_aufwendung_inland_import",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1041",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_aufwendung_inland_import (input/text) an www/pages/content/firmendaten.tpl:1041: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_aufwendung_inland_import ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vo",
+  "laufzeit": []
+ },
+ {
+  "id": "F03174",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Standard Konto",
+  "schluessel": "steuer_standardkonto",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1058",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_standardkonto (input/text) an www/pages/content/firmendaten.tpl:1058: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_standardkonto ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.p",
+  "laufzeit": []
+ },
+ {
+  "id": "F03175",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Aufwendungen Standard Konto",
+  "schluessel": "steuer_standardkonto_aufwendungen",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1061",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2205"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_standardkonto_aufwendungen (input/checkbox) an www/pages/content/firmendaten.tpl:1061: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_standardkonto_aufwendungen ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Co",
+  "laufzeit": []
+ },
+ {
+  "id": "F03180",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Anpassung Kundennummer",
+  "schluessel": "steuer_anpassung_kundennummer",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1099",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-8"
+  },
+  "befund": "Feld steuer_anpassung_kundennummer (input/text) an www/pages/content/firmendaten.tpl:1099: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer steuer_anpassung_kundennummer ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Ty",
+  "laufzeit": []
+ },
+ {
+  "id": "F03336",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Bezeichnung Kommissions-/Konsignationslager",
+  "schluessel": "kommissionskonsignationslager",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1420",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-9"
+  },
+  "befund": "Feld kommissionskonsignationslager (input/text) an www/pages/content/firmendaten.tpl:1420: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer kommissionskonsignationslager ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Ty",
+  "laufzeit": []
+ },
+ {
+  "id": "F03429",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Server-URL",
+  "schluessel": "server_url",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1655",
+   "www/pages/firmendaten.php:1389",
+   "www/lib/class.location.php:13",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-9"
+  },
+  "befund": "Feld server_url (input/text) an www/pages/content/firmendaten.tpl:1655: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer server_url ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=firmendate",
+  "laufzeit": [
+   "Laufzeitabruf dieses Konfigurationsschlüssels in versandpakete/add (Leser beobachtet)."
+  ]
+ },
+ {
+  "id": "F03430",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Port",
+  "schluessel": "server_port",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1657",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-9"
+  },
+  "befund": "Feld server_port (input/text) an www/pages/content/firmendaten.tpl:1657: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer server_port ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=firmenda",
+  "laufzeit": []
+ },
+ {
+  "id": "F03431",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "LDAP URI",
+  "schluessel": "ldap_host",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1673",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-9"
+  },
+  "befund": "Feld ldap_host (input/text) an www/pages/content/firmendaten.tpl:1673: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ldap_host ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=firmendaten&",
+  "laufzeit": []
+ },
+ {
+  "id": "F03434",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "LDAP Filter",
+  "schluessel": "ldap_filter",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1676",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-9"
+  },
+  "befund": "Feld ldap_filter (input/text) an www/pages/content/firmendaten.tpl:1676: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ldap_filter ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=firmenda",
+  "laufzeit": []
+ },
+ {
+  "id": "F03436",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Externe URL im Ticketsystem nicht laden",
+  "schluessel": "externeurlsblockieren",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1701",
+   "www/pages/firmendaten.php:1389"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-9"
+  },
+  "befund": "Feld externeurlsblockieren (input/checkbox) an www/pages/content/firmendaten.tpl:1701: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer externeurlsblockieren ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ checkbox a",
+  "laufzeit": []
+ },
+ {
+  "id": "F03438",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "System E-Mails abschalten",
+  "schluessel": "systemmailsabschalten",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1712",
+   "www/pages/firmendaten.php:1389"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-9"
+  },
+  "befund": "Feld systemmailsabschalten (input/checkbox) an www/pages/content/firmendaten.tpl:1712: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer systemmailsabschalten ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ checkbox a",
+  "laufzeit": []
+ },
+ {
+  "id": "F03439",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "System E-Mails Empfänger",
+  "schluessel": "systemmailsempfaenger",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1713",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-9"
+  },
+  "befund": "Feld systemmailsempfaenger (input/text) an www/pages/content/firmendaten.tpl:1713: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer systemmailsempfaenger ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index",
+  "laufzeit": []
+ },
+ {
+  "id": "F03447",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Versandmails und Rückmeldung an Shop per Prozessstarter",
+  "schluessel": "versandmail_zwischenspeichern",
+  "typ": "checkbox",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1744",
+   "www/pages/firmendaten.php:1389"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-9"
+  },
+  "befund": "Feld versandmail_zwischenspeichern (input/checkbox) an www/pages/content/firmendaten.tpl:1744: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer versandmail_zwischenspeichern ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vo",
+  "laufzeit": []
+ },
+ {
+  "id": "F03448",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Anzahl pro Durchlauf",
+  "schluessel": "versandmails_max",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1744",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-9"
+  },
+  "befund": "Feld versandmails_max (input/text) an www/pages/content/firmendaten.tpl:1744: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer versandmails_max ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?modul",
+  "laufzeit": []
+ },
+ {
+  "id": "F03452",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Maximal Anzahl",
+  "schluessel": "cronjob_limit",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1748",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-9"
+  },
+  "befund": "Feld cronjob_limit (input/text) an www/pages/content/firmendaten.tpl:1748: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer cronjob_limit ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=firm",
+  "laufzeit": []
+ },
+ {
+  "id": "F03453",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Polling-Zeit erhöhen",
+  "schluessel": "poll_repeattime",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1749",
+   "www/pages/firmendaten.php:1389",
+   "www/eproosystem.php:845",
+   "www/pages/firmendaten.php:2210"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-9"
+  },
+  "befund": "Feld poll_repeattime (input/text) an www/pages/content/firmendaten.tpl:1749: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer poll_repeattime ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=",
+  "laufzeit": [
+   "Laufzeitabruf dieses Konfigurationsschlüssels in rechnung/positionen (Leser beobachtet)."
+  ]
+ },
+ {
+  "id": "F03455",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Lizenz",
+  "schluessel": "lizenz",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1775",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2138"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-10"
+  },
+  "befund": "Feld lizenz (input/text) an www/pages/content/firmendaten.tpl:1775: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer lizenz ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ text auf index.php?module=firmendaten&action",
+  "laufzeit": []
+ },
+ {
+  "id": "F03456",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Schlüssel",
+  "schluessel": "schluessel",
+  "typ": "textarea",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1776",
+   "www/pages/firmendaten.php:1389",
+   "www/pages/firmendaten.php:2139"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-10"
+  },
+  "befund": "Feld schluessel (textarea/textarea) an www/pages/content/firmendaten.tpl:1776: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer schluessel ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Demo-DOM-Beobachtung: gleichnamiges/-identifiziertes Control vom Typ textarea auf index.php?module",
+  "laufzeit": []
+ },
+ {
+  "id": "F03462",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "Key generieren",
+  "schluessel": "",
+  "typ": "button",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1802",
+   "www/pages/firmendaten.php:1389"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-11"
+  },
+  "befund": "Feld ohne name/id (input/button) an www/pages/content/firmendaten.tpl:1802: Renderaufruf in www/pages/firmendaten.php::firmendatenedit (registrierte Action edit). Formularziele: firmendaten/edit (POST). Ein benannter dynamischer Leser, FormHandler-/Array-Pfad oder konkreter fachlicher Folgeaufruf fuer ohne name/id ist noch nicht belegt. Ein fehlender Regex-Treffer wird nicht als Invalide gewertet. Exakter DOM-Quell-ID-Anker F03462 auf index.php?module=firmendaten&action=edit&id=1: vorhanden, akt",
+  "laufzeit": []
+ },
+ {
+  "id": "F03572",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "",
+  "schluessel": "projektfreifeld1tabelle",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1963",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/pages/firmendaten.php:862",
+   "www/pages/projekt.php:1966",
+   "www/pages/projekt.php:1975"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-14"
+  },
+  "befund": "Konkrete offene Wirkung fuer projektfreifeld1tabelle: Die Persistenzschleife speichert den Key (sort/tabelle/breite). ProjektUebersicht liest typ/spalte/sort fuer 0..10; array_multisort ist dort auskommentiert, und die Ausgabe iteriert direkt die vorhandene Spalte. Fuer tabelle ist damit kein belastbarer positiver Layout-/Reihenfolgenbeweis erbracht. Weitere dynamische SQL-/PDF-/Erweiterungsleser sind nicht ausgeschlossen. Kein Invalide-Schluss allein aus Schluesselsuche. Exakter DOM-Quell-ID-An",
+  "laufzeit": []
+ },
+ {
+  "id": "F03573",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "",
+  "schluessel": "projektfreifeld1breite",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1963",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/pages/firmendaten.php:862",
+   "www/pages/projekt.php:1966",
+   "www/pages/projekt.php:1975"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-14"
+  },
+  "befund": "Konkrete offene Wirkung fuer projektfreifeld1breite: Die Persistenzschleife speichert den Key (sort/tabelle/breite). ProjektUebersicht liest typ/spalte/sort fuer 0..10; array_multisort ist dort auskommentiert, und die Ausgabe iteriert direkt die vorhandene Spalte. Fuer breite ist damit kein belastbarer positiver Layout-/Reihenfolgenbeweis erbracht. Weitere dynamische SQL-/PDF-/Erweiterungsleser sind nicht ausgeschlossen. Kein Invalide-Schluss allein aus Schluesselsuche. Exakter DOM-Quell-ID-Anke",
+  "laufzeit": []
+ },
+ {
+  "id": "F03578",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "",
+  "schluessel": "projektfreifeld2tabelle",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1964",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/pages/firmendaten.php:862",
+   "www/pages/projekt.php:1966",
+   "www/pages/projekt.php:1975"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-14"
+  },
+  "befund": "Konkrete offene Wirkung fuer projektfreifeld2tabelle: Die Persistenzschleife speichert den Key (sort/tabelle/breite). ProjektUebersicht liest typ/spalte/sort fuer 0..10; array_multisort ist dort auskommentiert, und die Ausgabe iteriert direkt die vorhandene Spalte. Fuer tabelle ist damit kein belastbarer positiver Layout-/Reihenfolgenbeweis erbracht. Weitere dynamische SQL-/PDF-/Erweiterungsleser sind nicht ausgeschlossen. Kein Invalide-Schluss allein aus Schluesselsuche. Exakter DOM-Quell-ID-An",
+  "laufzeit": []
+ },
+ {
+  "id": "F03579",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "",
+  "schluessel": "projektfreifeld2breite",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1964",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/pages/firmendaten.php:862",
+   "www/pages/projekt.php:1966",
+   "www/pages/projekt.php:1975"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-14"
+  },
+  "befund": "Konkrete offene Wirkung fuer projektfreifeld2breite: Die Persistenzschleife speichert den Key (sort/tabelle/breite). ProjektUebersicht liest typ/spalte/sort fuer 0..10; array_multisort ist dort auskommentiert, und die Ausgabe iteriert direkt die vorhandene Spalte. Fuer breite ist damit kein belastbarer positiver Layout-/Reihenfolgenbeweis erbracht. Weitere dynamische SQL-/PDF-/Erweiterungsleser sind nicht ausgeschlossen. Kein Invalide-Schluss allein aus Schluesselsuche. Exakter DOM-Quell-ID-Anke",
+  "laufzeit": []
+ },
+ {
+  "id": "F03584",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "",
+  "schluessel": "projektfreifeld3tabelle",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1965",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/pages/firmendaten.php:862",
+   "www/pages/projekt.php:1966",
+   "www/pages/projekt.php:1975"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-14"
+  },
+  "befund": "Konkrete offene Wirkung fuer projektfreifeld3tabelle: Die Persistenzschleife speichert den Key (sort/tabelle/breite). ProjektUebersicht liest typ/spalte/sort fuer 0..10; array_multisort ist dort auskommentiert, und die Ausgabe iteriert direkt die vorhandene Spalte. Fuer tabelle ist damit kein belastbarer positiver Layout-/Reihenfolgenbeweis erbracht. Weitere dynamische SQL-/PDF-/Erweiterungsleser sind nicht ausgeschlossen. Kein Invalide-Schluss allein aus Schluesselsuche. Exakter DOM-Quell-ID-An",
+  "laufzeit": []
+ },
+ {
+  "id": "F03585",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "",
+  "schluessel": "projektfreifeld3breite",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1965",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/pages/firmendaten.php:862",
+   "www/pages/projekt.php:1966",
+   "www/pages/projekt.php:1975"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-14"
+  },
+  "befund": "Konkrete offene Wirkung fuer projektfreifeld3breite: Die Persistenzschleife speichert den Key (sort/tabelle/breite). ProjektUebersicht liest typ/spalte/sort fuer 0..10; array_multisort ist dort auskommentiert, und die Ausgabe iteriert direkt die vorhandene Spalte. Fuer breite ist damit kein belastbarer positiver Layout-/Reihenfolgenbeweis erbracht. Weitere dynamische SQL-/PDF-/Erweiterungsleser sind nicht ausgeschlossen. Kein Invalide-Schluss allein aus Schluesselsuche. Exakter DOM-Quell-ID-Anke",
+  "laufzeit": []
+ },
+ {
+  "id": "F03590",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "",
+  "schluessel": "projektfreifeld4tabelle",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1966",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/pages/firmendaten.php:862",
+   "www/pages/projekt.php:1966",
+   "www/pages/projekt.php:1975"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-14"
+  },
+  "befund": "Konkrete offene Wirkung fuer projektfreifeld4tabelle: Die Persistenzschleife speichert den Key (sort/tabelle/breite). ProjektUebersicht liest typ/spalte/sort fuer 0..10; array_multisort ist dort auskommentiert, und die Ausgabe iteriert direkt die vorhandene Spalte. Fuer tabelle ist damit kein belastbarer positiver Layout-/Reihenfolgenbeweis erbracht. Weitere dynamische SQL-/PDF-/Erweiterungsleser sind nicht ausgeschlossen. Kein Invalide-Schluss allein aus Schluesselsuche. Exakter DOM-Quell-ID-An",
+  "laufzeit": []
+ },
+ {
+  "id": "F03591",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "",
+  "schluessel": "projektfreifeld4breite",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1966",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/pages/firmendaten.php:862",
+   "www/pages/projekt.php:1966",
+   "www/pages/projekt.php:1975"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-14"
+  },
+  "befund": "Konkrete offene Wirkung fuer projektfreifeld4breite: Die Persistenzschleife speichert den Key (sort/tabelle/breite). ProjektUebersicht liest typ/spalte/sort fuer 0..10; array_multisort ist dort auskommentiert, und die Ausgabe iteriert direkt die vorhandene Spalte. Fuer breite ist damit kein belastbarer positiver Layout-/Reihenfolgenbeweis erbracht. Weitere dynamische SQL-/PDF-/Erweiterungsleser sind nicht ausgeschlossen. Kein Invalide-Schluss allein aus Schluesselsuche. Exakter DOM-Quell-ID-Anke",
+  "laufzeit": []
+ },
+ {
+  "id": "F03596",
+  "pfad": "Einstellungen › Grundeinstellungen",
+  "beschriftung": "",
+  "schluessel": "projektfreifeld5tabelle",
+  "typ": "text",
+  "belege": [
+   "www/pages/content/firmendaten.tpl:1967",
+   "www/pages/firmendaten.php:850",
+   "www/pages/firmendaten.php:853",
+   "www/pages/firmendaten.php:862",
+   "www/pages/projekt.php:1966",
+   "www/pages/projekt.php:1975"
+  ],
+  "sichtbar": {
+   "route": "index.php?module=firmendaten&action=edit&id=1",
+   "bedienzustand": "Register #tabs-14"
+  },
+  "befund": "Konkrete offene Wirkung fuer projektfreifeld5tabelle: Die Persistenzschleife speichert den Key (sort/tabelle/breite). ProjektUebersicht liest typ/spalte/sort fuer 0..10; array_multisort ist dort auskommentiert, und die Ausgabe iteriert direkt die vorhandene Spalte. Fuer tabelle ist damit kein belastbarer positiver Layout-/Reihenfolgenbeweis erbracht. Weitere dynamische SQL-/PDF-/Erweiterungsleser sind nicht ausgeschlossen. Kein Invalide-Schluss allein aus Schluesselsuche. Exakter DOM-Quell-ID-An",
+  "laufzeit": []
+ }
+]

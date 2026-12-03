@@ -1,0 +1,477 @@
+[
+ {
+  "id": "F04601",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST mahnstufe_berechnen wird in mahnwesen_list gelesen und ruft rechnung_zahlstatus_berechnen() auf (Mahnstufen werden neu berechnet).",
+  "belege": [
+   "www/pages/content/mahnwesen_list.tpl:33",
+   "www/pages/mahnwesen.php:311",
+   "www/pages/mahnwesen.php:312"
+  ]
+ },
+ {
+  "id": "F04602",
+  "urteil": "BEHALTEN",
+  "begruendung": "Checkbox ohne name, onchange=alleauswaehlen() setzt alle auswahl[]-Checkboxen der Tabelle mahnwesen_list; Voraussetzung fuer Stapelverarbeitung.",
+  "belege": [
+   "www/pages/content/mahnwesen_list.tpl:43",
+   "www/pages/content/mahnwesen_list.tpl:59",
+   "www/pages/mahnwesen.php:58"
+  ]
+ },
+ {
+  "id": "F04603",
+  "urteil": "BEHALTEN",
+  "begruendung": "sel_aktion steuert die Stapelaktion (bezahlt/offen/mahnung_reset/mahnen) mit UPDATE rechnung bzw. Mahnungsversand.",
+  "belege": [
+   "www/pages/mahnwesen.php:195",
+   "www/pages/mahnwesen.php:198",
+   "www/pages/mahnwesen.php:215",
+   "www/pages/mahnwesen.php:221"
+  ]
+ },
+ {
+  "id": "F04604",
+  "urteil": "BEHALTEN",
+  "begruendung": "seldrucker wird fuer Mahnungsdruck gelesen und an printer->Drucken uebergeben.",
+  "belege": [
+   "www/pages/mahnwesen.php:240",
+   "www/pages/mahnwesen.php:263",
+   "www/pages/mahnwesen.php:413"
+  ]
+ },
+ {
+  "id": "F04605",
+  "urteil": "BEHALTEN",
+  "begruendung": "Submit-Button des Stapelformulars; der Handler triggert auf sel_aktion (name ausfuehren selbst wird nicht gelesen), der Button ist aber der einzige Absendeweg.",
+  "belege": [
+   "www/pages/content/mahnwesen_list.tpl:52",
+   "www/pages/mahnwesen.php:195",
+   "www/pages/mahnwesen.php:308"
+  ]
+ },
+ {
+  "id": "F04609",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST jahr wird in ManagementboardCash gelesen und an DrawDiagramsCash/GetSalesChart fuer die Umsatzdiagramme uebergeben.",
+  "belege": [
+   "www/pages/managementboard.php:46",
+   "www/pages/managementboard.php:302",
+   "www/pages/managementboard.php:493",
+   "www/pages/managementboard.php:615"
+  ]
+ },
+ {
+  "id": "F04610",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST vergleichsjahr erzeugt in GetSalesChart die Vergleichsreihen, wenn gesetzt.",
+  "belege": [
+   "www/pages/managementboard.php:301",
+   "www/pages/managementboard.php:493",
+   "www/pages/managementboard.php:620"
+  ]
+ },
+ {
+  "id": "F04613",
+  "urteil": "BEHALTEN",
+  "begruendung": "vueAction-Button data-action=addGlobalToArticle oeffnet Vue-Dialog AddGlobalToArticle, der per POST cmd=addoptions AddGlobalOptionsForArticle ausfuehrt.",
+  "belege": [
+   "www/pages/content/matrixprodukt_article.tpl:24",
+   "classes/Modules/MatrixProduct/www/js/App.vue:75",
+   "classes/Modules/MatrixProduct/www/js/AddGlobalToArticle.vue:29",
+   "www/pages/matrixprodukt.php:268"
+  ]
+ },
+ {
+  "id": "F04614",
+  "urteil": "BEHALTEN",
+  "begruendung": "vueAction mit data-action groupEdit/optionEdit (ADDEDITFUNCTION) oeffnet GroupEdit/OptionEdit; Speichern ueber cmd=groupsave/optionsave legt Gruppe/Option am Artikel an.",
+  "belege": [
+   "www/pages/content/matrixprodukt_article.tpl:25",
+   "www/pages/matrixprodukt.php:401",
+   "www/pages/matrixprodukt.php:406",
+   "classes/Modules/MatrixProduct/www/js/App.vue:76",
+   "www/pages/matrixprodukt.php:283"
+  ]
+ },
+ {
+  "id": "F04647",
+  "urteil": "BEHALTEN",
+  "begruendung": "vueAction translationEdit (type=group) oeffnet Translation.vue, POST action=translation&cmd=save ruft SaveGroupTranslation.",
+  "belege": [
+   "www/pages/content/matrixprodukt_translation.tpl:24",
+   "classes/Modules/MatrixProduct/www/js/App.vue:80",
+   "classes/Modules/MatrixProduct/www/js/Translation.vue:50",
+   "www/pages/matrixprodukt.php:462"
+  ]
+ },
+ {
+  "id": "F04648",
+  "urteil": "BEHALTEN",
+  "begruendung": "Wie F04647, aber type=option -> SaveOptionTranslation.",
+  "belege": [
+   "www/pages/content/matrixprodukt_translation.tpl:44",
+   "classes/Modules/MatrixProduct/www/js/Translation.vue:50",
+   "www/pages/matrixprodukt.php:468"
+  ]
+ },
+ {
+  "id": "F04742",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Statische Attrappe im netzwerk.tpl: Input ohne name, fest kodierte Werte (09:00/17:00); NetzwerkList liest kein POST, kein JS-Handler, Formular hat keinen Verbraucher.",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:22",
+   "www/pages/netzwerk.php:60",
+   "www/pages/netzwerk.php:62"
+  ]
+ },
+ {
+  "id": "F04743",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Statische Attrappe im netzwerk.tpl: Input ohne name, fest kodierte Werte (09:00/17:00); NetzwerkList liest kein POST, kein JS-Handler, Formular hat keinen Verbraucher.",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:22",
+   "www/pages/netzwerk.php:60",
+   "www/pages/netzwerk.php:62"
+  ]
+ },
+ {
+  "id": "F04744",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Statische Attrappe im netzwerk.tpl: Input ohne name, fest kodierte Werte (09:00/17:00); NetzwerkList liest kein POST, kein JS-Handler, Formular hat keinen Verbraucher.",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:23",
+   "www/pages/netzwerk.php:60",
+   "www/pages/netzwerk.php:62"
+  ]
+ },
+ {
+  "id": "F04745",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Statische Attrappe im netzwerk.tpl: Input ohne name, fest kodierte Werte (09:00/17:00); NetzwerkList liest kein POST, kein JS-Handler, Formular hat keinen Verbraucher.",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:25",
+   "www/pages/netzwerk.php:60",
+   "www/pages/netzwerk.php:62"
+  ]
+ },
+ {
+  "id": "F04746",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Statische Attrappe im netzwerk.tpl: Input ohne name, fest kodierte Werte (09:00/17:00); NetzwerkList liest kein POST, kein JS-Handler, Formular hat keinen Verbraucher.",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:25",
+   "www/pages/netzwerk.php:60",
+   "www/pages/netzwerk.php:62"
+  ]
+ },
+ {
+  "id": "F04747",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Statische Attrappe im netzwerk.tpl: Input ohne name, fest kodierte Werte (09:00/17:00); NetzwerkList liest kein POST, kein JS-Handler, Formular hat keinen Verbraucher.",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:26",
+   "www/pages/netzwerk.php:60",
+   "www/pages/netzwerk.php:62"
+  ]
+ },
+ {
+  "id": "F04748",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Statische Attrappe im netzwerk.tpl: Input ohne name, fest kodierte Werte (09:00/17:00); NetzwerkList liest kein POST, kein JS-Handler, Formular hat keinen Verbraucher.",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:28",
+   "www/pages/netzwerk.php:60",
+   "www/pages/netzwerk.php:62"
+  ]
+ },
+ {
+  "id": "F04749",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Statische Attrappe im netzwerk.tpl: Input ohne name, fest kodierte Werte (09:00/17:00); NetzwerkList liest kein POST, kein JS-Handler, Formular hat keinen Verbraucher.",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:28",
+   "www/pages/netzwerk.php:60",
+   "www/pages/netzwerk.php:62"
+  ]
+ },
+ {
+  "id": "F04750",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Statische Attrappe im netzwerk.tpl: Input ohne name, fest kodierte Werte (09:00/17:00); NetzwerkList liest kein POST, kein JS-Handler, Formular hat keinen Verbraucher.",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:29",
+   "www/pages/netzwerk.php:60",
+   "www/pages/netzwerk.php:62"
+  ]
+ },
+ {
+  "id": "F04751",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Statische Attrappe im netzwerk.tpl: Input ohne name, fest kodierte Werte (09:00/17:00); NetzwerkList liest kein POST, kein JS-Handler, Formular hat keinen Verbraucher.",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:31",
+   "www/pages/netzwerk.php:60",
+   "www/pages/netzwerk.php:62"
+  ]
+ },
+ {
+  "id": "F04752",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Statische Attrappe im netzwerk.tpl: Input ohne name, fest kodierte Werte (09:00/17:00); NetzwerkList liest kein POST, kein JS-Handler, Formular hat keinen Verbraucher.",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:31",
+   "www/pages/netzwerk.php:60",
+   "www/pages/netzwerk.php:62"
+  ]
+ },
+ {
+  "id": "F04753",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Statische Attrappe im netzwerk.tpl: Input ohne name, fest kodierte Werte (09:00/17:00); NetzwerkList liest kein POST, kein JS-Handler, Formular hat keinen Verbraucher.",
+  "belege": [
+   "www/pages/content/netzwerk.tpl:32",
+   "www/pages/netzwerk.php:60",
+   "www/pages/netzwerk.php:62"
+  ]
+ },
+ {
+  "id": "F04759",
+  "urteil": "BEHALTEN",
+  "begruendung": "Textarea data wird beim Submit (POST create) in ShopexportAppNew gelesen, als JSON geprueft und daraus ein Shop (shoptype, Zugangsdaten, Token) angelegt.",
+  "belege": [
+   "www/pages/content/onlineshop_appnew.tpl:22",
+   "www/pages/onlineshops.php:670",
+   "www/pages/onlineshops.php:672",
+   "www/pages/onlineshops.php:701",
+   "www/pages/onlineshops.php:730"
+  ]
+ },
+ {
+  "id": "F04761",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Kontaktformular der Seite 'Modul erst ab Version verfuegbar' (adresse_import ist nur Platzhalter-Kaufmodul): Werte werden nur per JS in einen mailto-Link an info@embedded-projects.net (Alt-Hersteller) gebaut, keine Server-Verarbeitung. Fachlich obsolet in OpenXE. Pflichtfeld-Pruefung im JS.",
+  "belege": [
+   "www/pages/content/only_version.tpl:27",
+   "www/pages/adresse_import.php:39",
+   "www/pages/content/only_version.tpl:43",
+   "www/pages/content/only_version.tpl:60"
+  ]
+ },
+ {
+  "id": "F04762",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Kontaktformular der Seite 'Modul erst ab Version verfuegbar' (adresse_import ist nur Platzhalter-Kaufmodul): Werte werden nur per JS in einen mailto-Link an info@embedded-projects.net (Alt-Hersteller) gebaut, keine Server-Verarbeitung. Fachlich obsolet in OpenXE.",
+  "belege": [
+   "www/pages/content/only_version.tpl:28",
+   "www/pages/adresse_import.php:39",
+   "www/pages/content/only_version.tpl:43",
+   "www/pages/content/only_version.tpl:60"
+  ]
+ },
+ {
+  "id": "F04763",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Kontaktformular der Seite 'Modul erst ab Version verfuegbar' (adresse_import ist nur Platzhalter-Kaufmodul): Werte werden nur per JS in einen mailto-Link an info@embedded-projects.net (Alt-Hersteller) gebaut, keine Server-Verarbeitung. Fachlich obsolet in OpenXE.",
+  "belege": [
+   "www/pages/content/only_version.tpl:29",
+   "www/pages/adresse_import.php:39",
+   "www/pages/content/only_version.tpl:43",
+   "www/pages/content/only_version.tpl:60"
+  ]
+ },
+ {
+  "id": "F04765",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Kontaktformular der Seite 'Modul erst ab Version verfuegbar' (adresse_import ist nur Platzhalter-Kaufmodul): Werte werden nur per JS in einen mailto-Link an info@embedded-projects.net (Alt-Hersteller) gebaut, keine Server-Verarbeitung. Fachlich obsolet in OpenXE.",
+  "belege": [
+   "www/pages/content/only_version.tpl:31",
+   "www/pages/adresse_import.php:39",
+   "www/pages/content/only_version.tpl:43",
+   "www/pages/content/only_version.tpl:60"
+  ]
+ },
+ {
+  "id": "F04766",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Kontaktformular der Seite 'Modul erst ab Version verfuegbar' (adresse_import ist nur Platzhalter-Kaufmodul): Werte werden nur per JS in einen mailto-Link an info@embedded-projects.net (Alt-Hersteller) gebaut, keine Server-Verarbeitung. Fachlich obsolet in OpenXE.",
+  "belege": [
+   "www/pages/content/only_version.tpl:32",
+   "www/pages/adresse_import.php:39",
+   "www/pages/content/only_version.tpl:43",
+   "www/pages/content/only_version.tpl:60"
+  ]
+ },
+ {
+  "id": "F04767",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Kontaktformular der Seite 'Modul erst ab Version verfuegbar' (adresse_import ist nur Platzhalter-Kaufmodul): Werte werden nur per JS in einen mailto-Link an info@embedded-projects.net (Alt-Hersteller) gebaut, keine Server-Verarbeitung. Fachlich obsolet in OpenXE.",
+  "belege": [
+   "www/pages/content/only_version.tpl:33",
+   "www/pages/adresse_import.php:39",
+   "www/pages/content/only_version.tpl:43",
+   "www/pages/content/only_version.tpl:60"
+  ]
+ },
+ {
+  "id": "F04768",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Kontaktformular der Seite 'Modul erst ab Version verfuegbar' (adresse_import ist nur Platzhalter-Kaufmodul): Werte werden nur per JS in einen mailto-Link an info@embedded-projects.net (Alt-Hersteller) gebaut, keine Server-Verarbeitung. Fachlich obsolet in OpenXE.",
+  "belege": [
+   "www/pages/content/only_version.tpl:34",
+   "www/pages/adresse_import.php:39",
+   "www/pages/content/only_version.tpl:43",
+   "www/pages/content/only_version.tpl:60"
+  ]
+ },
+ {
+  "id": "F04764",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Feld #email wird vom JS-Handler nie gelesen (Body enthaelt Firma, Ansprechpartner, Telefon, Checkboxen, Nachricht, aber nicht Email); keinerlei Wirkung. Gesamtes Formular ist nur ein mailto an den Alt-Hersteller.",
+  "belege": [
+   "www/pages/content/only_version.tpl:30",
+   "www/pages/adresse_import.php:39",
+   "www/pages/content/only_version.tpl:43",
+   "www/pages/content/only_version.tpl:60",
+   "www/pages/content/only_version.tpl:51"
+  ]
+ },
+ {
+  "id": "F04883",
+  "urteil": "BEHALTEN",
+  "begruendung": "apikey wird per AutoSaveKonfiguration als placetel_list_apikey gespeichert und in PlacetelAPI als api_key fuer den Placetel-Call gelesen. Hinweis: Endpoint api.placetel.de/api/<request>.json ist die alte v1-API, Erreichbarkeit nicht statisch pruefbar.",
+  "belege": [
+   "www/pages/placetel.php:137",
+   "www/pages/placetel.php:172",
+   "www/pages/placetel.php:183"
+  ]
+ },
+ {
+  "id": "F04884",
+  "urteil": "BEHALTEN",
+  "begruendung": "accounts (placetel_list_accounts) wird in PlacetelCall zeilenweise geparst, um die sipuid des angemeldeten Benutzers fuer initiateCall zu bestimmen.",
+  "belege": [
+   "www/pages/placetel.php:138",
+   "www/pages/placetel.php:239",
+   "www/pages/placetel.php:254"
+  ]
+ },
+ {
+  "id": "F04885",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "sharedsecret wird nur gespeichert (placetel_shared_secret) und in dieselbe Maske zurueckgeschrieben; im gesamten Repo gibt es keinen weiteren Leser (kein Webhook/Signaturpruefung).",
+  "belege": [
+   "www/pages/placetel.php:139",
+   "www/pages/placetel.php:143",
+   "www/pages/placetel.php:147"
+  ]
+ },
+ {
+  "id": "F04886",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST telefon in PlacetelList ruft PlacetelCall(intern) auf, der die Nummer normalisiert und ueber PlacetelAPI initiateCall einen Anruf startet.",
+  "belege": [
+   "www/pages/placetel.php:121",
+   "www/pages/placetel.php:124",
+   "www/pages/placetel.php:262"
+  ]
+ },
+ {
+  "id": "F04916",
+  "urteil": "BEHALTEN",
+  "begruendung": "Disabled Anzeigefeld (wird nicht gesendet), zeigt aber den aktuellen Produktionsstatus aus p.status via Tpl->Set(STATUS); einzige Statusanzeige in der Maske, steuert inhaltlich die sichtbaren Aktionen.",
+  "belege": [
+   "www/pages/content/produktion_edit.tpl:44",
+   "www/pages/produktion.php:917",
+   "www/pages/produktion.php:1066",
+   "www/pages/produktion.php:1207"
+  ]
+ },
+ {
+  "id": "F04927",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Disabled Checkbox ohne Wirkung: Platzhalter [UNTERSERIENNUMMER_ERFASSEN] wird nie gesetzt (DB-Spalte heisst unterseriennummern_erfassen -> UNTERSERIENNUMMERN_ERFASSEN), Anzeige daher immer leer; kein Code in www/pages/classes wertet die Spalte fachlich aus.",
+  "belege": [
+   "www/pages/content/produktion_edit.tpl:77",
+   "www/pages/produktion.php:1058",
+   "www/pages/produktion.php:1066"
+  ]
+ },
+ {
+  "id": "F04935",
+  "urteil": "BEHALTEN",
+  "begruendung": "artikel_planen_menge wird im Fall submit=planen gelesen, multipliziert die Stuecklistenmengen und wird in produktion_position eingefuegt.",
+  "belege": [
+   "www/pages/produktion.php:468",
+   "www/pages/produktion.php:481",
+   "www/pages/produktion.php:506",
+   "www/pages/produktion.php:510"
+  ]
+ },
+ {
+  "id": "F04938",
+  "urteil": "BEHALTEN",
+  "begruendung": "Button name=submit value=planen loest case 'planen' in produktion_edit aus (Positionen aus Stueckliste anlegen, Protokoll).",
+  "belege": [
+   "www/pages/content/produktion_edit.tpl:206",
+   "www/pages/produktion.php:376",
+   "www/pages/produktion.php:468",
+   "www/pages/produktion.php:514"
+  ]
+ },
+ {
+  "id": "F04948",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Feld menge gehoert zur Zeile mit Button submit=hinzufuegen; der switch($submit) in produktion_edit hat keinen case 'hinzufuegen' und GetPOST('menge') existiert nicht. Zudem wird der Zeilen-Platzhalter [AKTION_FREIGEBEN] nie gesetzt, die Zeile ist immer sichtbar.",
+  "belege": [
+   "www/pages/content/produktion_edit.tpl:257",
+   "www/pages/content/produktion_edit.tpl:261",
+   "www/pages/content/produktion_edit.tpl:262",
+   "www/pages/produktion.php:410"
+  ]
+ },
+ {
+  "id": "F05085",
+  "urteil": "BEHALTEN",
+  "begruendung": "Radio auswahl=neu: ProjektCreate liest POST auswahl; bei 'neu' wird direkt zu Schritt 3 (Neuanlage) gesprungen.",
+  "belege": [
+   "www/pages/content/projekt_create_step1.tpl:15",
+   "www/pages/projekt.php:2600",
+   "www/pages/projekt.php:2604"
+  ]
+ },
+ {
+  "id": "F05086",
+  "urteil": "BEHALTEN",
+  "begruendung": "Radio auswahl=kopie: ohne 'neu' fuehrt schritt2 zur Kopier-Auswahl (Tabelle projekt_kopie, projekt_create_step2.tpl).",
+  "belege": [
+   "www/pages/content/projekt_create_step1.tpl:16",
+   "www/pages/projekt.php:2611",
+   "www/pages/projekt.php:2612"
+  ]
+ },
+ {
+  "id": "F05145",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST kunde wird beim Speichern ueber die Kundennummer in adresse.id aufgeloest und in projekt.kunde geschrieben; projekt.kunde wird u. a. in Projektliste und ajax.php gelesen.",
+  "belege": [
+   "www/pages/projekt.php:1896",
+   "www/pages/projekt.php:1903",
+   "www/pages/projekt.php:1933",
+   "www/pages/projekt.php:54",
+   "www/pages/ajax.php:2461"
+  ]
+ },
+ {
+  "id": "F05146",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST verantwortlicher (Autocomplete 'adresse', Format 'id name') wird als projekt.verantwortlicher gespeichert und z. B. im Projektlisten-Filter 'meine Projekte' gelesen.",
+  "belege": [
+   "www/pages/projekt.php:1897",
+   "www/pages/projekt.php:1933",
+   "www/pages/projekt.php:2096",
+   "www/pages/ajax.php:3427",
+   "www/pages/projekt.php:221"
+  ]
+ }
+]

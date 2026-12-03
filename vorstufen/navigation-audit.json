@@ -1,0 +1,139 @@
+[
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Wareneingang",
+    "label": "Verhalten beim Scannen im Wareneingang",
+    "key": "wareneingangscanverhalten",
+    "status": "Entfernungskandidat",
+    "reason": "Snapshot 7835fcbaa: vollstaendige Suche nach dem Schluessel (ohne Pfadausschluss, ohne Beachtung der Gross-/Kleinschreibung) findet nur Formulardarstellung, Konfigurationsdefinition und Save-/Load-Listen; kein fachlicher Verbraucher gefunden. Der Controller liest den Wert nur zur Auswahlmarkierung der Select-Option.",
+    "evidence": [
+      "www/lib/class.erpapi.php:8469",
+      "www/lib/class.erpapi.php:26969",
+      "www/pages/content/firmendaten.tpl:1289",
+      "www/pages/firmendaten.php:1552",
+      "www/pages/firmendaten.php:1555"
+    ],
+    "check": "Auf Testinstanz Option umstellen und speichern; dieselbe Fachaktion mit beiden Werten wiederholen. Quellpruefung: git grep -n -i -F wareneingangscanverhalten 7835fcbaa; bei kuenftigem Fix auch dynamisch zusammengesetzte Schluessel und Erweiterungen pruefen."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Drucker",
+    "label": "DMS Etiketten Wareneingang",
+    "key": "wareneingangdmsdrucker",
+    "status": "Entfernungskandidat",
+    "reason": "Snapshot 7835fcbaa: vollstaendige Suche nach dem Schluessel (ohne Pfadausschluss, ohne Beachtung der Gross-/Kleinschreibung) findet nur Formulardarstellung, Konfigurationsdefinition und Save-/Load-Listen; kein fachlicher Verbraucher gefunden. Die Hilfe beschreibt eine Wirkung, die durch keinen Schluesselzugriff im Snapshot umgesetzt wird.",
+    "evidence": [
+      "languages/german/tooltip.php:694",
+      "www/lib/class.erpapi.php:8286",
+      "www/lib/class.erpapi.php:26914",
+      "www/pages/content/firmendaten.tpl:1308"
+    ],
+    "check": "Auf Testinstanz Option umstellen und speichern; dieselbe Fachaktion mit beiden Werten wiederholen. Quellpruefung: git grep -n -i -F wareneingangdmsdrucker 7835fcbaa; bei kuenftigem Fix auch dynamisch zusammengesetzte Schluessel und Erweiterungen pruefen."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Sonstiges",
+    "label": "Wiedervorlage - nur Mitarbeiter wählbar",
+    "key": "wiedervorlage_mitarbeiter",
+    "status": "Entfernungskandidat",
+    "reason": "Snapshot 7835fcbaa: vollstaendige Suche nach dem Schluessel (ohne Pfadausschluss, ohne Beachtung der Gross-/Kleinschreibung) findet nur Formulardarstellung, Konfigurationsdefinition und Save-/Load-Listen; kein fachlicher Verbraucher gefunden. Die Hilfe beschreibt eine Wirkung, die durch keinen Schluesselzugriff im Snapshot umgesetzt wird.",
+    "evidence": [
+      "languages/german/tooltip.php:777",
+      "www/lib/class.erpapi.php:8536",
+      "www/lib/class.erpapi.php:26895",
+      "www/pages/content/firmendaten.tpl:1327",
+      "www/pages/projekt.php:516"
+    ],
+    "check": "Auf Testinstanz Option umstellen und speichern; dieselbe Fachaktion mit beiden Werten wiederholen. Quellpruefung: git grep -n -i -F wiedervorlage_mitarbeiter 7835fcbaa; bei kuenftigem Fix auch dynamisch zusammengesetzte Schluessel und Erweiterungen pruefen."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Sonstiges",
+    "label": "Artikelbild im Versandzentrum anzeigen",
+    "key": "versandzentrum_bild",
+    "status": "Entfernungskandidat",
+    "reason": "Snapshot 7835fcbaa: vollstaendige Suche nach dem Schluessel (ohne Pfadausschluss, ohne Beachtung der Gross-/Kleinschreibung) findet nur Formulardarstellung, Konfigurationsdefinition und Save-/Load-Listen; kein fachlicher Verbraucher gefunden.",
+    "evidence": [
+      "www/lib/class.erpapi.php:8734",
+      "www/lib/class.erpapi.php:26919",
+      "www/pages/content/firmendaten.tpl:1328"
+    ],
+    "check": "Auf Testinstanz Option umstellen und speichern; dieselbe Fachaktion mit beiden Werten wiederholen. Quellpruefung: git grep -n -i -F versandzentrum_bild 7835fcbaa; bei kuenftigem Fix auch dynamisch zusammengesetzte Schluessel und Erweiterungen pruefen."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Produktion",
+    "label": "Unterproduktionen mit Hauptproduktion abschließen",
+    "key": "closesubproductions",
+    "status": "Entfernungskandidat",
+    "reason": "Snapshot 7835fcbaa: vollstaendige Suche nach dem Schluessel (ohne Pfadausschluss, ohne Beachtung der Gross-/Kleinschreibung) findet nur Formulardarstellung, Konfigurationsdefinition und Save-/Load-Listen; kein fachlicher Verbraucher gefunden.",
+    "evidence": [
+      "www/lib/class.erpapi.php:8725",
+      "www/lib/class.erpapi.php:26915",
+      "www/pages/content/firmendaten.tpl:1273"
+    ],
+    "check": "Auf Testinstanz Option umstellen und speichern; dieselbe Fachaktion mit beiden Werten wiederholen. Quellpruefung: git grep -n -i -F closesubproductions 7835fcbaa; bei kuenftigem Fix auch dynamisch zusammengesetzte Schluessel und Erweiterungen pruefen."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Produktion",
+    "label": "Produktion nicht automatisch starten beim Weiterführen",
+    "key": "disableproductionautostart",
+    "status": "Entfernungskandidat",
+    "reason": "Snapshot 7835fcbaa: vollstaendige Suche nach dem Schluessel (ohne Pfadausschluss, ohne Beachtung der Gross-/Kleinschreibung) findet nur Formulardarstellung, Konfigurationsdefinition und Save-/Load-Listen; kein fachlicher Verbraucher gefunden.",
+    "evidence": [
+      "www/lib/class.erpapi.php:8724",
+      "www/lib/class.erpapi.php:26915",
+      "www/pages/content/firmendaten.tpl:1272"
+    ],
+    "check": "Auf Testinstanz Option umstellen und speichern; dieselbe Fachaktion mit beiden Werten wiederholen. Quellpruefung: git grep -n -i -F disableproductionautostart 7835fcbaa; bei kuenftigem Fix auch dynamisch zusammengesetzte Schluessel und Erweiterungen pruefen."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Produktion",
+    "label": "Für externe Produktionsartikel keine Produktionen anlegen",
+    "key": "disablecreateproductiononextern",
+    "status": "Entfernungskandidat",
+    "reason": "Snapshot 7835fcbaa: vollstaendige Suche nach dem Schluessel (ohne Pfadausschluss, ohne Beachtung der Gross-/Kleinschreibung) findet nur Formulardarstellung, Konfigurationsdefinition und Save-/Load-Listen; kein fachlicher Verbraucher gefunden. Die Hilfe beschreibt eine Wirkung, die durch keinen Schluesselzugriff im Snapshot umgesetzt wird.",
+    "evidence": [
+      "languages/german/tooltip.php:783",
+      "www/lib/class.erpapi.php:8726",
+      "www/lib/class.erpapi.php:26916",
+      "www/pages/content/firmendaten.tpl:1275"
+    ],
+    "check": "Auf Testinstanz Option umstellen und speichern; dieselbe Fachaktion mit beiden Werten wiederholen. Quellpruefung: git grep -n -i -F disablecreateproductiononextern 7835fcbaa; bei kuenftigem Fix auch dynamisch zusammengesetzte Schluessel und Erweiterungen pruefen."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Produktion",
+    "label": "Produktionskorrektur nicht verwenden",
+    "key": "produktionskorrektur_nichtverwenden",
+    "status": "Entfernungskandidat",
+    "reason": "Snapshot 7835fcbaa: vollstaendige Suche nach dem Schluessel (ohne Pfadausschluss, ohne Beachtung der Gross-/Kleinschreibung) findet nur Formulardarstellung, Konfigurationsdefinition und Save-/Load-Listen; kein fachlicher Verbraucher gefunden.",
+    "evidence": [
+      "www/lib/class.erpapi.php:8723",
+      "www/lib/class.erpapi.php:26915",
+      "www/pages/content/firmendaten.tpl:1274"
+    ],
+    "check": "Auf Testinstanz Option umstellen und speichern; dieselbe Fachaktion mit beiden Werten wiederholen. Quellpruefung: git grep -n -i -F produktionskorrektur_nichtverwenden 7835fcbaa; bei kuenftigem Fix auch dynamisch zusammengesetzte Schluessel und Erweiterungen pruefen."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > Sonstiges",
+    "label": "Auto. Proformarechnung bei Export \"nur Lagerartikel\"",
+    "key": "proformainvoice_juststorgearticles",
+    "status": "Entfernungskandidat",
+    "reason": "Snapshot 7835fcbaa: vollstaendige Suche nach dem Schluessel (ohne Pfadausschluss, ohne Beachtung der Gross-/Kleinschreibung) findet nur Formulardarstellung, Konfigurationsdefinition und Save-/Load-Listen; kein fachlicher Verbraucher gefunden.",
+    "evidence": [
+      "www/lib/class.erpapi.php:8735",
+      "www/lib/class.erpapi.php:26919",
+      "www/pages/content/firmendaten.tpl:1331"
+    ],
+    "check": "Auf Testinstanz Option umstellen und speichern; dieselbe Fachaktion mit beiden Werten wiederholen. Quellpruefung: git grep -n -i -F proformainvoice_juststorgearticles 7835fcbaa; bei kuenftigem Fix auch dynamisch zusammengesetzte Schluessel und Erweiterungen pruefen."
+  },
+  {
+    "path": "System > Einstellungen > Grundeinstellungen > System > DSGVO Einstellungen",
+    "label": "E-Mail und Telefon nicht dem Versandunternehmen übergeben",
+    "key": "dsgvoversandunternehmen",
+    "status": "Entfernungskandidat",
+    "reason": "Snapshot 7835fcbaa: vollstaendige Suche nach dem Schluessel (ohne Pfadausschluss, ohne Beachtung der Gross-/Kleinschreibung) findet nur Formulardarstellung, Konfigurationsdefinition und Save-/Load-Listen; kein fachlicher Verbraucher gefunden. Die Hilfe beschreibt eine Wirkung, die durch keinen Schluesselzugriff im Snapshot umgesetzt wird.",
+    "evidence": [
+      "languages/german/tooltip.php:819",
+      "www/lib/class.erpapi.php:8707",
+      "www/lib/class.erpapi.php:26915",
+      "www/pages/content/firmendaten.tpl:1686"
+    ],
+    "check": "Auf Testinstanz Option umstellen und speichern; dieselbe Fachaktion mit beiden Werten wiederholen. Quellpruefung: git grep -n -i -F dsgvoversandunternehmen 7835fcbaa; bei kuenftigem Fix auch dynamisch zusammengesetzte Schluessel und Erweiterungen pruefen."
+  }
+]

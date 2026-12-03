@@ -1,0 +1,260 @@
+[
+  {
+    "path": "Verkauf > Rechnungen > Rechnung bearbeiten > Rechnung > Kreditkarte",
+    "label": "Kreditkarte / Kartentyp",
+    "key": "kreditkarte_typ",
+    "status": "Entfernungskandidat",
+    "reason": "Upstream-Snapshot: sichtbares Control bei Zahlungsweise kreditkarte. Widget registriert das Feld, ObjGenRechnung besitzt jedoch keinen passenden Getter/Setter und es gibt kein object.rechnung.php-Override. FormHandler ignoriert Felder ohne Setter beim Speichern und ohne Getter beim Laden. Kein nutzbarer Persistenzpfad fuer dieses Rechnungsfeld belegt.",
+    "evidence": [
+      "www/widgets/templates/_gen/rechnung.tpl:414",
+      "www/widgets/_gen/widget.gen.rechnung.php:270",
+      "www/pages/rechnung.php:1964",
+      "phpwf/plugins/class.formhandler.php:311",
+      "phpwf/plugins/class.formhandler.php:313",
+      "phpwf/plugins/class.formhandler.php:364",
+      "phpwf/plugins/class.objectapi.php:29",
+      "www/objectapi/mysql/_gen/object.gen.rechnung.php:18"
+    ],
+    "check": "In isolierter Instanz dieses SHA eine entsperrte Testrechnung mit Zahlungsweise kreditkarte oeffnen. Kreditkarte / Kartentyp mit eindeutigem Testwert setzen, speichern, neu laden und fehlende Uebernahme pruefen. Ausschliesslich Dummy-Kartendaten verwenden."
+  },
+  {
+    "path": "Verkauf > Rechnungen > Rechnung bearbeiten > Rechnung > Kreditkarte",
+    "label": "Karteninhaber",
+    "key": "kreditkarte_inhaber",
+    "status": "Entfernungskandidat",
+    "reason": "Upstream-Snapshot: sichtbares Control bei Zahlungsweise kreditkarte. Widget registriert das Feld, ObjGenRechnung besitzt jedoch keinen passenden Getter/Setter und es gibt kein object.rechnung.php-Override. FormHandler ignoriert Felder ohne Setter beim Speichern und ohne Getter beim Laden. Kein nutzbarer Persistenzpfad fuer dieses Rechnungsfeld belegt.",
+    "evidence": [
+      "www/widgets/templates/_gen/rechnung.tpl:418",
+      "www/widgets/_gen/widget.gen.rechnung.php:273",
+      "www/pages/rechnung.php:1964",
+      "phpwf/plugins/class.formhandler.php:311",
+      "phpwf/plugins/class.formhandler.php:313",
+      "phpwf/plugins/class.formhandler.php:364",
+      "phpwf/plugins/class.objectapi.php:29",
+      "www/objectapi/mysql/_gen/object.gen.rechnung.php:18"
+    ],
+    "check": "In isolierter Instanz dieses SHA eine entsperrte Testrechnung mit Zahlungsweise kreditkarte oeffnen. Karteninhaber mit eindeutigem Testwert setzen, speichern, neu laden und fehlende Uebernahme pruefen. Ausschliesslich Dummy-Kartendaten verwenden."
+  },
+  {
+    "path": "Verkauf > Rechnungen > Rechnung bearbeiten > Rechnung > Kreditkarte",
+    "label": "Kreditkartennummer",
+    "key": "kreditkarte_nummer",
+    "status": "Entfernungskandidat",
+    "reason": "Upstream-Snapshot: sichtbares Control bei Zahlungsweise kreditkarte. Widget registriert das Feld, ObjGenRechnung besitzt jedoch keinen passenden Getter/Setter und es gibt kein object.rechnung.php-Override. FormHandler ignoriert Felder ohne Setter beim Speichern und ohne Getter beim Laden. Kein nutzbarer Persistenzpfad fuer dieses Rechnungsfeld belegt.",
+    "evidence": [
+      "www/widgets/templates/_gen/rechnung.tpl:422",
+      "www/widgets/_gen/widget.gen.rechnung.php:276",
+      "www/pages/rechnung.php:1964",
+      "phpwf/plugins/class.formhandler.php:311",
+      "phpwf/plugins/class.formhandler.php:313",
+      "phpwf/plugins/class.formhandler.php:364",
+      "phpwf/plugins/class.objectapi.php:29",
+      "www/objectapi/mysql/_gen/object.gen.rechnung.php:18"
+    ],
+    "check": "In isolierter Instanz dieses SHA eine entsperrte Testrechnung mit Zahlungsweise kreditkarte oeffnen. Kreditkartennummer mit eindeutigem Testwert setzen, speichern, neu laden und fehlende Uebernahme pruefen. Ausschliesslich Dummy-Kartendaten verwenden."
+  },
+  {
+    "path": "Verkauf > Rechnungen > Rechnung bearbeiten > Rechnung > Kreditkarte",
+    "label": "Pruefnummer",
+    "key": "kreditkarte_pruefnummer",
+    "status": "Entfernungskandidat",
+    "reason": "Upstream-Snapshot: sichtbares Control bei Zahlungsweise kreditkarte. Widget registriert das Feld, ObjGenRechnung besitzt jedoch keinen passenden Getter/Setter und es gibt kein object.rechnung.php-Override. FormHandler ignoriert Felder ohne Setter beim Speichern und ohne Getter beim Laden. Kein nutzbarer Persistenzpfad fuer dieses Rechnungsfeld belegt.",
+    "evidence": [
+      "www/widgets/templates/_gen/rechnung.tpl:426",
+      "www/widgets/_gen/widget.gen.rechnung.php:279",
+      "www/pages/rechnung.php:1964",
+      "phpwf/plugins/class.formhandler.php:311",
+      "phpwf/plugins/class.formhandler.php:313",
+      "phpwf/plugins/class.formhandler.php:364",
+      "phpwf/plugins/class.objectapi.php:29",
+      "www/objectapi/mysql/_gen/object.gen.rechnung.php:18"
+    ],
+    "check": "In isolierter Instanz dieses SHA eine entsperrte Testrechnung mit Zahlungsweise kreditkarte oeffnen. Pruefnummer mit eindeutigem Testwert setzen, speichern, neu laden und fehlende Uebernahme pruefen. Ausschliesslich Dummy-Kartendaten verwenden."
+  },
+  {
+    "path": "Verkauf > Rechnungen > Rechnung bearbeiten > Rechnung > Kreditkarte",
+    "label": "Gueltig bis / Monat",
+    "key": "kreditkarte_monat",
+    "status": "Entfernungskandidat",
+    "reason": "Upstream-Snapshot: sichtbares Control bei Zahlungsweise kreditkarte. Widget registriert das Feld, ObjGenRechnung besitzt jedoch keinen passenden Getter/Setter und es gibt kein object.rechnung.php-Override. FormHandler ignoriert Felder ohne Setter beim Speichern und ohne Getter beim Laden. Kein nutzbarer Persistenzpfad fuer dieses Rechnungsfeld belegt.",
+    "evidence": [
+      "www/widgets/templates/_gen/rechnung.tpl:431",
+      "www/widgets/_gen/widget.gen.rechnung.php:282",
+      "www/pages/rechnung.php:1964",
+      "phpwf/plugins/class.formhandler.php:311",
+      "phpwf/plugins/class.formhandler.php:313",
+      "phpwf/plugins/class.formhandler.php:364",
+      "phpwf/plugins/class.objectapi.php:29",
+      "www/objectapi/mysql/_gen/object.gen.rechnung.php:18"
+    ],
+    "check": "In isolierter Instanz dieses SHA eine entsperrte Testrechnung mit Zahlungsweise kreditkarte oeffnen. Gueltig bis / Monat mit eindeutigem Testwert setzen, speichern, neu laden und fehlende Uebernahme pruefen. Ausschliesslich Dummy-Kartendaten verwenden."
+  },
+  {
+    "path": "Verkauf > Rechnungen > Rechnung bearbeiten > Rechnung > Kreditkarte",
+    "label": "Gueltig bis / Jahr",
+    "key": "kreditkarte_jahr",
+    "status": "Entfernungskandidat",
+    "reason": "Upstream-Snapshot: sichtbares Control bei Zahlungsweise kreditkarte. Widget registriert das Feld, ObjGenRechnung besitzt jedoch keinen passenden Getter/Setter und es gibt kein object.rechnung.php-Override. FormHandler ignoriert Felder ohne Setter beim Speichern und ohne Getter beim Laden. Kein nutzbarer Persistenzpfad fuer dieses Rechnungsfeld belegt.",
+    "evidence": [
+      "www/widgets/templates/_gen/rechnung.tpl:432",
+      "www/widgets/_gen/widget.gen.rechnung.php:285",
+      "www/pages/rechnung.php:1964",
+      "phpwf/plugins/class.formhandler.php:311",
+      "phpwf/plugins/class.formhandler.php:313",
+      "phpwf/plugins/class.formhandler.php:364",
+      "phpwf/plugins/class.objectapi.php:29",
+      "www/objectapi/mysql/_gen/object.gen.rechnung.php:18"
+    ],
+    "check": "In isolierter Instanz dieses SHA eine entsperrte Testrechnung mit Zahlungsweise kreditkarte oeffnen. Gueltig bis / Jahr mit eindeutigem Testwert setzen, speichern, neu laden und fehlende Uebernahme pruefen. Ausschliesslich Dummy-Kartendaten verwenden."
+  },
+  {
+    "path": "Stammdaten > Projekte > Projekt bearbeiten > Eigene Nummernkreise",
+    "label": "Naechste Lieferantengutschriftsnummer",
+    "key": "next_lieferantengutschrift",
+    "status": "Entfernungskandidat",
+    "reason": "Projekt-Widget und Template bieten ein editierbares Feld, aber ObjGenProjekt hat keinen Getter/Setter fuer diesen Key. Der belegte Nummernleser bezieht next_lieferantengutschrift aus Firmendaten; fuer das Projektfeld ist weder Speicherung noch Verwendung belegt. Globaler Firmendaten-Nummernkreis bleibt funktional.",
+    "evidence": [
+      "www/widgets/templates/_gen/projekt.tpl:314",
+      "www/widgets/widget.projekt.php:243",
+      "www/widgets/_gen/widget.gen.projekt.php:420",
+      "phpwf/plugins/class.formhandler.php:313",
+      "www/objectapi/mysql/_gen/object.gen.projekt.php:18",
+      "www/lib/class.erpapi.php:27752"
+    ],
+    "check": "Testprojekt mit eigenen Nummernkreisen oeffnen, eindeutige Testnummer eintragen, speichern und neu laden; mit globalem Nummernkreis in Firmendaten vergleichen. Keine echten Belege erzeugen."
+  },
+  {
+    "path": "Stammdaten > Projekte > Projekt bearbeiten > POS Einstellungen",
+    "label": "Mehrere Auftraege pro Kassierer",
+    "key": "pos_zwischenspeichern",
+    "status": "Entfernungskandidat",
+    "reason": "Control wird angezeigt und ueber ObjGenProjekt persistiert. Der dazugehoerige POS-Modulcontroller www/pages/pos.php fehlt im Snapshot; widget.projekt zeigt lediglich eine Informationsbox samt historischem Kauf-Link. Fuer diesen Key sind ausser Formular/Persistenz und Docuvita-Datenmapping keine fachlichen Leser in pages/lib/classes/cronjobs belegt. Kandidat betrifft das sichtbare Control, keine Datenloeschung.",
+    "evidence": [
+      "www/widgets/templates/_gen/projekt.tpl:484",
+      "www/widgets/_gen/widget.gen.projekt.php:594",
+      "www/objectapi/mysql/_gen/object.gen.projekt.php:1076",
+      "www/widgets/widget.projekt.php:275",
+      "www/widgets/widget.projekt.php:276"
+    ],
+    "check": "Projekt bearbeiten > POS Einstellungen oeffnen; Checkbox umschalten, speichern und neu laden. Danach Appstore auf installiertes POS-Modul pruefen; bei diesem SHA ist pos.php nicht vorhanden, sodass der versprochene POS-Ablauf nicht ausgefuehrt werden kann. Kundenspezifische Erweiterungen getrennt pruefen."
+  },
+  {
+    "path": "Stammdaten > Projekte > Projekt bearbeiten > POS Einstellungen",
+    "label": "Detaillierte Ansicht im Abschluss-PDF",
+    "key": "pos_grosseansicht",
+    "status": "Entfernungskandidat",
+    "reason": "Control wird angezeigt und ueber ObjGenProjekt persistiert. Der dazugehoerige POS-Modulcontroller www/pages/pos.php fehlt im Snapshot; widget.projekt zeigt lediglich eine Informationsbox samt historischem Kauf-Link. Fuer diesen Key sind ausser Formular/Persistenz und Docuvita-Datenmapping keine fachlichen Leser in pages/lib/classes/cronjobs belegt. Kandidat betrifft das sichtbare Control, keine Datenloeschung.",
+    "evidence": [
+      "www/widgets/templates/_gen/projekt.tpl:485",
+      "www/widgets/_gen/widget.gen.projekt.php:597",
+      "www/objectapi/mysql/_gen/object.gen.projekt.php:1083",
+      "www/widgets/widget.projekt.php:275",
+      "www/widgets/widget.projekt.php:276"
+    ],
+    "check": "Projekt bearbeiten > POS Einstellungen oeffnen; Checkbox umschalten, speichern und neu laden. Danach Appstore auf installiertes POS-Modul pruefen; bei diesem SHA ist pos.php nicht vorhanden, sodass der versprochene POS-Ablauf nicht ausgefuehrt werden kann. Kundenspezifische Erweiterungen getrennt pruefen."
+  },
+  {
+    "path": "Stammdaten > Projekte > Projekt bearbeiten > POS Einstellungen",
+    "label": "Einzelbuchungen ausblenden",
+    "key": "pos_disable_single_entries",
+    "status": "Entfernungskandidat",
+    "reason": "Control wird angezeigt und ueber ObjGenProjekt persistiert. Der dazugehoerige POS-Modulcontroller www/pages/pos.php fehlt im Snapshot; widget.projekt zeigt lediglich eine Informationsbox samt historischem Kauf-Link. Fuer diesen Key sind ausser Formular/Persistenz und Docuvita-Datenmapping keine fachlichen Leser in pages/lib/classes/cronjobs belegt. Kandidat betrifft das sichtbare Control, keine Datenloeschung.",
+    "evidence": [
+      "www/widgets/templates/_gen/projekt.tpl:486",
+      "www/widgets/_gen/widget.gen.projekt.php:600",
+      "www/objectapi/mysql/_gen/object.gen.projekt.php:1123",
+      "www/widgets/widget.projekt.php:275",
+      "www/widgets/widget.projekt.php:276"
+    ],
+    "check": "Projekt bearbeiten > POS Einstellungen oeffnen; Checkbox umschalten, speichern und neu laden. Danach Appstore auf installiertes POS-Modul pruefen; bei diesem SHA ist pos.php nicht vorhanden, sodass der versprochene POS-Ablauf nicht ausgefuehrt werden kann. Kundenspezifische Erweiterungen getrennt pruefen."
+  },
+  {
+    "path": "Stammdaten > Projekte > Projekt bearbeiten > POS Einstellungen",
+    "label": "Monatsberichte ohne Einzeltage",
+    "key": "pos_disable_single_day",
+    "status": "Entfernungskandidat",
+    "reason": "Control wird angezeigt und ueber ObjGenProjekt persistiert. Der dazugehoerige POS-Modulcontroller www/pages/pos.php fehlt im Snapshot; widget.projekt zeigt lediglich eine Informationsbox samt historischem Kauf-Link. Fuer diesen Key sind ausser Formular/Persistenz und Docuvita-Datenmapping keine fachlichen Leser in pages/lib/classes/cronjobs belegt. Kandidat betrifft das sichtbare Control, keine Datenloeschung.",
+    "evidence": [
+      "www/widgets/templates/_gen/projekt.tpl:487",
+      "www/widgets/_gen/widget.gen.projekt.php:603",
+      "www/objectapi/mysql/_gen/object.gen.projekt.php:1124",
+      "www/widgets/widget.projekt.php:275",
+      "www/widgets/widget.projekt.php:276"
+    ],
+    "check": "Projekt bearbeiten > POS Einstellungen oeffnen; Checkbox umschalten, speichern und neu laden. Danach Appstore auf installiertes POS-Modul pruefen; bei diesem SHA ist pos.php nicht vorhanden, sodass der versprochene POS-Ablauf nicht ausgefuehrt werden kann. Kundenspezifische Erweiterungen getrennt pruefen."
+  },
+  {
+    "path": "Stammdaten > Projekte > Projekt bearbeiten > POS Einstellungen",
+    "label": "Zaehlprotokoll ausblenden",
+    "key": "pos_disable_counting_protocol",
+    "status": "Entfernungskandidat",
+    "reason": "Control wird angezeigt und ueber ObjGenProjekt persistiert. Der dazugehoerige POS-Modulcontroller www/pages/pos.php fehlt im Snapshot; widget.projekt zeigt lediglich eine Informationsbox samt historischem Kauf-Link. Fuer diesen Key sind ausser Formular/Persistenz und Docuvita-Datenmapping keine fachlichen Leser in pages/lib/classes/cronjobs belegt. Kandidat betrifft das sichtbare Control, keine Datenloeschung.",
+    "evidence": [
+      "www/widgets/templates/_gen/projekt.tpl:488",
+      "www/widgets/_gen/widget.gen.projekt.php:606",
+      "www/objectapi/mysql/_gen/object.gen.projekt.php:1125",
+      "www/widgets/widget.projekt.php:275",
+      "www/widgets/widget.projekt.php:276"
+    ],
+    "check": "Projekt bearbeiten > POS Einstellungen oeffnen; Checkbox umschalten, speichern und neu laden. Danach Appstore auf installiertes POS-Modul pruefen; bei diesem SHA ist pos.php nicht vorhanden, sodass der versprochene POS-Ablauf nicht ausgefuehrt werden kann. Kundenspezifische Erweiterungen getrennt pruefen."
+  },
+  {
+    "path": "Stammdaten > Projekte > Projekt bearbeiten > POS Einstellungen",
+    "label": "Unterschriftblock ausblenden",
+    "key": "pos_disable_signature",
+    "status": "Entfernungskandidat",
+    "reason": "Control wird angezeigt und ueber ObjGenProjekt persistiert. Der dazugehoerige POS-Modulcontroller www/pages/pos.php fehlt im Snapshot; widget.projekt zeigt lediglich eine Informationsbox samt historischem Kauf-Link. Fuer diesen Key sind ausser Formular/Persistenz und Docuvita-Datenmapping keine fachlichen Leser in pages/lib/classes/cronjobs belegt. Kandidat betrifft das sichtbare Control, keine Datenloeschung.",
+    "evidence": [
+      "www/widgets/templates/_gen/projekt.tpl:489",
+      "www/widgets/_gen/widget.gen.projekt.php:609",
+      "www/objectapi/mysql/_gen/object.gen.projekt.php:1126",
+      "www/widgets/widget.projekt.php:275",
+      "www/widgets/widget.projekt.php:276"
+    ],
+    "check": "Projekt bearbeiten > POS Einstellungen oeffnen; Checkbox umschalten, speichern und neu laden. Danach Appstore auf installiertes POS-Modul pruefen; bei diesem SHA ist pos.php nicht vorhanden, sodass der versprochene POS-Ablauf nicht ausgefuehrt werden kann. Kundenspezifische Erweiterungen getrennt pruefen."
+  },
+  {
+    "path": "Stammdaten > Artikel > Artikel bearbeiten > Artikel > Sonstige Einstellungen",
+    "label": "Provisionssperre",
+    "key": "provisionssperre",
+    "status": "Ungeklärt",
+    "reason": "Sichtbare Checkbox und Persistenz vorhanden, aber kein fachlicher Provisionsberechnungsleser dieses Keys in pages/lib/classes/cronjobs belegt. Positiver Gegenbeleg: REST ArticleResource exportiert a.provisionssperre; externe API-Verwendung ist daher vor einer Entfernung zu klaeren.",
+    "evidence": [
+      "www/widgets/templates/_gen/artikel.tpl:364",
+      "www/widgets/_gen/widget.gen.artikel.php:214",
+      "www/objectapi/mysql/_gen/object.gen.artikel.php:689",
+      "classes/Modules/Api/Resource/ArticleResource.php:336"
+    ],
+    "check": "Testartikel-Checkbox umschalten, speichern, neu laden und REST-Artikelantwort vergleichen. Angebundene Provisionsauswertung auf diesen API-Key pruefen; vorhandener API-Export verhindert sichere Entfernungsempfehlung."
+  },
+  {
+    "path": "Stammdaten > Adressen > Adresse bearbeiten > Sonstige Daten > Rabatte",
+    "label": "Bonus 1 / Prozent",
+    "key": "bonus1",
+    "status": "Ungeklärt",
+    "reason": "Sichtbares Bonusfeld mit Persistenz. Kein fachlicher Bonusabrechnungsleser fuer das Adressfeld in pages/lib/classes/cronjobs belegt; die gleichnamigen Gruppenfelder werden separat bearbeitet. Positiver Gegenbeleg: REST AddressResource exportiert das Feld, daher externe Bonusabrechnung vor Entfernen klaeren.",
+    "evidence": [
+      "www/widgets/templates/_gen/adresse.tpl:989",
+      "www/widgets/_gen/widget.gen.adresse.php:502",
+      "www/objectapi/mysql/_gen/object.gen.adresse.php:665",
+      "classes/Modules/Api/Resource/AddressResource.php:229",
+      "www/pages/gruppen.php:265"
+    ],
+    "check": "Testadresse im Reiter Sonstige Daten aendern, speichern und neu laden; REST-Adressantwort pruefen. Bonusabrechnung beziehungsweise externe Integrationen mit abweichenden Testwerten gegenpruefen."
+  },
+  {
+    "path": "Stammdaten > Adressen > Adresse bearbeiten > Sonstige Daten > Rabatte",
+    "label": "Bonus 1 / ab Betrag",
+    "key": "bonus1_ab",
+    "status": "Ungeklärt",
+    "reason": "Sichtbares Bonusfeld mit Persistenz. Kein fachlicher Bonusabrechnungsleser fuer das Adressfeld in pages/lib/classes/cronjobs belegt; die gleichnamigen Gruppenfelder werden separat bearbeitet. Positiver Gegenbeleg: REST AddressResource exportiert das Feld, daher externe Bonusabrechnung vor Entfernen klaeren.",
+    "evidence": [
+      "www/widgets/templates/_gen/adresse.tpl:989",
+      "www/widgets/_gen/widget.gen.adresse.php:505",
+      "www/objectapi/mysql/_gen/object.gen.adresse.php:666",
+      "classes/Modules/Api/Resource/AddressResource.php:230",
+      "www/pages/gruppen.php:265"
+    ],
+    "check": "Testadresse im Reiter Sonstige Daten aendern, speichern und neu laden; REST-Adressantwort pruefen. Bonusabrechnung beziehungsweise externe Integrationen mit abweichenden Testwerten gegenpruefen."
+  }
+]

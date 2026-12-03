@@ -1,0 +1,3 @@
+*.json -diff
+*.jsonl -diff
+audit/index.html -diff

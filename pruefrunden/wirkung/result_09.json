@@ -1,0 +1,488 @@
+[
+ {
+  "id": "F05249",
+  "urteil": "BEHALTEN",
+  "begruendung": "Clientseitiges 'alle markieren' fuer die selection[]-Checkboxen der Rechnungs-Tabelle; Voraussetzung fuer die Stapelverarbeitung createInvoices.",
+  "belege": [
+   "www/pages/content/rechnungslauf_list.tpl:17",
+   "www/pages/content/rechnungslauf_list.tpl:36",
+   "www/pages/rechnungslauf.php:80"
+  ]
+ },
+ {
+  "id": "F05250",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST createInvoices legt fuer jede markierte Adresse einen SubscriptionCycleJob (Rechnung) an.",
+  "belege": [
+   "www/pages/content/rechnungslauf_list.tpl:18",
+   "www/pages/rechnungslauf.php:232"
+  ]
+ },
+ {
+  "id": "F05251",
+  "urteil": "REPARIEREN",
+  "begruendung": "Zweite Checkbox traegt dieselbe id 'auswahlalle' wie Tab 1; alleauswaehlen() liest $('#auswahlalle') und damit immer den Zustand der ersten Checkbox, Markieren im Auftraege-Tab funktioniert daher nicht. Fix: eigene id bzw. this.checked uebergeben.",
+  "belege": [
+   "www/pages/content/rechnungslauf_list.tpl:29",
+   "www/pages/content/rechnungslauf_list.tpl:38"
+  ]
+ },
+ {
+  "id": "F05252",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST createOrders legt fuer jede markierte Adresse einen SubscriptionCycleJob (Auftrag) an.",
+  "belege": [
+   "www/pages/content/rechnungslauf_list.tpl:30",
+   "www/pages/rechnungslauf.php:242"
+  ]
+ },
+ {
+  "id": "F05261",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST zahlungsstatus_berechnen ruft rechnung_zahlstatus_berechnen() fuer alle Rechnungen auf und aktualisiert den Zahlstatus.",
+  "belege": [
+   "www/pages/content/rechnunguebersicht.tpl:43",
+   "www/pages/rechnung.php:2544",
+   "www/pages/rechnung.php:3062"
+  ]
+ },
+ {
+  "id": "F05262",
+  "urteil": "BEHALTEN",
+  "begruendung": "Markiert per JS alle Checkboxen der Rechnungstabelle fuer die Stapelverarbeitung.",
+  "belege": [
+   "www/pages/content/rechnunguebersicht.tpl:53",
+   "www/pages/content/rechnunguebersicht.tpl:78"
+  ]
+ },
+ {
+  "id": "F05263",
+  "urteil": "BEHALTEN",
+  "begruendung": "sel_aktion bestimmt im ausfuehren-Handler die Stapelaktion (bezahlt/offen/mail/versendet/pdf/drucken).",
+  "belege": [
+   "www/pages/content/rechnunguebersicht.tpl:54",
+   "www/pages/rechnung.php:2359"
+  ]
+ },
+ {
+  "id": "F05264",
+  "urteil": "BEHALTEN",
+  "begruendung": "seldrucker wird als Zieldrucker fuer die Aktion drucken gelesen (und Briefpapier-Hintergrund deaktiviert).",
+  "belege": [
+   "www/pages/content/rechnunguebersicht.tpl:62",
+   "www/pages/rechnung.php:2358"
+  ]
+ },
+ {
+  "id": "F05265",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST ausfuehren startet die Stapelverarbeitung fuer die markierten Rechnungen.",
+  "belege": [
+   "www/pages/content/rechnunguebersicht.tpl:62",
+   "www/pages/rechnung.php:2356"
+  ]
+ },
+ {
+  "id": "F05267",
+  "urteil": "BEHALTEN",
+  "begruendung": "Markiert per JS alle auswahl[]-Spaltencheckboxen der Datenbankansicht; Auswahl wird fuer Vorschau/Bericht erzeugen gelesen.",
+  "belege": [
+   "www/pages/content/report_databaseview.tpl:36",
+   "www/pages/content/report_databaseview.tpl:80",
+   "www/pages/report.php:3235"
+  ]
+ },
+ {
+  "id": "F05268",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=vorschau speichert die gewaehlten Spalten als User-Parameter und zeigt die Vorschau-Tabelle TAB3.",
+  "belege": [
+   "www/pages/content/report_databaseview.tpl:37",
+   "www/pages/report.php:3256"
+  ]
+ },
+ {
+  "id": "F05270",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=erzeugen legt aus den gewaehlten Spalten einen neuen Bericht an und leitet in dessen Bearbeitung weiter.",
+  "belege": [
+   "www/pages/content/report_databaseview.tpl:64",
+   "www/pages/report.php:3265",
+   "www/pages/report.php:3286"
+  ]
+ },
+ {
+  "id": "F05274",
+  "urteil": "BEHALTEN",
+  "begruendung": "#btnAddParam oeffnet per report_edit.js den Variablen-Dialog, gespeichert via cmd=ajaxSaveParam.",
+  "belege": [
+   "www/pages/content/report_edit.tpl:32",
+   "classes/Modules/Report/www/js/report_edit.js:696",
+   "www/pages/report.php:941"
+  ]
+ },
+ {
+  "id": "F05276",
+  "urteil": "BEHALTEN",
+  "begruendung": "Datei-Upload submit_import (multipart-Form) wird von ReportJsonImportService importiert und auf den Bericht umgeleitet.",
+  "belege": [
+   "www/pages/content/report_edit.tpl:45",
+   "www/pages/content/report_edit.tpl:11",
+   "www/pages/report.php:1365"
+  ]
+ },
+ {
+  "id": "F05278",
+  "urteil": "BEHALTEN",
+  "begruendung": "Readonly-Ausgabefeld fuer das Ergebnis des SQL-Testlaufs (cmd=ajaxTryQuery), reine Informationsanzeige.",
+  "belege": [
+   "www/pages/content/report_edit.tpl:76",
+   "classes/Modules/Report/www/js/report_edit.js:48",
+   "www/pages/report.php:956"
+  ]
+ },
+ {
+  "id": "F05279",
+  "urteil": "BEHALTEN",
+  "begruendung": "#btnAddColumn oeffnet den Spalten-Dialog, Speichern via cmd=ajaxSaveColumn.",
+  "belege": [
+   "www/pages/content/report_edit.tpl:99",
+   "classes/Modules/Report/www/js/report_edit.js:316",
+   "www/pages/report.php:950"
+  ]
+ },
+ {
+  "id": "F05280",
+  "urteil": "BEHALTEN",
+  "begruendung": "#btnAutoCreateColumns ruft cmd=ajaxAutoCreateColumns auf und erzeugt Spalten aus dem SQL.",
+  "belege": [
+   "www/pages/content/report_edit.tpl:100",
+   "classes/Modules/Report/www/js/report_edit.js:320",
+   "www/pages/report.php:959"
+  ]
+ },
+ {
+  "id": "F05281",
+  "urteil": "BEHALTEN",
+  "begruendung": "#btnDeleteAllColumns loescht nach Rueckfrage alle Spalten via cmd=ajaxDeleteColumn.",
+  "belege": [
+   "www/pages/content/report_edit.tpl:101",
+   "classes/Modules/Report/www/js/report_edit.js:324",
+   "www/pages/report.php:953"
+  ]
+ },
+ {
+  "id": "F05310",
+  "urteil": "BEHALTEN",
+  "begruendung": "Change-Event laedt Kacheln per ajaxTiles neu; filter_own steuert, ob readonly-Vorlagen ausgeschlossen werden (r.readonly = 0).",
+  "belege": [
+   "www/pages/content/report_list.tpl:26",
+   "classes/Modules/Report/www/js/report_list.js:45",
+   "www/pages/report.php:1142",
+   "classes/Modules/Report/ReportGateway.php:95"
+  ]
+ },
+ {
+  "id": "F05311",
+  "urteil": "BEHALTEN",
+  "begruendung": "filter_favorites filtert die Berichtskacheln auf Favoriten des Users.",
+  "belege": [
+   "www/pages/content/report_list.tpl:33",
+   "classes/Modules/Report/www/js/report_list.js:48",
+   "www/pages/report.php:1143",
+   "classes/Modules/Report/ReportGateway.php:92"
+  ]
+ },
+ {
+  "id": "F05312",
+  "urteil": "BEHALTEN",
+  "begruendung": "Kategorie-Filter (Autocomplete) wird bei blur/Anwenden als filter_category an getReportList uebergeben.",
+  "belege": [
+   "www/pages/content/report_list.tpl:48",
+   "classes/Modules/Report/www/js/report_list.js:55",
+   "www/pages/report.php:1140"
+  ]
+ },
+ {
+  "id": "F05313",
+  "urteil": "BEHALTEN",
+  "begruendung": "Suchbegriff wird beim Anwenden als filter_term an getReportList uebergeben.",
+  "belege": [
+   "www/pages/content/report_list.tpl:49",
+   "classes/Modules/Report/www/js/report_list.js:56",
+   "www/pages/report.php:1141"
+  ]
+ },
+ {
+  "id": "F05487",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Bestaetigungs-Checkbox (zudem Tippfehler valie=) wird vom Handler nie gelesen; der Handler liest nur alle/abbrechen/adresseladen/adresse/gruppeladen/gruppe, die Absicherung erfolgt per confirm() am Button 'Alle Adressen exportieren'. Attrappe; Warntext kann bleiben.",
+  "belege": [
+   "www/pages/content/shopexport_adressuebertragung.tpl:17",
+   "www/pages/shopexport.php:843",
+   "www/pages/content/shopexport_adressuebertragung.tpl:40"
+  ]
+ },
+ {
+  "id": "F05510",
+  "urteil": "BEHALTEN",
+  "begruendung": "#autoalle markiert per JS alle Checkboxen der Tabelle shopexport_artikellist; Auswahl wird von artikelsend/artikelremove/delcacheselected verarbeitet.",
+  "belege": [
+   "www/pages/content/shopexport_artikellist.tpl:23",
+   "www/pages/content/shopexport_artikellist.tpl:51",
+   "www/pages/onlineshops.php:2851"
+  ]
+ },
+ {
+  "id": "F05552",
+  "urteil": "ENTFERNBAR",
+  "begruendung": "Fachlich/Legacy: Navigation-Tab ist nur fuer Shoptyp 'wawision' im Menue, den kein Code in 1.13 setzt; das Popup (shopexport/navigation -> class Navigation) nutzt unquotierte Array-Konstanten ($form[actNavID], $form[btnSave]) und bricht unter PHP ^8.1 mit Error ab.",
+  "belege": [
+   "www/pages/content/shopexport_navigation.tpl:20",
+   "www/pages/shopexport.php:272",
+   "www/lib/class.navigation_edit.php:63",
+   "composer.json:3"
+  ]
+ },
+ {
+  "id": "F05554",
+  "urteil": "BEHALTEN",
+  "begruendung": "keyup auf #suche ruft per onlineshop_create.js cmd=suche auf und filtert die Shop-Modul-Auswahl.",
+  "belege": [
+   "www/pages/content/shopexport_neu.tpl:16",
+   "classes/Modules/Onlineshop/www/js/onlineshop_create.js:39",
+   "www/pages/onlineshops.php:2668"
+  ]
+ },
+ {
+  "id": "F05567",
+  "urteil": "BEHALTEN",
+  "begruendung": "nummer ist die Shop-Bestellnummer, mit der importSingleOrder den Auftrag per RemoteCommand getauftrag abholt.",
+  "belege": [
+   "www/pages/content/shopimport_einzelimport.tpl:14",
+   "www/pages/shopimport.php:495",
+   "www/pages/shopimport.php:465"
+  ]
+ },
+ {
+  "id": "F05568",
+  "urteil": "BEHALTEN",
+  "begruendung": "deleteauftrag wird als changeShopOrderStatus an importSingleOrder uebergeben und steuert die Statusaenderung im Shop nach dem Abholen.",
+  "belege": [
+   "www/pages/content/shopimport_einzelimport.tpl:15",
+   "www/pages/shopimport.php:497",
+   "www/pages/shopimport.php:476"
+  ]
+ },
+ {
+  "id": "F05688",
+  "urteil": "BEHALTEN",
+  "begruendung": "#search filtert per keyup den aciTree der Stuecklisten-Baumansicht (Markierung 'searched').",
+  "belege": [
+   "www/pages/content/stuecklisteuebersicht.tpl:32",
+   "www/pages/content/stuecklisteuebersicht.tpl:701",
+   "www/pages/content/stuecklisteuebersicht.tpl:665"
+  ]
+ },
+ {
+  "id": "F05718",
+  "urteil": "BEHALTEN",
+  "begruendung": "Klick sendet per supersearch_ui.js cmd=run-full-index-task; Handler startet den Full-Index-Task.",
+  "belege": [
+   "www/pages/content/supersearch_settings.tpl:34",
+   "classes/Modules/SuperSearch/www/js/supersearch_ui.js:11",
+   "www/pages/supersearch.php:135"
+  ]
+ },
+ {
+  "id": "F05762",
+  "urteil": "BEHALTEN",
+  "begruendung": "Name der Textvorlage im globalen Textvorlagen-Dialog; textvorlagen.js sendet ihn an textvorlagen/save, das INSERT/UPDATE in textvorlagen schreibt.",
+  "belege": [
+   "www/pages/content/textvorlagen.tpl:15",
+   "www/eproosystem.php:322",
+   "www/js/textvorlagen.js:331",
+   "www/pages/textvorlagen.php:71"
+  ]
+ },
+ {
+  "id": "F05763",
+  "urteil": "BEHALTEN",
+  "begruendung": "Stichwoerter werden als textvorlagestichworter gespeichert und sind in der Textvorlagen-Tabelle durchsuchbar.",
+  "belege": [
+   "www/pages/content/textvorlagen.tpl:19",
+   "www/js/textvorlagen.js:334",
+   "www/pages/textvorlagen.php:78",
+   "classes/Modules/TextTemplate/DataTable/TextTemplateDataTable.php:37"
+  ]
+ },
+ {
+  "id": "F05764",
+  "urteil": "BEHALTEN",
+  "begruendung": "Projekt (Autocomplete) wird als textvorlageprojekt in textvorlagen.projekt gespeichert.",
+  "belege": [
+   "www/pages/content/textvorlagen.tpl:22",
+   "www/eproosystem.php:320",
+   "www/js/textvorlagen.js:333",
+   "www/pages/textvorlagen.php:77"
+  ]
+ },
+ {
+  "id": "F05765",
+  "urteil": "BEHALTEN",
+  "begruendung": "Text der Vorlage (CkEditor) wird als textvorlagetext gespeichert und spaeter in Belege eingefuegt.",
+  "belege": [
+   "www/pages/content/textvorlagen.tpl:26",
+   "www/js/textvorlagen.js:332",
+   "www/pages/textvorlagen.php:72"
+  ]
+ },
+ {
+  "id": "F05766",
+  "urteil": "BEHALTEN",
+  "begruendung": "#textvorlagespeichern ruft saveTextTemplate() auf (POST textvorlagen/save) und aktualisiert die Tabelle.",
+  "belege": [
+   "www/pages/content/textvorlagen.tpl:27",
+   "www/js/textvorlagen.js:58",
+   "www/js/textvorlagen.js:328",
+   "www/pages/textvorlagen.php:68"
+  ]
+ },
+ {
+  "id": "F05795",
+  "urteil": "BEHALTEN",
+  "begruendung": "tags wird beim Anlegen ueber GetInput/ticket_save_to_db normalisiert und in ticket.tags gespeichert (spaeter im Ticket-Edit per TagEditor genutzt).",
+  "belege": [
+   "www/pages/content/ticket_create.tpl:18",
+   "www/pages/ticket.php:705",
+   "www/pages/ticket.php:727",
+   "www/pages/ticket.php:871"
+  ]
+ },
+ {
+  "id": "F05798",
+  "urteil": "REPARIEREN",
+  "begruendung": "Prio ist im Anlegen-Formular ein Textfeld, GetInput wertet aber nur !empty() als Boolean (prio=1/0) aus; jede Eingabe ausser leer/'0' (z. B. 'niedrig') setzt Prio. Im Edit ist es eine Checkbox ([PRIO]=checked) - Feldtyp auf checkbox angleichen.",
+  "belege": [
+   "www/pages/content/ticket_create.tpl:29",
+   "www/pages/ticket.php:1239",
+   "www/pages/ticket.php:857",
+   "www/pages/ticket.php:136"
+  ]
+ },
+ {
+  "id": "F05869",
+  "urteil": "BEHALTEN",
+  "begruendung": "Status der Stapelverarbeitung: bei submit=zuordnen per UPDATE ticket SET status fuer alle markierten Tickets gesetzt.",
+  "belege": [
+   "www/pages/content/ticket_list.tpl:49",
+   "www/pages/ticket.php:302",
+   "www/pages/ticket.php:305"
+  ]
+ },
+ {
+  "id": "F05871",
+  "urteil": "BEHALTEN",
+  "begruendung": "#autoalle markiert per JS alle auswahl[]-Checkboxen der Tabelle ticket_list fuer die Stapelverarbeitung.",
+  "belege": [
+   "www/pages/content/ticket_list.tpl:53",
+   "www/pages/content/ticket_list.tpl:76",
+   "www/pages/ticket.php:72"
+  ]
+ },
+ {
+  "id": "F05872",
+  "urteil": "BEHALTEN",
+  "begruendung": "submit=zuordnen setzt Status/Verantwortlich der markierten Tickets und den Self-Assigned-Status.",
+  "belege": [
+   "www/pages/content/ticket_list.tpl:56",
+   "www/pages/ticket.php:301",
+   "www/pages/ticket.php:312"
+  ]
+ },
+ {
+  "id": "F05952",
+  "urteil": "BEHALTEN",
+  "begruendung": "AutoSave nach umkreissuche_einstellungen_apikey; gelesen vom Cronjob openstreetmap.php fuer OpenstreetmapGetLangLat (openrouteservice-Geocoding).",
+  "belege": [
+   "www/pages/content/umkreissuche_einstellungen.tpl:40",
+   "www/pages/umkreissuche.php:58",
+   "cronjobs/openstreetmap.php:44",
+   "www/lib/class.erpapi.php:39752"
+  ]
+ },
+ {
+  "id": "F05953",
+  "urteil": "BEHALTEN",
+  "begruendung": "AutoSave nach umkreissuche_einstellungen_googleapikey; genutzt fuer Google-Geocoding und Kartenanzeige der Umkreissuche.",
+  "belege": [
+   "www/pages/content/umkreissuche_einstellungen.tpl:41",
+   "www/pages/umkreissuche.php:59",
+   "www/pages/umkreissuche.php:95",
+   "www/pages/umkreissuche.php:441"
+  ]
+ },
+ {
+  "id": "F05956",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST plz wird per plzToCoord in Suchkoordinaten umgerechnet (Mittelpunkt der Umkreissuche).",
+  "belege": [
+   "www/pages/content/umkreissuche_list.tpl:40",
+   "www/pages/umkreissuche.php:105",
+   "www/pages/umkreissuche.php:114"
+  ]
+ },
+ {
+  "id": "F05957",
+  "urteil": "BEHALTEN",
+  "begruendung": "POST radius (Default 10 km) begrenzt die Treffer per Distanzvergleich.",
+  "belege": [
+   "www/pages/content/umkreissuche_list.tpl:52",
+   "www/pages/umkreissuche.php:96",
+   "www/pages/umkreissuche.php:279",
+   "www/pages/umkreissuche.php:349"
+  ]
+ },
+ {
+  "id": "F05961",
+  "urteil": "BEHALTEN",
+  "begruendung": "details_anzeigen steuert verbose-Ausgabe der Upgrade-Pruefung/des Upgrades.",
+  "belege": [
+   "www/pages/content/upgrade.tpl:103",
+   "www/pages/upgrade.php:29",
+   "www/pages/upgrade.php:84"
+  ]
+ },
+ {
+  "id": "F05965",
+  "urteil": "BEHALTEN",
+  "begruendung": "db_details_anzeigen steuert verbose-Ausgabe der Datenbank-Pruefung/des DB-Upgrades.",
+  "belege": [
+   "www/pages/content/upgrade.tpl:107",
+   "www/pages/upgrade.php:30",
+   "www/pages/upgrade.php:129"
+  ]
+ },
+ {
+  "id": "F05971",
+  "urteil": "BEHALTEN",
+  "begruendung": "Upload (multipart-Form) einer Rechte-JSON; UservorlageEdit liest $_FILES['jsonvorlage'] und schreibt uservorlagerights.",
+  "belege": [
+   "www/pages/content/uservorlage_edit.tpl:49",
+   "www/pages/content/uservorlage_edit.tpl:26",
+   "www/pages/uservorlage.php:163",
+   "www/pages/uservorlage.php:178"
+  ]
+ },
+ {
+  "id": "F05979",
+  "urteil": "BEHALTEN",
+  "begruendung": "AutoSave-Konfiguration vatreduction2020_active wird in den registrierten Hooks Shopimport/BelegFreigabe gelesen und deaktiviert Autoversand fuer Auftraege vor Stichtag (fachlich Sonderfall MwSt-Senkung 2020).",
+  "belege": [
+   "www/pages/content/vatreduction2020_list.tpl:11",
+   "www/pages/vatreduction2020.php:246",
+   "www/pages/vatreduction2020.php:65",
+   "www/pages/vatreduction2020.php:43"
+  ]
+ }
+]
