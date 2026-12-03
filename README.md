@@ -13,9 +13,10 @@ OpenXE stammt aus Xentral/WaWision. Viele Masken enthalten noch Einstellungen f�
 
 | Urteil | Anzahl | Bedeutung |
 |---|---|---|
-| Behalten | 373 | Wirkung im Code belegt, z. B. Speichern mit Leser, Filter, Export, PDF, Mail, oder reines Anzeigefeld |
-| **Entfernungskandidat** | **115** | Kein erreichbarer Code nutzt Wert oder Aktion |
-| **Reparaturkandidat** | **12** | Funktion ist gemeint, die Verarbeitung ist aber defekt, z. B. falsche Element-ID, Tippfehler oder fehlender Speicherpfad |
+| Behalten | 375 | Wirkung im Code belegt, z. B. Speichern mit Leser, Filter, Export, PDF, Mail, oder reines Anzeigefeld |
+| **Entfernungskandidat** | **87** | Kein erreichbarer Code nutzt Wert oder Aktion |
+| **Reparaturkandidat** | **26** | Funktion ist gemeint, die Verarbeitung ist aber defekt, z. B. falsche Element-ID, Tippfehler oder fehlender Speicherpfad |
+| Fachentscheidung offen | 12 | Technisch ohne Wirkung, aber Wert geht über die REST-API hinaus oder Element ist unfertig: vor Entfernung klären |
 | Offen | 2 | Wirkung hängt nur von einem externen Xentral-Dienst ab |
 
 Diese 502 Zeilen sind die sichtbar belegten Bedienelemente; Mehrfachvorkommen desselben Felds sind zusammengefasst. Das Feldverzeichnis umfasst insgesamt 10.984 Quellvorkommen.
@@ -25,14 +26,22 @@ Beispiele:
   - POS-Einstellungen im Projekt: Das POS-Modul fehlt in 1.13.
   - Produktions-Schalter in den Grundeinstellungen: Kein Code liest sie.
   - Kreditkartenfelder in Rechnung und Bestellung: Die Tabellen haben dafür keine Spalten.
-  - Sortierung der Projekt-Freifelder: Die Sortierlogik ist auskommentiert.
 - **Reparieren:**
   - Nummernkreis Lieferantengutschrift im Projekt: Das Feld fehlt in `object.gen.projekt.php`, Eingaben gehen verloren.
   - Artikel kopieren: Verkaufspreise werden wegen eines Tippfehlers nicht kopiert (`artikel.php:5234`).
   - Filter „Ausgeführte“ im Zahlungsverkehr: falsche Element-ID.
+  - Sortierung der Projekt-Freifelder: Werte werden gelesen, nur `array_multisort` ist auskommentiert (`projekt.php:1975`).
 - **Nebenbefunde**, nicht Teil der Fragestellung:
   - Speicherung der Kreditkarten-Prüfnummer in Auftrag, Angebot und Gutschrift (PCI-DSS)
   - weitere Punkte in [`ERGEBNIS.md`](ERGEBNIS.md#nebenbefunde)
+
+## Nachprüfung nach Feedback (03.12.2026)
+
+Eine Rückmeldung aus dem Forum wurde Punkt für Punkt im Code nachgeprüft (`skripte/ergaenze_feedback.py`, Änderungsliste in `audit.json` → `entfernungspruefung.feedback_nachpruefung`):
+- 2 False Positives korrigiert: F04948 (Produktionsposition `menge`, Formular postet an `produktion_position`) und F02477 (Abbrechen-Button als Navigationshilfe).
+- 14 Felder von Entfernung zu Reparatur: Zahlungsweise „automatisch bezahlt“ (F06606, F06607), Abo-Beschreibung ersetzen (F01193), DSGVO-Versandschalter (F03435) und die 10 Sortierfelder der Projekt-Freifelder.
+- 12 Felder in die neue Kategorie „Fachentscheidung offen“: REST-API-Felder (F01507, F01508, F01739) und unfertige UI-Elemente.
+- Nebenbefunde ergänzt: fehlende Klasse `Aboabrechnung`, Fehlermeldung in `korrespondenz.php:150`, CVV-Stand in API/Docuvita.
 
 ## Methode
 

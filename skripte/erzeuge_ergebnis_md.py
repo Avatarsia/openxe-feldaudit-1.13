@@ -56,6 +56,13 @@ teile = [
     "",
     tabelle(ep["reparaturkandidaten"]),
     "",
+    "## Fachentscheidung offen (%d)" % len(ep.get("fachentscheidungen", [])),
+    "",
+    "Technisch ohne Wirkung in OpenXE, aber Entfernen ist keine reine Aufräumarbeit: Der Wert geht über die REST-API "
+    "hinaus, oder das Element ist unfertig und könnte fertiggebaut werden. Vor einer Umsetzung klären.",
+    "",
+    tabelle(ep.get("fachentscheidungen", [])),
+    "",
     "## Codeprüfung offen",
     "",
     tabelle([i for i, r in fv.items() if r.get("entfernungsentscheid") == "Codepruefung offen"]),
