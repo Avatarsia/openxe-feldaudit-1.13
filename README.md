@@ -4,7 +4,7 @@ Welche sichtbaren Eingabefelder, Schalter und Buttons in OpenXE 1.13 bewirken ni
 
 OpenXE stammt aus Xentral/WaWision. Viele Masken enthalten noch Einstellungen für Kaufmodule, die es nicht mehr gibt, Felder ohne Speicherpfad oder Funktionen, die im Code auskommentiert sind. Dieses Audit erfasst solche Elemente systematisch und belegt jedes mit Code-Stellen.
 
-**Stand:** Upstream-Commit [`7835fcbaa`](https://github.com/openxe-org/openxe/commit/7835fcbaa99115d6a429e2f9d917e6e084bdbef0) (OpenXE 1.13), Prüfung vom 03.12.2026. Ohne Fork-Änderungen.
+**Stand:** Upstream-Commit [`7835fcbaa`](https://github.com/openxe-org/openxe/commit/7835fcbaa99115d6a429e2f9d917e6e084bdbef0) (OpenXE 1.13), Erstprüfung vom 03.12.2026, ergänzt um die lokalen Nachprüfungen vom 7. und 8. Dezember. Ohne Fork-Änderungen.
 
 **Interaktive Liste:** [`audit/index.html`](audit/index.html). Lokal im Browser öffnen oder über GitHub Pages ansehen, falls aktiviert.
 **Kurzfassung als Tabelle:** [`ERGEBNIS.md`](ERGEBNIS.md)
@@ -13,27 +13,19 @@ OpenXE stammt aus Xentral/WaWision. Viele Masken enthalten noch Einstellungen f�
 
 | Urteil | Anzahl | Bedeutung |
 |---|---|---|
-| Behalten | 375 | Wirkung im Code belegt, z. B. Speichern mit Leser, Filter, Export, PDF, Mail, oder reines Anzeigefeld |
-| **Entfernungskandidat** | **87** | Kein erreichbarer Code nutzt Wert oder Aktion |
-| **Reparaturkandidat** | **26** | Funktion ist gemeint, die Verarbeitung ist aber defekt, z. B. falsche Element-ID, Tippfehler oder fehlender Speicherpfad |
-| Fachentscheidung offen | 12 | Technisch ohne Wirkung, aber Wert geht über die REST-API hinaus oder Element ist unfertig: vor Entfernung klären |
-| Offen | 2 | Wirkung hängt nur von einem externen Xentral-Dienst ab |
+| Behalten | 380 | Wirkung belegt, bei fünf Feldern in älteren Dokumenten oder mit Zusatzmodul |
+| Entfernungskandidat | 73 | Für die Standardoberfläche zur Entfernung vorgeschlagen. Die Reichweite der Nachweise steht beim jeweiligen Feld. |
+| Reparaturkandidat | 26 | Fehler bei der Verarbeitung oder ein ungeklärtes Funktionsversprechen |
+| Fachentscheidung offen | 18 | Bestehende Anbindungen oder eine ausstehende Produktentscheidung sind betroffen |
+| Prüfung offen | 5 | Drei unvollständige Geschäftsabläufe und zwei Fälle mit externer Abhängigkeit |
 
-Diese 502 Zeilen sind die sichtbar belegten Bedienelemente; Mehrfachvorkommen desselben Felds sind zusammengefasst. Das Feldverzeichnis umfasst insgesamt 10.984 Quellvorkommen.
+Die 502 sichtbaren Bedienelemente stammen aus 10.984 Quellvorkommen.
 
-Beispiele:
-- **Entfernbar:**
-  - POS-Einstellungen im Projekt: Das POS-Modul fehlt in 1.13.
-  - Produktions-Schalter in den Grundeinstellungen: Kein Code liest sie.
-  - Kreditkartenfelder in Rechnung und Bestellung: Die Tabellen haben dafür keine Spalten.
-- **Reparieren:**
-  - Nummernkreis Lieferantengutschrift im Projekt: Das Feld fehlt in `object.gen.projekt.php`, Eingaben gehen verloren.
-  - Artikel kopieren: Verkaufspreise werden wegen eines Tippfehlers nicht kopiert (`artikel.php:5234`).
-  - Filter „Ausgeführte“ im Zahlungsverkehr: falsche Element-ID.
-  - Sortierung der Projekt-Freifelder: Werte werden gelesen, nur `array_multisort` ist auskommentiert (`projekt.php:1975`).
-- **Nebenbefunde**, nicht Teil der Fragestellung:
-  - Speicherung der Kreditkarten-Prüfnummer in Auftrag, Angebot und Gutschrift (PCI-DSS)
-  - weitere Punkte in [`ERGEBNIS.md`](ERGEBNIS.md#nebenbefunde)
+## Was die Nachprüfung ergeben hat
+
+- Von den 26 vertieft geprüften Entfernungskandidaten bleiben zwölf Kandidaten. Bei sechs POS-Feldern liest und schreibt die alte Projekt-API mit. Vier Dokumententexte beeinflussen unter den geprüften Voraussetzungen die Druckausgabe. Eine Einstellung ändert mit Zusatzmodul die Lagerbezeichnung. Bei drei Feldern ließ sich der Ablauf bis zur Produktion oder Proformarechnung nicht abschließen. [Bericht und Einzelnachweise](pruefrunden/vertiefung-26/ERGEBNIS.md)
+- Die fünf separat geprüften Felder zu Google Analytics, Xentral, HubSpot und der Importwarteschlange bleiben Kandidaten. Die Prüfung belegt ihre Speicherung. Die HubSpot-CRM-Anbindung verwendet eine eigene Konfiguration. Der geprüfte Auftragsimport verhielt sich in allen vier Varianten gleich. [Gegenproben](pruefrunden/playwright-2026-12-07/NACHPRUEFUNG-FUENF-FELDER.md)
+- Für die 26 Reparaturkandidaten gibt es 17 Pull Requests. Zehn Sortierfelder haben denselben Fehler und einen gemeinsamen Fix. 16 PRs enthalten Reparaturen. Beim Draft für Verbindlichkeiten ist die Entscheidung zu Zahlung und Archivierung offen. Auf dem kombinierten Prüfstand bestanden alle 46 Tests der Playwright-Suite. [Sammel-Issue #336](https://github.com/OpenXE-org/OpenXE/issues/336) · [Teststand und PRs](pruefrunden/vertiefung-26/pr-verifikation.json)
 
 ## Nachprüfung nach Feedback (03.12.2026)
 
@@ -57,7 +49,7 @@ Eine Rückmeldung aus dem Forum wurde Punkt für Punkt im Code nachgeprüft (`sk
 - Die Codeprüfung ist **statisch**. Zur Laufzeit zusammengesetzte Feldnamen und Aufrufe aus Cronjobs oder Hooks können übersehen worden sein.
 - Ein Teil der Prüfung lief LLM-gestützt (Claude). Die Urteile haben Code-Belege; einige Stichproben habe ich nachgeprüft. Eine fachliche Gegenprüfung durch Menschen fehlt.
 - Bei **7.228** Vorkommen ist die Sichtbarkeit nicht belegt, bei 26 fehlt der Menüeinstieg. Darunter können weitere sichtbare Felder sein.
-- „Entfernbar“ heißt: In 1.13 ohne Wirkung. Ob eine Funktion stattdessen wieder eingebaut werden sollte, ist eine Produktentscheidung. Beispiel: „Rechnungen automatisch als bezahlt markieren“, wie es der Tooltip verspricht.
+- „Entfernbar“ heißt: In 1.13 ohne Wirkung. Ob eine Funktion stattdessen wieder eingebaut werden sollte, ist eine Produktentscheidung. Für neue Ausgangsrechnungen setzt PR #353 die Entscheidung zur ersten Freigabe um.
 
 ## Rückmeldung
 

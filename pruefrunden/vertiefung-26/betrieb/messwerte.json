@@ -1,0 +1,843 @@
+{
+  "php": "8.5.1",
+  "datenbank": "10.11.19-MariaDB-ubu2204",
+  "sha256": {
+    "www/pages/produktion.php": "fdafc051a2a36e80b1d42b4424783266cc832d1506b8441e5c0540e3119dc5c4",
+    "www/pages/auftrag.php": "6e3d8fffef3be4314f770437948fb62e8c32c5d51765aafc82e71874d480e2a6",
+    "www/pages/adresse.php": "ee3a2de5e840407efd01e7f993b66c18712580c2b11ee135e02b84703b00d466",
+    "www/pages/wareneingang.php": "0ac8e250518f5d6865717768c56a256f51cf4f33fd6fcef0091298730efd2baa",
+    "www/pages/seriennummern.php": "895f4c83b7259045e5790ad215365206a5015fe4e0db54feed85329846b194b4",
+    "www/pages/versandpakete.php": "7d162be89b2c068144e575008cb9d8fda2d17dca1e07251bba40977ce896eb1d",
+    "www/pages/exportbuchhaltung.php": "d420b69cc538d1a186c1529a440145d760017faaacecb347581553619857f8a4",
+    "www/pages/placetel.php": "a4d971c283dcade43f4e104861eac7dd7af212e41ee0a4478b8739b450102326",
+    "www/lib/class.erpapi.php": "c75f029b494146e98ac9eee44f8a20c5763d96fd7b4d34862b5561d1b1cb8a2f",
+    "www/widgets/widget.retoure.php": "5b496c9564a7c343bf17ceee04dbec0aa78e58a4f651ea287377d12eac7da8b7",
+    "classes/Modules/DatevExport/DatevExport.php": "0cdf68c83cdc5bcb4af9c9ff3edacac936144ac657a57fe699f23c8f154d787c",
+    "phpwf/class.application.php": "34cbb363c7609d3fbabeaeba098642516c94cf35ea0a79c5a044e6d0de904ac1",
+    "phpwf/class.application_core.php": "d57765b69775530e4104d3bdef3fb817aad009cf76bb8ce171757c1a0b0f5d56",
+    "phpwf/plugins/class.secure.php": "11183e6a27e6d5c3db98179c9184270e2af351567e9347190b334bf4fd4d54b1",
+    "database/struktur.sql": "b94fd0168c6fe0a3a72a6c671648166fe205e052ad341b34b6aac0bdcace8a4f"
+  },
+  "felder": {
+    "F03175": [
+      {
+        "wert": "0",
+        "messung": {
+          "csv_buchungen": {
+            "R-21": {
+              "betrag": "12,00",
+              "konto": "2018-12345",
+              "gegenkonto": "8400"
+            },
+            "V-22": {
+              "betrag": "15,00",
+              "konto": "70010",
+              "gegenkonto": "4980"
+            }
+          },
+          "positivkontrolle": "4901",
+          "ohne_positionskonto": ""
+        },
+        "gelesene_konfiguration": [
+          "buchhaltung_berater",
+          "buchhaltung_mandant",
+          "buchhaltung_wj_beginn",
+          "buchhaltung_sachkontenlaenge",
+          "steuer_erloese_inland_normal",
+          "steuer_aufwendung_inland_normal"
+        ]
+      },
+      {
+        "wert": "1",
+        "messung": {
+          "csv_buchungen": {
+            "R-21": {
+              "betrag": "12,00",
+              "konto": "2018-12345",
+              "gegenkonto": "8400"
+            },
+            "V-22": {
+              "betrag": "15,00",
+              "konto": "70010",
+              "gegenkonto": "4980"
+            }
+          },
+          "positivkontrolle": "4901",
+          "ohne_positionskonto": ""
+        },
+        "gelesene_konfiguration": [
+          "buchhaltung_berater",
+          "buchhaltung_mandant",
+          "buchhaltung_wj_beginn",
+          "buchhaltung_sachkontenlaenge",
+          "steuer_erloese_inland_normal",
+          "steuer_aufwendung_inland_normal"
+        ]
+      }
+    ],
+    "F03180": [
+      {
+        "wert": "",
+        "messung": {
+          "csv_buchungen": {
+            "R-21": {
+              "betrag": "12,00",
+              "konto": "2018-12345",
+              "gegenkonto": "8400"
+            },
+            "V-22": {
+              "betrag": "15,00",
+              "konto": "70010",
+              "gegenkonto": "4980"
+            }
+          },
+          "positivkontrolle": "12345"
+        },
+        "gelesene_konfiguration": [
+          "buchhaltung_berater",
+          "buchhaltung_mandant",
+          "buchhaltung_wj_beginn",
+          "buchhaltung_sachkontenlaenge",
+          "steuer_erloese_inland_normal",
+          "steuer_aufwendung_inland_normal"
+        ]
+      },
+      {
+        "wert": "2018-",
+        "messung": {
+          "csv_buchungen": {
+            "R-21": {
+              "betrag": "12,00",
+              "konto": "2018-12345",
+              "gegenkonto": "8400"
+            },
+            "V-22": {
+              "betrag": "15,00",
+              "konto": "70010",
+              "gegenkonto": "4980"
+            }
+          },
+          "positivkontrolle": "12345"
+        },
+        "gelesene_konfiguration": [
+          "buchhaltung_berater",
+          "buchhaltung_mandant",
+          "buchhaltung_wj_beginn",
+          "buchhaltung_sachkontenlaenge",
+          "steuer_erloese_inland_normal",
+          "steuer_aufwendung_inland_normal"
+        ]
+      }
+    ],
+    "F03260": [
+      {
+        "wert": "0",
+        "messung": {
+          "action_registriert": false,
+          "lieferschein_registriert": true,
+          "vorher": 0,
+          "nachher": 0,
+          "stapelverarbeitung": "Call to undefined method Auftrag::AuftragProduktion()"
+        },
+        "gelesene_konfiguration": []
+      },
+      {
+        "wert": "1",
+        "messung": {
+          "action_registriert": false,
+          "lieferschein_registriert": true,
+          "vorher": 0,
+          "nachher": 0,
+          "stapelverarbeitung": "Call to undefined method Auftrag::AuftragProduktion()"
+        },
+        "gelesene_konfiguration": []
+      }
+    ],
+    "F03261": [
+      {
+        "wert": "0",
+        "messung": [
+          {
+            "id": 4,
+            "status": "abgeschlossen",
+            "teilproduktionvon": 0
+          },
+          {
+            "id": 6,
+            "status": "freigegeben",
+            "teilproduktionvon": 4
+          }
+        ],
+        "gelesene_konfiguration": []
+      },
+      {
+        "wert": "1",
+        "messung": [
+          {
+            "id": 4,
+            "status": "abgeschlossen",
+            "teilproduktionvon": 0
+          },
+          {
+            "id": 6,
+            "status": "freigegeben",
+            "teilproduktionvon": 4
+          }
+        ],
+        "gelesene_konfiguration": []
+      }
+    ],
+    "F03262": [
+      {
+        "wert": "0",
+        "messung": {
+          "positionen": [
+            {
+              "artikel": 7,
+              "menge": "2.0000",
+              "geliefert_menge": "3.0000"
+            },
+            {
+              "artikel": 11,
+              "menge": "4.0000",
+              "geliefert_menge": "6.0000"
+            }
+          ],
+          "lageraufrufe": [
+            {
+              "auslagern": [
+                11,
+                5,
+                6,
+                "1",
+                "Produktion P-4"
+              ]
+            },
+            {
+              "einlagern": [
+                7,
+                "3",
+                5,
+                "1",
+                "Produktion P-4"
+              ]
+            }
+          ]
+        },
+        "gelesene_konfiguration": []
+      },
+      {
+        "wert": "1",
+        "messung": {
+          "positionen": [
+            {
+              "artikel": 7,
+              "menge": "2.0000",
+              "geliefert_menge": "3.0000"
+            },
+            {
+              "artikel": 11,
+              "menge": "4.0000",
+              "geliefert_menge": "6.0000"
+            }
+          ],
+          "lageraufrufe": [
+            {
+              "auslagern": [
+                11,
+                5,
+                6,
+                "1",
+                "Produktion P-4"
+              ]
+            },
+            {
+              "einlagern": [
+                7,
+                "3",
+                5,
+                "1",
+                "Produktion P-4"
+              ]
+            }
+          ]
+        },
+        "gelesene_konfiguration": []
+      }
+    ],
+    "F03263": [
+      {
+        "wert": "0",
+        "messung": [
+          {
+            "artikel_extern": 0,
+            "manuelle_planung": [
+              {
+                "artikel": 7,
+                "menge": "2.0000",
+                "stuecklistestufe": 1
+              },
+              {
+                "artikel": 11,
+                "menge": "4.0000",
+                "stuecklistestufe": 0
+              }
+            ],
+            "neue_unterproduktionen": 0,
+            "action_registriert": false,
+            "lieferschein_registriert": true,
+            "vorher": 0,
+            "nachher": 0,
+            "stapelverarbeitung": "Call to undefined method Auftrag::AuftragProduktion()"
+          },
+          {
+            "artikel_extern": 1,
+            "manuelle_planung": [
+              {
+                "artikel": 7,
+                "menge": "2.0000",
+                "stuecklistestufe": 1
+              },
+              {
+                "artikel": 11,
+                "menge": "4.0000",
+                "stuecklistestufe": 0
+              }
+            ],
+            "neue_unterproduktionen": 0,
+            "action_registriert": false,
+            "lieferschein_registriert": true,
+            "vorher": 0,
+            "nachher": 0,
+            "stapelverarbeitung": "Call to undefined method Auftrag::AuftragProduktion()"
+          }
+        ],
+        "gelesene_konfiguration": []
+      },
+      {
+        "wert": "1",
+        "messung": [
+          {
+            "artikel_extern": 0,
+            "manuelle_planung": [
+              {
+                "artikel": 7,
+                "menge": "2.0000",
+                "stuecklistestufe": 1
+              },
+              {
+                "artikel": 11,
+                "menge": "4.0000",
+                "stuecklistestufe": 0
+              }
+            ],
+            "neue_unterproduktionen": 0,
+            "action_registriert": false,
+            "lieferschein_registriert": true,
+            "vorher": 0,
+            "nachher": 0,
+            "stapelverarbeitung": "Call to undefined method Auftrag::AuftragProduktion()"
+          },
+          {
+            "artikel_extern": 1,
+            "manuelle_planung": [
+              {
+                "artikel": 7,
+                "menge": "2.0000",
+                "stuecklistestufe": 1
+              },
+              {
+                "artikel": 11,
+                "menge": "4.0000",
+                "stuecklistestufe": 0
+              }
+            ],
+            "neue_unterproduktionen": 0,
+            "action_registriert": false,
+            "lieferschein_registriert": true,
+            "vorher": 0,
+            "nachher": 0,
+            "stapelverarbeitung": "Call to undefined method Auftrag::AuftragProduktion()"
+          }
+        ],
+        "gelesene_konfiguration": []
+      }
+    ],
+    "F03268": [
+      {
+        "wert": "",
+        "messung": {
+          "gescannt": "SN-1001\nSN-1002",
+          "gebucht": [
+            {
+              "seriennummer": "SN-1001",
+              "eingelagert": 1,
+              "beleg_position": 14
+            },
+            {
+              "seriennummer": "SN-1002",
+              "eingelagert": 1,
+              "beleg_position": 14
+            }
+          ],
+          "eingabe_ausgeblendet": true
+        },
+        "gelesene_konfiguration": []
+      },
+      {
+        "wert": "nurseriennummern",
+        "messung": {
+          "gescannt": "SN-1001\nSN-1002",
+          "gebucht": [
+            {
+              "seriennummer": "SN-1001",
+              "eingelagert": 1,
+              "beleg_position": 14
+            },
+            {
+              "seriennummer": "SN-1002",
+              "eingelagert": 1,
+              "beleg_position": 14
+            }
+          ],
+          "eingabe_ausgeblendet": true
+        },
+        "gelesene_konfiguration": []
+      },
+      {
+        "wert": "erstseriennummern",
+        "messung": {
+          "gescannt": "SN-1001\nSN-1002",
+          "gebucht": [
+            {
+              "seriennummer": "SN-1001",
+              "eingelagert": 1,
+              "beleg_position": 14
+            },
+            {
+              "seriennummer": "SN-1002",
+              "eingelagert": 1,
+              "beleg_position": 14
+            }
+          ],
+          "eingabe_ausgeblendet": true
+        },
+        "gelesene_konfiguration": []
+      },
+      {
+        "wert": "abwechselnd",
+        "messung": {
+          "gescannt": "SN-1001\nSN-1002",
+          "gebucht": [
+            {
+              "seriennummer": "SN-1001",
+              "eingelagert": 1,
+              "beleg_position": 14
+            },
+            {
+              "seriennummer": "SN-1002",
+              "eingelagert": 1,
+              "beleg_position": 14
+            }
+          ],
+          "eingabe_ausgeblendet": true
+        },
+        "gelesene_konfiguration": []
+      }
+    ],
+    "F03273": [
+      {
+        "wert": "0",
+        "messung": {
+          "beleg_etikett_template": "wareneingangpaketannahme_tab4.tpl",
+          "beleg_druckauftraege": 0,
+          "paketnummer_handschriftlich": true,
+          "artikel_nachdruck": {
+            "kennung": "WE-TEST",
+            "anzahl": "3",
+            "variables": {
+              "artikel": 7,
+              "menge": "3"
+            },
+            "druckercode": 27,
+            "tabelle": "artikel",
+            "id": 7
+          }
+        },
+        "gelesene_konfiguration": [
+          "wareneingang_gross"
+        ]
+      },
+      {
+        "wert": "1",
+        "messung": {
+          "beleg_etikett_template": "wareneingangpaketannahme_tab4.tpl",
+          "beleg_druckauftraege": 0,
+          "paketnummer_handschriftlich": true,
+          "artikel_nachdruck": {
+            "kennung": "WE-TEST",
+            "anzahl": "3",
+            "variables": {
+              "artikel": 7,
+              "menge": "3"
+            },
+            "druckercode": 27,
+            "tabelle": "artikel",
+            "id": 7
+          }
+        },
+        "gelesene_konfiguration": [
+          "wareneingang_gross"
+        ]
+      }
+    ],
+    "F03283": [
+      {
+        "wert": "0",
+        "messung": {
+          "M-02": {
+            "adresse": 1,
+            "adresse_mitarbeiter": 2,
+            "bearbeiter": 2
+          },
+          "2018-12345": {
+            "adresse": 1,
+            "adresse_mitarbeiter": 0,
+            "bearbeiter": 0
+          }
+        },
+        "gelesene_konfiguration": []
+      },
+      {
+        "wert": "1",
+        "messung": {
+          "M-02": {
+            "adresse": 1,
+            "adresse_mitarbeiter": 2,
+            "bearbeiter": 2
+          },
+          "2018-12345": {
+            "adresse": 1,
+            "adresse_mitarbeiter": 0,
+            "bearbeiter": 0
+          }
+        },
+        "gelesene_konfiguration": []
+      }
+    ],
+    "F03284": [
+      {
+        "wert": "0",
+        "messung": {
+          "mit_shopbild": {
+            "rest": 4,
+            "img": "<tr valign=\"top\"><td>Bild:</td><td align=\"left\"><img src=\"index.php?module=dateien&action=send&id=51\" width=\"110\"></td></tr>"
+          },
+          "ohne_shopbild": {
+            "rest": 4,
+            "img": ""
+          }
+        },
+        "gelesene_konfiguration": []
+      },
+      {
+        "wert": "1",
+        "messung": {
+          "mit_shopbild": {
+            "rest": 4,
+            "img": "<tr valign=\"top\"><td>Bild:</td><td align=\"left\"><img src=\"index.php?module=dateien&action=send&id=51\" width=\"110\"></td></tr>"
+          },
+          "ohne_shopbild": {
+            "rest": 4,
+            "img": ""
+          }
+        },
+        "gelesene_konfiguration": []
+      }
+    ],
+    "F03287": [
+      {
+        "wert": "0",
+        "messung": {
+          "exportprojekt": 1,
+          "zielland": "CH",
+          "auftragspositionen": [
+            {
+              "lagerartikel": 1,
+              "menge": "2.0000"
+            },
+            {
+              "lagerartikel": 0,
+              "menge": "1.0000"
+            }
+          ],
+          "dialog": [
+            {
+              "lagerartikel_im_dialog": 0,
+              "userparameter": 0,
+              "status": 400,
+              "antwort": {
+                "success": false,
+                "error": "Das Modul Proformarechnung konnte nicht geladen werden!"
+              }
+            },
+            {
+              "lagerartikel_im_dialog": 1,
+              "userparameter": 1,
+              "status": 400,
+              "antwort": {
+                "success": false,
+                "error": "Das Modul Proformarechnung konnte nicht geladen werden!"
+              }
+            }
+          ]
+        },
+        "gelesene_konfiguration": []
+      },
+      {
+        "wert": "1",
+        "messung": {
+          "exportprojekt": 1,
+          "zielland": "CH",
+          "auftragspositionen": [
+            {
+              "lagerartikel": 1,
+              "menge": "2.0000"
+            },
+            {
+              "lagerartikel": 0,
+              "menge": "1.0000"
+            }
+          ],
+          "dialog": [
+            {
+              "lagerartikel_im_dialog": 0,
+              "userparameter": 0,
+              "status": 400,
+              "antwort": {
+                "success": false,
+                "error": "Das Modul Proformarechnung konnte nicht geladen werden!"
+              }
+            },
+            {
+              "lagerartikel_im_dialog": 1,
+              "userparameter": 1,
+              "status": 400,
+              "antwort": {
+                "success": false,
+                "error": "Das Modul Proformarechnung konnte nicht geladen werden!"
+              }
+            }
+          ]
+        },
+        "gelesene_konfiguration": []
+      }
+    ],
+    "F03336": [
+      {
+        "wert": "",
+        "messung": [
+          {
+            "modul_simuliert": false,
+            "lagerposition_vorhanden": false,
+            "retouren_widget_label": null,
+            "tabelle": "wareneingang_kunde",
+            "label_im_sql": null,
+            "abfrage": {
+              "sqlstate": "42S22",
+              "mariadb": 1054,
+              "fehler": "Unknown column 'lieferscheinpos' in 'SELECT'"
+            }
+          },
+          {
+            "modul_simuliert": false,
+            "lagerposition_vorhanden": false,
+            "retouren_widget_label": null,
+            "tabelle": "wareneingang_kunderetoure",
+            "label_im_sql": null,
+            "abfrage": {
+              "sqlstate": "42S22",
+              "mariadb": 1054,
+              "fehler": "Unknown column 'lieferscheinpos' in 'SELECT'"
+            }
+          },
+          {
+            "modul_simuliert": true,
+            "lagerposition_vorhanden": false,
+            "retouren_widget_label": "Kommissions-/Konsignationslager",
+            "tabelle": "wareneingang_kunde",
+            "label_im_sql": null,
+            "abfrage": {
+              "sqlstate": "42S22",
+              "mariadb": 1054,
+              "fehler": "Unknown column 'lieferscheinpos' in 'SELECT'"
+            }
+          },
+          {
+            "modul_simuliert": true,
+            "lagerposition_vorhanden": false,
+            "retouren_widget_label": "Kommissions-/Konsignationslager",
+            "tabelle": "wareneingang_kunderetoure",
+            "label_im_sql": null,
+            "abfrage": {
+              "sqlstate": "42S22",
+              "mariadb": 1054,
+              "fehler": "Unknown column 'lieferscheinpos' in 'SELECT'"
+            }
+          },
+          {
+            "modul_simuliert": true,
+            "lagerposition_vorhanden": true,
+            "retouren_widget_label": "Kommissions-/Konsignationslager",
+            "tabelle": "wareneingang_kunde",
+            "label_im_sql": "Kommissions-/Konsignationslager",
+            "abfrage": {
+              "sqlstate": "42S22",
+              "mariadb": 1054,
+              "fehler": "Unknown column 'lieferscheinpos' in 'SELECT'"
+            }
+          },
+          {
+            "modul_simuliert": true,
+            "lagerposition_vorhanden": true,
+            "retouren_widget_label": "Kommissions-/Konsignationslager",
+            "tabelle": "wareneingang_kunderetoure",
+            "label_im_sql": "Kommissions-/Konsignationslager",
+            "abfrage": {
+              "sqlstate": "42000",
+              "mariadb": 1064,
+              "fehler": "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '\r\n                     concat(lp.id,'-',sn.seriennummer)),\r\n\r\n               ...' at line 49"
+            }
+          }
+        ],
+        "gelesene_konfiguration": [
+          "kommissionskonsignationslager"
+        ]
+      },
+      {
+        "wert": "Prueflager",
+        "messung": [
+          {
+            "modul_simuliert": false,
+            "lagerposition_vorhanden": false,
+            "retouren_widget_label": null,
+            "tabelle": "wareneingang_kunde",
+            "label_im_sql": null,
+            "abfrage": {
+              "sqlstate": "42S22",
+              "mariadb": 1054,
+              "fehler": "Unknown column 'lieferscheinpos' in 'SELECT'"
+            }
+          },
+          {
+            "modul_simuliert": false,
+            "lagerposition_vorhanden": false,
+            "retouren_widget_label": null,
+            "tabelle": "wareneingang_kunderetoure",
+            "label_im_sql": null,
+            "abfrage": {
+              "sqlstate": "42S22",
+              "mariadb": 1054,
+              "fehler": "Unknown column 'lieferscheinpos' in 'SELECT'"
+            }
+          },
+          {
+            "modul_simuliert": true,
+            "lagerposition_vorhanden": false,
+            "retouren_widget_label": "Prueflager",
+            "tabelle": "wareneingang_kunde",
+            "label_im_sql": null,
+            "abfrage": {
+              "sqlstate": "42S22",
+              "mariadb": 1054,
+              "fehler": "Unknown column 'lieferscheinpos' in 'SELECT'"
+            }
+          },
+          {
+            "modul_simuliert": true,
+            "lagerposition_vorhanden": false,
+            "retouren_widget_label": "Prueflager",
+            "tabelle": "wareneingang_kunderetoure",
+            "label_im_sql": null,
+            "abfrage": {
+              "sqlstate": "42S22",
+              "mariadb": 1054,
+              "fehler": "Unknown column 'lieferscheinpos' in 'SELECT'"
+            }
+          },
+          {
+            "modul_simuliert": true,
+            "lagerposition_vorhanden": true,
+            "retouren_widget_label": "Prueflager",
+            "tabelle": "wareneingang_kunde",
+            "label_im_sql": "Prueflager",
+            "abfrage": {
+              "sqlstate": "42S22",
+              "mariadb": 1054,
+              "fehler": "Unknown column 'lieferscheinpos' in 'SELECT'"
+            }
+          },
+          {
+            "modul_simuliert": true,
+            "lagerposition_vorhanden": true,
+            "retouren_widget_label": "Prueflager",
+            "tabelle": "wareneingang_kunderetoure",
+            "label_im_sql": "Prueflager",
+            "abfrage": {
+              "sqlstate": "42000",
+              "mariadb": 1064,
+              "fehler": "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '\r\n                     concat(lp.id,'-',sn.seriennummer)),\r\n\r\n               ...' at line 49"
+            }
+          }
+        ],
+        "gelesene_konfiguration": [
+          "kommissionskonsignationslager"
+        ]
+      }
+    ],
+    "F04885": [
+      {
+        "wert": "",
+        "messung": {
+          "url": "https://api.placetel.de/api/initiateCall.json",
+          "formular": {
+            "target": "0049301234",
+            "sipuid": "SIP-777",
+            "api_key": "TEST"
+          },
+          "kontrolle_sipuid": "SIP-888",
+          "kontoabfrage": {
+            "api_key": "TEST"
+          },
+          "netzwerkaufrufe": 0
+        },
+        "gelesene_konfiguration": [
+          "placetel_list_accounts",
+          "placetel_list_apikey",
+          "placetel_shared_secret"
+        ]
+      },
+      {
+        "wert": "lokale-markierung",
+        "messung": {
+          "url": "https://api.placetel.de/api/initiateCall.json",
+          "formular": {
+            "target": "0049301234",
+            "sipuid": "SIP-777",
+            "api_key": "TEST"
+          },
+          "kontrolle_sipuid": "SIP-888",
+          "kontoabfrage": {
+            "api_key": "TEST"
+          },
+          "netzwerkaufrufe": 0
+        },
+        "gelesene_konfiguration": [
+          "placetel_list_accounts",
+          "placetel_list_apikey",
+          "placetel_shared_secret"
+        ]
+      }
+    ]
+  }
+}

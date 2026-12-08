@@ -1,0 +1,831 @@
+{
+  "source": {
+    "hash": "7835fcbaa99115d6a429e2f9d917e6e084bdbef0"
+  },
+  "mariadb": "10.11.19-MariaDB-ubu2204",
+  "pymupdf": "1.28.2",
+  "dokumente": {
+    "brief": {
+      "basis": {
+        "type": "brief",
+        "variant": "basis",
+        "php": "8.5.13",
+        "phase": "pdf",
+        "registered_for_probe": [
+          "brieftext"
+        ],
+        "settings": {
+          "brieftext": "8",
+          "dokumententext": "10"
+        },
+        "input_to_renderer": {
+          "filename": "20261207_MaxMuster.pdf",
+          "body": "PRUEFBRIEFTEXT",
+          "footer": "",
+          "logo": false,
+          "items": 0
+        },
+        "bytes": 1555,
+        "pdf": {
+          "pages": 1,
+          "images": 0,
+          "text": "Max Muster\nMusterstrasse 6\n12345 Musterdorf\nMusterfirma GmbH | Musterweg 5 | 12345 Musterstadt\nIhre Kundennummer: \n10000\nIhre Faxnummer: \n0821123456790\nDatum: \n07.12.2026\nPRUEFBETREFF\nPRUEFBRIEFTEXT\nSeite 1 von 1\n",
+          "body_font_pt": [
+            10.0
+          ],
+          "pixels_sha256_72dpi": "edac5ff1daf46125d728e5b590b41310f9fa7251dc0abfa128c3ef9a29dce3be"
+        }
+      },
+      "changed": {
+        "type": "brief",
+        "variant": "changed",
+        "php": "8.5.13",
+        "phase": "pdf",
+        "registered_for_probe": [
+          "brieftext"
+        ],
+        "settings": {
+          "brieftext": "27",
+          "dokumententext": "10"
+        },
+        "input_to_renderer": {
+          "filename": "20261207_MaxMuster.pdf",
+          "body": "PRUEFBRIEFTEXT",
+          "footer": "",
+          "logo": false,
+          "items": 0
+        },
+        "bytes": 1555,
+        "pdf": {
+          "pages": 1,
+          "images": 0,
+          "text": "Max Muster\nMusterstrasse 6\n12345 Musterdorf\nMusterfirma GmbH | Musterweg 5 | 12345 Musterstadt\nIhre Kundennummer: \n10000\nIhre Faxnummer: \n0821123456790\nDatum: \n07.12.2026\nPRUEFBETREFF\nPRUEFBRIEFTEXT\nSeite 1 von 1\n",
+          "body_font_pt": [
+            10.0
+          ],
+          "pixels_sha256_72dpi": "edac5ff1daf46125d728e5b590b41310f9fa7251dc0abfa128c3ef9a29dce3be"
+        }
+      },
+      "control": {
+        "type": "brief",
+        "variant": "control",
+        "php": "8.5.13",
+        "phase": "pdf",
+        "registered_for_probe": [
+          "brieftext"
+        ],
+        "settings": {
+          "brieftext": "8",
+          "dokumententext": "19"
+        },
+        "input_to_renderer": {
+          "filename": "20261207_MaxMuster.pdf",
+          "body": "PRUEFBRIEFTEXT",
+          "footer": "",
+          "logo": false,
+          "items": 0
+        },
+        "bytes": 1555,
+        "pdf": {
+          "pages": 1,
+          "images": 0,
+          "text": "Max Muster\nMusterstrasse 6\n12345 Musterdorf\nMusterfirma GmbH | Musterweg 5 | 12345 Musterstadt\nIhre Kundennummer: \n10000\nIhre Faxnummer: \n0821123456790\nDatum: \n07.12.2026\nPRUEFBETREFF\nPRUEFBRIEFTEXT\nSeite 1 von 1\n",
+          "body_font_pt": [
+            19.0
+          ],
+          "pixels_sha256_72dpi": "50e6317c11ef2b0cc2b1d8148f6e02ea9f6d1bdef247a59dfec8305bcd487069"
+        }
+      },
+      "auftrag": {
+        "type": "brief",
+        "variant": "auftrag",
+        "php": "8.5.13",
+        "phase": "pdf",
+        "registered_for_probe": [
+          "brieftext"
+        ],
+        "settings": {
+          "brieftext": "8",
+          "dokumententext": "10"
+        },
+        "input_to_renderer": {
+          "filename": "20261207_MaxMuster.pdf",
+          "body": "PRUEFBRIEFTEXT",
+          "footer": "",
+          "logo": false,
+          "items": 0
+        },
+        "bytes": 1555,
+        "pdf": {
+          "pages": 1,
+          "images": 0,
+          "text": "Max Muster\nMusterstrasse 6\n12345 Musterdorf\nMusterfirma GmbH | Musterweg 5 | 12345 Musterstadt\nIhre Kundennummer: \n10000\nIhre Faxnummer: \n0821123456790\nDatum: \n07.12.2026\nPRUEFBETREFF\nPRUEFBRIEFTEXT\nSeite 1 von 1\n",
+          "body_font_pt": [
+            10.0
+          ],
+          "pixels_sha256_72dpi": "edac5ff1daf46125d728e5b590b41310f9fa7251dc0abfa128c3ef9a29dce3be"
+        }
+      },
+      "firma": {
+        "type": "brief",
+        "variant": "firma",
+        "php": "8.5.13",
+        "phase": "get",
+        "registered_for_probe": [
+          "brieftext"
+        ],
+        "settings": {
+          "brieftext": "8",
+          "dokumententext": "10"
+        },
+        "error": "mysqli_sql_exception: Unknown column 'anrede' in 'SELECT'",
+        "source": "class.mysql.php:239",
+        "failed_query": "SELECT anrede FROM adresse WHERE id='3' LIMIT 1",
+        "partial_state": {
+          "body": "",
+          "footer": "",
+          "logo": false
+        }
+      }
+    },
+    "arbeitsnachweis": {
+      "standard": {
+        "type": "arbeitsnachweis",
+        "variant": "standard",
+        "php": "8.5.13",
+        "phase": "get",
+        "settings": {
+          "hintergrund": "logo",
+          "arbeitsnachweis_header": "",
+          "arbeitsnachweis_footer": "",
+          "arbeitsnachweis_ohnebriefpapier": 0
+        },
+        "standard_table": false,
+        "error": "mysqli_sql_exception: Table 'openxe.arbeitsnachweis' doesn't exist",
+        "source": "class.mysql.php:674",
+        "failed_query": "SELECT * FROM arbeitsnachweis WHERE id='810017' LIMIT 1",
+        "partial_state": {
+          "body": "",
+          "footer": "",
+          "logo": true
+        }
+      },
+      "basis": {
+        "type": "arbeitsnachweis",
+        "variant": "basis",
+        "php": "8.5.13",
+        "phase": "get",
+        "settings": {
+          "hintergrund": "logo",
+          "arbeitsnachweis_header": "",
+          "arbeitsnachweis_footer": "",
+          "arbeitsnachweis_ohnebriefpapier": 0
+        },
+        "standard_table": false,
+        "error": "DivisionByZeroError: Division by zero",
+        "source": "class.erpapi.php:39184",
+        "partial_state": {
+          "body": "",
+          "footer": "PRUEFARBEITSLEISTUNG",
+          "logo": true
+        },
+        "renderer_only_bytes": 2318,
+        "pdf": {
+          "pages": 1,
+          "images": 1,
+          "text": "Demokunde\n \nMusterfirma GmbH | Musterweg 5 | 12345 Musterstadt\nAuftrag: \n200000\nIhre Kunden-Nr.: \n10001\nDatum: \n07.12.2026\nPrefix: \nABC\nBearbeiter: \nAudit\nArbeitsnachweis 91001\nPRUEFARBEITSLEISTUNG\nSeite 1 von 1\n",
+          "body_font_pt": [],
+          "pixels_sha256_72dpi": "b0c60a18e2e999bd69d6c179b5dd35ed5a9e0631196f95a4151a0727101718d5"
+        }
+      },
+      "header": {
+        "type": "arbeitsnachweis",
+        "variant": "header",
+        "php": "8.5.13",
+        "phase": "get",
+        "settings": {
+          "hintergrund": "logo",
+          "arbeitsnachweis_header": "TESTABNHEADER",
+          "arbeitsnachweis_footer": "",
+          "arbeitsnachweis_ohnebriefpapier": 0
+        },
+        "standard_table": false,
+        "error": "DivisionByZeroError: Division by zero",
+        "source": "class.erpapi.php:39184",
+        "partial_state": {
+          "body": "TESTABNHEADER",
+          "footer": "PRUEFARBEITSLEISTUNG",
+          "logo": true
+        },
+        "renderer_only_bytes": 2334,
+        "pdf": {
+          "pages": 1,
+          "images": 1,
+          "text": "Demokunde\n \nMusterfirma GmbH | Musterweg 5 | 12345 Musterstadt\nAuftrag: \n200000\nIhre Kunden-Nr.: \n10001\nDatum: \n07.12.2026\nPrefix: \nABC\nBearbeiter: \nAudit\nArbeitsnachweis 91001\nTESTABNHEADER\nPRUEFARBEITSLEISTUNG\nSeite 1 von 1\n",
+          "body_font_pt": [],
+          "pixels_sha256_72dpi": "bb7d5d7c671f2c50fac89013018a93a309b499c38b88c3601878dedec544d0d6"
+        }
+      },
+      "footer": {
+        "type": "arbeitsnachweis",
+        "variant": "footer",
+        "php": "8.5.13",
+        "phase": "get",
+        "settings": {
+          "hintergrund": "logo",
+          "arbeitsnachweis_header": "",
+          "arbeitsnachweis_footer": "TESTABNFOOTER {SUFFIX}",
+          "arbeitsnachweis_ohnebriefpapier": 0
+        },
+        "standard_table": false,
+        "error": "DivisionByZeroError: Division by zero",
+        "source": "class.erpapi.php:39184",
+        "partial_state": {
+          "body": "",
+          "footer": "PRUEFARBEITSLEISTUNG\r\n\r\nTESTABNFOOTER",
+          "logo": true
+        },
+        "renderer_only_bytes": 2336,
+        "pdf": {
+          "pages": 1,
+          "images": 1,
+          "text": "Demokunde\n \nMusterfirma GmbH | Musterweg 5 | 12345 Musterstadt\nAuftrag: \n200000\nIhre Kunden-Nr.: \n10001\nDatum: \n07.12.2026\nPrefix: \nABC\nBearbeiter: \nAudit\nArbeitsnachweis 91001\nPRUEFARBEITSLEISTUNG\nTESTABNFOOTER\nSeite 1 von 1\n",
+          "body_font_pt": [],
+          "pixels_sha256_72dpi": "3061f9a0d438217f031fcdd4b78291947d7a92488bb2e999923cc9aec3ae6717"
+        }
+      },
+      "global": {
+        "type": "arbeitsnachweis",
+        "variant": "global",
+        "php": "8.5.13",
+        "phase": "get",
+        "settings": {
+          "hintergrund": "logo",
+          "arbeitsnachweis_header": "",
+          "arbeitsnachweis_footer": "",
+          "arbeitsnachweis_ohnebriefpapier": 1
+        },
+        "standard_table": false,
+        "error": "DivisionByZeroError: Division by zero",
+        "source": "class.erpapi.php:39184",
+        "partial_state": {
+          "body": "",
+          "footer": "PRUEFARBEITSLEISTUNG",
+          "logo": true
+        },
+        "renderer_only_bytes": 2318,
+        "pdf": {
+          "pages": 1,
+          "images": 1,
+          "text": "Demokunde\n \nMusterfirma GmbH | Musterweg 5 | 12345 Musterstadt\nAuftrag: \n200000\nIhre Kunden-Nr.: \n10001\nDatum: \n07.12.2026\nPrefix: \nABC\nBearbeiter: \nAudit\nArbeitsnachweis 91001\nPRUEFARBEITSLEISTUNG\nSeite 1 von 1\n",
+          "body_font_pt": [],
+          "pixels_sha256_72dpi": "b0c60a18e2e999bd69d6c179b5dd35ed5a9e0631196f95a4151a0727101718d5"
+        }
+      },
+      "record": {
+        "type": "arbeitsnachweis",
+        "variant": "record",
+        "php": "8.5.13",
+        "phase": "get",
+        "settings": {
+          "hintergrund": "logo",
+          "arbeitsnachweis_header": "",
+          "arbeitsnachweis_footer": "",
+          "arbeitsnachweis_ohnebriefpapier": 0
+        },
+        "standard_table": false,
+        "error": "DivisionByZeroError: Division by zero",
+        "source": "class.erpapi.php:39184",
+        "partial_state": {
+          "body": "",
+          "footer": "PRUEFARBEITSLEISTUNG",
+          "logo": false
+        },
+        "renderer_only_bytes": 1372,
+        "pdf": {
+          "pages": 1,
+          "images": 0,
+          "text": "Demokunde\n \nMusterfirma GmbH | Musterweg 5 | 12345 Musterstadt\nAuftrag: \n200000\nIhre Kunden-Nr.: \n10001\nDatum: \n07.12.2026\nPrefix: \nABC\nBearbeiter: \nAudit\nArbeitsnachweis 91001\nPRUEFARBEITSLEISTUNG\nSeite 1 von 1\n",
+          "body_font_pt": [],
+          "pixels_sha256_72dpi": "4ffda0f54b06f25fc4473b7f47e633ddb4f7499041bd71bac47c4b6c6d81b735"
+        }
+      },
+      "position": {
+        "type": "arbeitsnachweis",
+        "variant": "position",
+        "php": "8.5.13",
+        "phase": "get",
+        "settings": {
+          "hintergrund": "logo",
+          "arbeitsnachweis_header": "",
+          "arbeitsnachweis_footer": "",
+          "arbeitsnachweis_ohnebriefpapier": 0
+        },
+        "standard_table": false,
+        "error": "Error: Undefined constant \"seriennummer\"",
+        "source": "class.arbeitsnachweis.php:92",
+        "partial_state": {
+          "body": "",
+          "footer": "PRUEFARBEITSLEISTUNG",
+          "logo": true
+        }
+      }
+    },
+    "provisionsgutschrift": {
+      "standard": {
+        "type": "provisionsgutschrift",
+        "variant": "standard",
+        "php": "8.5.13",
+        "phase": "get",
+        "settings": {
+          "provisionsgutschrift_header": "",
+          "provisionsgutschrift_footer": ""
+        },
+        "error": "mysqli_sql_exception: Unknown column 'datum' in 'SELECT'",
+        "source": "class.mysql.php:239",
+        "failed_query": "SELECT DATE_FORMAT(datum,'%d.%m.%Y') FROM mlm_abrechnung WHERE id='810017' LIMIT 1",
+        "partial_state": {
+          "body": "",
+          "footer": "",
+          "logo": false
+        }
+      },
+      "basis": {
+        "type": "provisionsgutschrift",
+        "variant": "basis",
+        "php": "8.5.13",
+        "phase": "pdf",
+        "settings": {
+          "provisionsgutschrift_header": "",
+          "provisionsgutschrift_footer": ""
+        },
+        "input_to_renderer": {
+          "filename": "10000_92001_Provisionsgutschrift.pdf",
+          "body": "",
+          "footer": "Aktuelle Stufe: TESTSTUFE\r\n\r\nDer Betrag wird Ihnen auf Ihr Konto (IBAN:  BIC: ) überwiesen.",
+          "logo": false,
+          "items": 1
+        },
+        "bytes": 1941,
+        "pdf": {
+          "pages": 1,
+          "images": 0,
+          "text": "Demokunde\n \nMusterfirma GmbH | Musterweg 5 | 12345 Musterstadt\nDatum: \n07.12.2026\nKundennummer: \n10000\nProvisionsgutschrift 92001\nPos\nArtikelnr\nArtikel\nMenge\nMwSt.\nStck\nGesamt\n1\nProvisionsabrechnung\n1\n0%\n100,00\n100,00\nAbrechnung 01.11.2026 - 30.11.2026\n(Details siehe gesonderte Aufstellung)\nGesamt netto\n100,00 EUR\ninkl. MwSt. 19.00 %\n19,00 EUR\nGesamt\n119,00 EUR\nAktuelle Stufe: TESTSTUFE\nDer Betrag wird Ihnen auf Ihr Konto (IBAN:  BIC: ) überwiesen.\nSeite 1 von 1\n",
+          "body_font_pt": [],
+          "pixels_sha256_72dpi": "33cabee1b08980f3ba1da09da3ca67352f296d8673ed33a940e4202a6b717128"
+        }
+      },
+      "header": {
+        "type": "provisionsgutschrift",
+        "variant": "header",
+        "php": "8.5.13",
+        "phase": "pdf",
+        "settings": {
+          "provisionsgutschrift_header": "TESTPROVHEADER {ART}",
+          "provisionsgutschrift_footer": ""
+        },
+        "input_to_renderer": {
+          "filename": "10000_92001_Provisionsgutschrift.pdf",
+          "body": "TESTPROVHEADER",
+          "footer": "Aktuelle Stufe: TESTSTUFE\r\n\r\nDer Betrag wird Ihnen auf Ihr Konto (IBAN:  BIC: ) überwiesen.",
+          "logo": false,
+          "items": 1
+        },
+        "bytes": 1958,
+        "pdf": {
+          "pages": 1,
+          "images": 0,
+          "text": "Demokunde\n \nMusterfirma GmbH | Musterweg 5 | 12345 Musterstadt\nDatum: \n07.12.2026\nKundennummer: \n10000\nProvisionsgutschrift 92001\nTESTPROVHEADER\nPos\nArtikelnr\nArtikel\nMenge\nMwSt.\nStck\nGesamt\n1\nProvisionsabrechnung\n1\n0%\n100,00\n100,00\nAbrechnung 01.11.2026 - 30.11.2026\n(Details siehe gesonderte Aufstellung)\nGesamt netto\n100,00 EUR\ninkl. MwSt. 19.00 %\n19,00 EUR\nGesamt\n119,00 EUR\nAktuelle Stufe: TESTSTUFE\nDer Betrag wird Ihnen auf Ihr Konto (IBAN:  BIC: ) überwiesen.\nSeite 1 von 1\n",
+          "body_font_pt": [],
+          "pixels_sha256_72dpi": "51c6482be16334bd488cc18f732da7c7541d94df869906a98db7ef7ab7d59f8b"
+        }
+      },
+      "footer": {
+        "type": "provisionsgutschrift",
+        "variant": "footer",
+        "php": "8.5.13",
+        "phase": "pdf",
+        "settings": {
+          "provisionsgutschrift_header": "",
+          "provisionsgutschrift_footer": "TESTPROVFOOTER"
+        },
+        "input_to_renderer": {
+          "filename": "10000_92001_Provisionsgutschrift.pdf",
+          "body": "",
+          "footer": "Aktuelle Stufe: TESTSTUFE\r\n\r\nDer Betrag wird Ihnen auf Ihr Konto (IBAN:  BIC: ) überwiesen.\r\nTESTPROVFOOTER",
+          "logo": false,
+          "items": 1
+        },
+        "bytes": 1963,
+        "pdf": {
+          "pages": 1,
+          "images": 0,
+          "text": "Demokunde\n \nMusterfirma GmbH | Musterweg 5 | 12345 Musterstadt\nDatum: \n07.12.2026\nKundennummer: \n10000\nProvisionsgutschrift 92001\nPos\nArtikelnr\nArtikel\nMenge\nMwSt.\nStck\nGesamt\n1\nProvisionsabrechnung\n1\n0%\n100,00\n100,00\nAbrechnung 01.11.2026 - 30.11.2026\n(Details siehe gesonderte Aufstellung)\nGesamt netto\n100,00 EUR\ninkl. MwSt. 19.00 %\n19,00 EUR\nGesamt\n119,00 EUR\nAktuelle Stufe: TESTSTUFE\nDer Betrag wird Ihnen auf Ihr Konto (IBAN:  BIC: ) überwiesen.\nTESTPROVFOOTER\nSeite 1 von 1\n",
+          "body_font_pt": [],
+          "pixels_sha256_72dpi": "05494e9f0e681cd2f9adc6d56dc659912556727887ec9933486fe4a1e7c4b1eb"
+        }
+      }
+    },
+    "reisekosten": {
+      "basis": {
+        "type": "reisekosten",
+        "variant": "basis",
+        "php": "8.5.13",
+        "phase": "render",
+        "settings": {
+          "hintergrund": "logo",
+          "reisekosten_ohnebriefpapier": "0"
+        },
+        "registered_for_probe": [
+          "reisekosten_ohnebriefpapier"
+        ],
+        "input_to_renderer": {
+          "filename": "07.12.2026_RK93001.pdf",
+          "body": "",
+          "footer": "",
+          "logo": true,
+          "items": 0
+        },
+        "error": "TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given",
+        "source": "class.reisekosten.php:64",
+        "partial_state": {
+          "body": "",
+          "footer": "",
+          "logo": true
+        },
+        "renderer_only_bytes": 3377,
+        "pdf": {
+          "pages": 1,
+          "images": 1,
+          "text": "Reisekostenabrechnung 93001\nFirma:\nMusterfirma GmbH\nKunde:\nMitarbeiter:\nMax Muster\nProjekt:\nSTANDARD\nDatum Abrechnung:\n07.12.2026\nAnlass:\nVon:\n01.11.2026 ( Uhr)\nBis:\n02.11.2026 ( Uhr)\nPos\nBeschreibung\nBrutto (EUR)\nMwSt\nNetto\nBezahlt\nSumme 0 %:\n0,00 EUR (inkl. 0 % MwSt)\nBemerkung:\nPRUEFREISE\nUnterschrift Arbeitnehmer:\nOrt, Datum:\nBetrag Privat ausgelegt: 0,00 EUR\nBetrag erstattet:\nSeite 1 von 1\n",
+          "body_font_pt": [],
+          "pixels_sha256_72dpi": "11463f218dea9fb6fc1c8dc0480194515699a8931d4a594d6d44c6780dc6f713"
+        }
+      },
+      "global": {
+        "type": "reisekosten",
+        "variant": "global",
+        "php": "8.5.13",
+        "phase": "render",
+        "settings": {
+          "hintergrund": "logo",
+          "reisekosten_ohnebriefpapier": "1"
+        },
+        "registered_for_probe": [
+          "reisekosten_ohnebriefpapier"
+        ],
+        "input_to_renderer": {
+          "filename": "07.12.2026_RK93001.pdf",
+          "body": "",
+          "footer": "",
+          "logo": true,
+          "items": 0
+        },
+        "error": "TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given",
+        "source": "class.reisekosten.php:64",
+        "partial_state": {
+          "body": "",
+          "footer": "",
+          "logo": true
+        },
+        "renderer_only_bytes": 3377,
+        "pdf": {
+          "pages": 1,
+          "images": 1,
+          "text": "Reisekostenabrechnung 93001\nFirma:\nMusterfirma GmbH\nKunde:\nMitarbeiter:\nMax Muster\nProjekt:\nSTANDARD\nDatum Abrechnung:\n07.12.2026\nAnlass:\nVon:\n01.11.2026 ( Uhr)\nBis:\n02.11.2026 ( Uhr)\nPos\nBeschreibung\nBrutto (EUR)\nMwSt\nNetto\nBezahlt\nSumme 0 %:\n0,00 EUR (inkl. 0 % MwSt)\nBemerkung:\nPRUEFREISE\nUnterschrift Arbeitnehmer:\nOrt, Datum:\nBetrag Privat ausgelegt: 0,00 EUR\nBetrag erstattet:\nSeite 1 von 1\n",
+          "body_font_pt": [],
+          "pixels_sha256_72dpi": "11463f218dea9fb6fc1c8dc0480194515699a8931d4a594d6d44c6780dc6f713"
+        }
+      },
+      "record": {
+        "type": "reisekosten",
+        "variant": "record",
+        "php": "8.5.13",
+        "phase": "render",
+        "settings": {
+          "hintergrund": "logo",
+          "reisekosten_ohnebriefpapier": "0"
+        },
+        "registered_for_probe": [
+          "reisekosten_ohnebriefpapier"
+        ],
+        "input_to_renderer": {
+          "filename": "07.12.2026_RK93001.pdf",
+          "body": "",
+          "footer": "",
+          "logo": false,
+          "items": 0
+        },
+        "error": "TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given",
+        "source": "class.reisekosten.php:64",
+        "partial_state": {
+          "body": "",
+          "footer": "",
+          "logo": false
+        },
+        "renderer_only_bytes": 2433,
+        "pdf": {
+          "pages": 1,
+          "images": 0,
+          "text": "Reisekostenabrechnung 93001\nFirma:\nMusterfirma GmbH\nKunde:\nMitarbeiter:\nMax Muster\nProjekt:\nSTANDARD\nDatum Abrechnung:\n07.12.2026\nAnlass:\nVon:\n01.11.2026 ( Uhr)\nBis:\n02.11.2026 ( Uhr)\nPos\nBeschreibung\nBrutto (EUR)\nMwSt\nNetto\nBezahlt\nSumme 0 %:\n0,00 EUR (inkl. 0 % MwSt)\nBemerkung:\nPRUEFREISE\nUnterschrift Arbeitnehmer:\nOrt, Datum:\nBetrag Privat ausgelegt: 0,00 EUR\nBetrag erstattet:\nSeite 1 von 1\n",
+          "body_font_pt": [],
+          "pixels_sha256_72dpi": "ccf7be38aaa4033ebefe7fa70b5ff70beb0f7fe9fbd6b469ce449930a0a13ed0"
+        }
+      },
+      "position": {
+        "type": "reisekosten",
+        "variant": "position",
+        "php": "8.5.13",
+        "phase": "get",
+        "settings": {
+          "hintergrund": "logo",
+          "reisekosten_ohnebriefpapier": "0"
+        },
+        "registered_for_probe": [
+          "reisekosten_ohnebriefpapier"
+        ],
+        "error": "Error: Undefined constant \"seriennummer\"",
+        "source": "class.reisekosten.php:146",
+        "partial_state": {
+          "body": "",
+          "footer": "",
+          "logo": true
+        }
+      }
+    }
+  },
+  "kasse": {
+    "php": "8.5.13",
+    "projekt": 1,
+    "module": {
+      "pos": "null",
+      "pos_kassierer": "null",
+      "kasse": "null"
+    },
+    "v1_project_keys": [
+      "id",
+      "name",
+      "abkuerzung",
+      "verantwortlicher",
+      "beschreibung",
+      "sonstiges",
+      "aktiv",
+      "farbe",
+      "autoversand",
+      "portocheck",
+      "automailrechnung",
+      "autobestellung",
+      "speziallieferschein",
+      "lieferscheinbriefpapier",
+      "speziallieferscheinbeschriftung",
+      "firma",
+      "geloescht"
+    ],
+    "docuvita_export_table": false,
+    "felder": {
+      "F09788": [
+        {
+          "db": "0",
+          "get": "0",
+          "liste": "0",
+          "docuvita_template": "0"
+        },
+        {
+          "db": "1",
+          "get": "1",
+          "liste": "1",
+          "docuvita_template": "1"
+        },
+        {
+          "db": "0",
+          "get": "0",
+          "liste": "0",
+          "docuvita_template": "0"
+        }
+      ],
+      "F09789": [
+        {
+          "db": "0",
+          "get": "0",
+          "liste": "0",
+          "docuvita_template": "0"
+        },
+        {
+          "db": "1",
+          "get": "1",
+          "liste": "1",
+          "docuvita_template": "1"
+        },
+        {
+          "db": "0",
+          "get": "0",
+          "liste": "0",
+          "docuvita_template": "0"
+        }
+      ],
+      "F09790": [
+        {
+          "db": "0",
+          "get": "0",
+          "liste": "0",
+          "docuvita_template": "0"
+        },
+        {
+          "db": "1",
+          "get": "1",
+          "liste": "1",
+          "docuvita_template": "1"
+        },
+        {
+          "db": "0",
+          "get": "0",
+          "liste": "0",
+          "docuvita_template": "0"
+        }
+      ],
+      "F09791": [
+        {
+          "db": "0",
+          "get": "0",
+          "liste": "0",
+          "docuvita_template": "0"
+        },
+        {
+          "db": "1",
+          "get": "1",
+          "liste": "1",
+          "docuvita_template": "1"
+        },
+        {
+          "db": "0",
+          "get": "0",
+          "liste": "0",
+          "docuvita_template": "0"
+        }
+      ],
+      "F09792": [
+        {
+          "db": "0",
+          "get": "0",
+          "liste": "0",
+          "docuvita_template": "0"
+        },
+        {
+          "db": "1",
+          "get": "1",
+          "liste": "1",
+          "docuvita_template": "1"
+        },
+        {
+          "db": "0",
+          "get": "0",
+          "liste": "0",
+          "docuvita_template": "0"
+        }
+      ],
+      "F09793": [
+        {
+          "db": "0",
+          "get": "0",
+          "liste": "0",
+          "docuvita_template": "0"
+        },
+        {
+          "db": "1",
+          "get": "1",
+          "liste": "1",
+          "docuvita_template": "1"
+        },
+        {
+          "db": "0",
+          "get": "0",
+          "liste": "0",
+          "docuvita_template": "0"
+        }
+      ]
+    },
+    "count_before": false,
+    "count_check": {
+      "F09788": [
+        {
+          "setting": 0,
+          "found": true,
+          "next_day": false
+        },
+        {
+          "setting": 1,
+          "found": true,
+          "next_day": false
+        },
+        {
+          "setting": 0,
+          "found": true,
+          "next_day": false
+        }
+      ],
+      "F09789": [
+        {
+          "setting": 0,
+          "found": true,
+          "next_day": false
+        },
+        {
+          "setting": 1,
+          "found": true,
+          "next_day": false
+        },
+        {
+          "setting": 0,
+          "found": true,
+          "next_day": false
+        }
+      ],
+      "F09790": [
+        {
+          "setting": 0,
+          "found": true,
+          "next_day": false
+        },
+        {
+          "setting": 1,
+          "found": true,
+          "next_day": false
+        },
+        {
+          "setting": 0,
+          "found": true,
+          "next_day": false
+        }
+      ],
+      "F09791": [
+        {
+          "setting": 0,
+          "found": true,
+          "next_day": false
+        },
+        {
+          "setting": 1,
+          "found": true,
+          "next_day": false
+        },
+        {
+          "setting": 0,
+          "found": true,
+          "next_day": false
+        }
+      ],
+      "F09792": [
+        {
+          "setting": 0,
+          "found": true,
+          "next_day": false
+        },
+        {
+          "setting": 1,
+          "found": true,
+          "next_day": false
+        },
+        {
+          "setting": 0,
+          "found": true,
+          "next_day": false
+        }
+      ],
+      "F09793": [
+        {
+          "setting": 0,
+          "found": true,
+          "next_day": false
+        },
+        {
+          "setting": 1,
+          "found": true,
+          "next_day": false
+        },
+        {
+          "setting": 0,
+          "found": true,
+          "next_day": false
+        }
+      ]
+    }
+  },
+  "standardtexte": {
+    "F03018": {
+      "before": "CUSTOMF03018",
+      "after": "{ANSCHREIBEN},<br /><br />wir liefern Ihnen:"
+    },
+    "F03019": {
+      "before": "CUSTOMF03019",
+      "after": "Dieses Formular wurde maschinell erstellt und ist ohne Unterschrift gültig."
+    },
+    "F03021": {
+      "before": "CUSTOMF03021",
+      "after": "{ANSCHREIBEN},<br /><br />,"
+    },
+    "F03022": {
+      "before": "CUSTOMF03022",
+      "after": "Dieses Formular wurde maschinell erstellt und ist ohne Unterschrift gültig."
+    }
+  }
+}

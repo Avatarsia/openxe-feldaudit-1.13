@@ -1,0 +1,193 @@
+{
+  "basis": "c450f8d071e4c73243cdae4c1c523f10fea3827b",
+  "suite": "ef26e1a4a06d00c7418dd4268021c6cfafa25910",
+  "tests": [
+    "authenticate as OpenXE admin",
+    "Smoke: Core OpenXE modules load cleanly › loads Startseite (welcome) without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Adressen without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Artikel without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Angebote without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Aufträge without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Lieferscheine without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Rechnungen without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Gutschriften without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Bestellungen without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Verbindlichkeiten without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Produktion without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Projekte without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Lager without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Zahlungsweisen without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Versandarten without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Grundeinstellungen without PHP or JS errors",
+    "Smoke: Core OpenXE modules load cleanly › loads Benutzer without PHP or JS errors",
+    "Master data CRUD flows › creates a new address and persists values after reload",
+    "Master data CRUD flows › creates a new article and persists values after reload",
+    "Documents and PDF generation (sample dataset) › opens seeded sales order (Auftrag #1) and generates valid PDF",
+    "Documents and PDF generation (sample dataset) › opens seeded invoice (Rechnung #1) and generates valid PDF",
+    "Documents and PDF generation (sample dataset) › creates a new draft sales order without errors",
+    "Settings and E2E test harness health › loads Grundeinstellungen (firmendaten) with seeded Mailpit host",
+    "Settings and E2E test harness health › Mailpit API is reachable for mail-flow verification",
+    "Full E2E sales flow (Kunde -> Artikel -> Auftrag -> Rechnung -> PDF -> Mailpit) › runs complete order-to-invoice-to-email workflow",
+    "Quote-to-Delivery-and-CreditNote flow (Angebot -> Auftrag -> Lieferschein -> Rechnung -> Gutschrift) › converts quote to order, delivery note, invoice, and credit note with valid PDFs",
+    "Procurement, Warehouse, and Liabilities flows › creates supplier, purchase order (Bestellung) with PDF, and liability (Verbindlichkeit)",
+    "Procurement, Warehouse, and Liabilities flows › books stock in (Einlagern) and out (Auslagern) on Lagerplatz1 and verifies inventory",
+    "Projects and Production flows › creates a new project (Projekt) and persists values after reload",
+    "Projects and Production flows › creates production order, plans BOM 700012, adds position (F04948), releases, and generates PDF",
+    "Tickets, Wiki, SuperSearch, and Settings flows › creates a new ticket and persists subject after reload",
+    "Tickets, Wiki, SuperSearch, and Settings flows › creates and loads a new Wiki page without errors",
+    "Tickets, Wiki, SuperSearch, and Settings flows › SuperSearch builds index and returns results for seeded customer Max Muster",
+    "Tickets, Wiki, SuperSearch, and Settings flows › opens payment method and shipping method creation views cleanly",
+    "Finance, Batch/MHD Warehouse, Tasks, and Time Tracking flows › marks invoice as paid and unpaid, and loads Mahnwesen and Kontoauszüge cleanly",
+    "Finance, Batch/MHD Warehouse, Tasks, and Time Tracking flows › books stock in with Charge and MHD and verifies batch/expiry inventory",
+    "Finance, Batch/MHD Warehouse, Tasks, and Time Tracking flows › creates a task (Aufgabe), persists after reload, generates PDF, and completes it",
+    "Finance, Batch/MHD Warehouse, Tasks, and Time Tracking flows › books time tracking entry (Zeiterfassung) and loads Wareneingang views cleanly",
+    "Security, Users (RBAC), DMS Upload/Download, API Accounts, and System Health › creates a non-admin user, logs in isolated, and verifies restricted admin module is blocked",
+    "Security, Users (RBAC), DMS Upload/Download, API Accounts, and System Health › uploads a file into DMS (dateien) and downloads exact payload back",
+    "Security, Users (RBAC), DMS Upload/Download, API Accounts, and System Health › creates an API account via AJAX and loads System Health & Prozessstarter cleanly",
+    "Warehouse Transfer, Supplier Credit Notes, Document Copy/UndoStorno, Accounting & CRM › creates a 2nd storage bin, transfers stock (Schnellumlagern), and creates a supplier credit note",
+    "Warehouse Transfer, Supplier Credit Notes, Document Copy/UndoStorno, Accounting & CRM › copies sales order, checks article price tabs, and tests invoice undo-storno",
+    "Warehouse Transfer, Supplier Credit Notes, Document Copy/UndoStorno, Accounting & CRM › creates a Cost Center (Kostenstelle) and loads accounting/controlling views cleanly",
+    "Warehouse Transfer, Supplier Credit Notes, Document Copy/UndoStorno, Accounting & CRM › creates a calendar event, toggles Stechuhr (clock in/out), and loads reports & templates"
+  ],
+  "bestanden": 46,
+  "fehlgeschlagen": 0,
+  "uebersprungen": 0,
+  "pull_requests": [
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-artikel-verkaufspreise",
+      "headRefOid": "832d15278a1cbf9e9b3c7a96818445fbbcb6e9f4",
+      "isDraft": false,
+      "number": 337,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/337"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-buchungswaehrung",
+      "headRefOid": "235364a307d1980f6523a38af74e7e49db1efd69",
+      "isDraft": false,
+      "number": 338,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/338"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-amainvoice-zahlungsweise",
+      "headRefOid": "e4268889c20dbc9bb7e347fe119f646bf7319443",
+      "isDraft": false,
+      "number": 339,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/339"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-eu-aufwandskonto",
+      "headRefOid": "625d2e9bd60a123e09d504c1141b76e68b9b492d",
+      "isDraft": false,
+      "number": 340,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/340"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-projekt-freifeld-sortierung",
+      "headRefOid": "a633922ef502af3c1fdc021aa0f1201dc652f7fc",
+      "isDraft": false,
+      "number": 341,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/341"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-vorkommissionieren-etiketten",
+      "headRefOid": "cf265877efe12deebef6ad93450addc93b45188f",
+      "isDraft": false,
+      "number": 342,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/342"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-abolauf-sammelauswahl",
+      "headRefOid": "8ec6c152d2fa56ba5f2863faa5730562ae49f549",
+      "isDraft": false,
+      "number": 343,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/343"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-ticket-prioritaet",
+      "headRefOid": "1683a4d22701efb2f40d467ddc3c94821cc99856",
+      "isDraft": false,
+      "number": 344,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/344"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-lieferpakete-sammelauswahl",
+      "headRefOid": "9551a92ee827c83bf22c7a0bab5dd1e5fd46cb18",
+      "isDraft": false,
+      "number": 345,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/345"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-zahlungsverkehr-ausgefuehrte",
+      "headRefOid": "58cf7e4f3e2f781b61ddf7cd7df4de34d5577f60",
+      "isDraft": false,
+      "number": 346,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/346"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-zahlungsweisen-suche",
+      "headRefOid": "b81a1670236c89f7d10ec622144d981b96160e8c",
+      "isDraft": false,
+      "number": 347,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/347"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-lieferantengutschrift-nummernkreis",
+      "headRefOid": "daed46cead4242f9fedfc2da6392ff23231f45f1",
+      "isDraft": false,
+      "number": 348,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/348"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-hilfe-zendesk",
+      "headRefOid": "e7e67ca457563c04ed4709a0d47a59e75e771009",
+      "isDraft": false,
+      "number": 349,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/349"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-paketmarke-empfaengerkontakt",
+      "headRefOid": "e46f8e54f4b595e1ed040926901e9862752652ac",
+      "isDraft": false,
+      "number": 350,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/350"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-abo-artikelbeschreibung",
+      "headRefOid": "f376698d4fe07daa4fb2cf0b0427ae42798a60e4",
+      "isDraft": false,
+      "number": 351,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/351"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-verbindlichkeit-zahlungsstatus",
+      "headRefOid": "6b112dd7ceb8496648a46b52f01fd35d777adbea",
+      "isDraft": true,
+      "number": 352,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/352"
+    },
+    {
+      "baseRefName": "1.13",
+      "headRefName": "fix/feldaudit-rechnung-automatisch-bezahlt",
+      "headRefOid": "d105b9b18595cc5047c6150d5ae3b87fcefc013c",
+      "isDraft": false,
+      "number": 353,
+      "url": "https://github.com/OpenXE-org/OpenXE/pull/353"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+    "feld": "F06606",
+    "php": "8.5.13",
+    "datenbank": "10.11.19-MariaDB-ubu2204",
+    "varianten": [
+        {
+            "konfiguration": {
+                "automatischbezahlt": 0,
+                "automatischbezahltverbindlichkeit": 0
+            },
+            "entwurf": {
+                "status": "angelegt",
+                "belegnr": "",
+                "zahlungsweise": "probepay",
+                "zahlungsstatus": "offen",
+                "soll": "100.00",
+                "ist": "0.00",
+                "bezahlt_am": null,
+                "mahnwesenfestsetzen": 0
+            },
+            "freigabe": {
+                "status": "freigegeben",
+                "belegnr": "400001",
+                "zahlungsweise": "probepay",
+                "zahlungsstatus": "offen",
+                "soll": "100.00",
+                "ist": "0.00",
+                "bezahlt_am": null,
+                "mahnwesenfestsetzen": 0
+            }
+        },
+        {
+            "konfiguration": {
+                "automatischbezahlt": 1,
+                "automatischbezahltverbindlichkeit": 0
+            },
+            "entwurf": {
+                "status": "angelegt",
+                "belegnr": "",
+                "zahlungsweise": "probepay",
+                "zahlungsstatus": "offen",
+                "soll": "100.00",
+                "ist": "0.00",
+                "bezahlt_am": null,
+                "mahnwesenfestsetzen": 0
+            },
+            "freigabe": {
+                "status": "freigegeben",
+                "belegnr": "400002",
+                "zahlungsweise": "probepay",
+                "zahlungsstatus": "offen",
+                "soll": "100.00",
+                "ist": "0.00",
+                "bezahlt_am": null,
+                "mahnwesenfestsetzen": 0
+            }
+        }
+    ],
+    "bestand_nach_aktivierung_und_neuberechnung": {
+        "status": "freigegeben",
+        "belegnr": "400001",
+        "zahlungsweise": "probepay",
+        "zahlungsstatus": "offen",
+        "soll": "100.00",
+        "ist": "0.00",
+        "bezahlt_am": null,
+        "mahnwesenfestsetzen": 0
+    },
+    "manuelle_kontrolle": {
+        "status": "freigegeben",
+        "belegnr": "400002",
+        "zahlungsweise": "probepay",
+        "zahlungsstatus": "bezahlt",
+        "soll": "100.00",
+        "ist": "0.00",
+        "bezahlt_am": "2026-12-07",
+        "mahnwesenfestsetzen": 1
+    },
+    "nach_neuberechnung": {
+        "status": "freigegeben",
+        "belegnr": "400002",
+        "zahlungsweise": "probepay",
+        "zahlungsstatus": "bezahlt",
+        "soll": "100.00",
+        "ist": "0.00",
+        "bezahlt_am": "2026-12-07",
+        "mahnwesenfestsetzen": 1
+    },
+    "protokoll": [
+        "Rechnung freigegeben",
+        "Rechnung manuell als bezahlt markiert"
+    ]
+}

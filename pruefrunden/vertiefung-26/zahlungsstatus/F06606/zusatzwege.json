@@ -1,0 +1,50 @@
+[
+  {
+    "pfad": "subscription",
+    "option": 0,
+    "zahlungsstatus": "",
+    "status": "freigegeben",
+    "belegnr": "400017",
+    "zahlungsweise": "qad2b4f3ab09"
+  },
+  {
+    "pfad": "subscription",
+    "option": 1,
+    "zahlungsstatus": "bezahlt",
+    "status": "freigegeben",
+    "belegnr": "400018",
+    "zahlungsweise": "qaf480f3cd01"
+  },
+  {
+    "pfad": "address",
+    "option": 0,
+    "zahlungsstatus": "",
+    "status": "freigegeben",
+    "belegnr": "400019",
+    "zahlungsweise": "qa1793986d8a"
+  },
+  {
+    "pfad": "address",
+    "option": 1,
+    "zahlungsstatus": "bezahlt",
+    "status": "freigegeben",
+    "belegnr": "400020",
+    "zahlungsweise": "qa9a5ecd2c8d"
+  },
+  {
+    "pfad": "batch",
+    "option": 0,
+    "zahlungsstatus": "",
+    "status": "freigegeben",
+    "belegnr": "qaf158bd41f1",
+    "zahlungsweise": "qaf158bd41f1"
+  },
+  {
+    "pfad": "batch",
+    "option": 1,
+    "zahlungsstatus": "bezahlt",
+    "status": "freigegeben",
+    "belegnr": "qadf8c4657b9",
+    "zahlungsweise": "qadf8c4657b9"
+  }
+]

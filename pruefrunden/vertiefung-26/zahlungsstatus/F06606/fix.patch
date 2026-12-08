@@ -1,0 +1,423 @@
+diff --git a/classes/Modules/SubscriptionCycle/SubscriptionModule.php b/classes/Modules/SubscriptionCycle/SubscriptionModule.php
+index 6f1ea212a..a2d75dd89 100644
+--- a/classes/Modules/SubscriptionCycle/SubscriptionModule.php
++++ b/classes/Modules/SubscriptionCycle/SubscriptionModule.php
+@@ -75,7 +75,7 @@ class SubscriptionModule implements SubscriptionModuleInterface
+     if(empty($positions))
+       return;
+ 
+-    $invoice = $this->app->erp->CreateRechnung($address);
++    $invoice = $this->app->erp->createInvoiceForInitialization($address);
+     $this->app->erp->LoadRechnungStandardwerte($invoice, $address);
+     foreach ($positions as $pos) {
+       $beschreibung = $pos['beschreibung'];
+@@ -89,7 +89,7 @@ class SubscriptionModule implements SubscriptionModuleInterface
+       $this->db->exec("UPDATE abrechnungsartikel SET abgerechnetbis='{$pos['newend']}' WHERE id={$pos['id']}");
+     }
+     $this->app->erp->RechnungNeuberechnen($invoice);
+-    //$this->app->erp->BelegFreigabe('rechnung', $invoice);
++    $this->app->erp->markInvoicePaidOnRelease((int)$invoice);
+   }
+ 
+   public function CreateOrder(int $address, DateTimeInterface $calculationDate = null) {
+diff --git a/tests/Integration/PaymentMethod/AutoPaidInvoice.php b/tests/Integration/PaymentMethod/AutoPaidInvoice.php
+new file mode 100644
+index 000000000..8f7f58eb2
+--- /dev/null
++++ b/tests/Integration/PaymentMethod/AutoPaidInvoice.php
+@@ -0,0 +1,165 @@
++<?php
++// Run from the CLI in a disposable, upgraded OpenXE checkout with the demo database
++// openxe_test_f06606. Example: php tests/Integration/PaymentMethod/AutoPaidInvoice.php
++// The fixture writes documents, assigns real document numbers and runs the normal release code.
++if (PHP_SAPI !== 'cli') {
++    exit(2);
++}
++chdir(__DIR__ . '/../../../www');
++$_SERVER['SCRIPT_FILENAME'] = getcwd() . '/index.php';
++$_SERVER['HTTP_HOST'] = 'localhost';
++$_GET = ['module' => 'api', 'action' => 'test'];
++require '../xentral_autoloader.php';
++require 'eproosystem.php';
++require_once '../conf/main.conf.php';
++require_once 'pages/rechnung.php';
++
++$config = new Config();
++if ($config->WFdbname !== 'openxe_test_f06606') {
++    throw new RuntimeException('Configure the disposable database openxe_test_f06606 first');
++}
++$app = new erpooSystem($config);
++$db = new PDO(
++    sprintf('mysql:host=%s;port=%d;dbname=%s', $config->WFdbhost, $config->WFdbport, $config->WFdbname),
++    $config->WFdbuser,
++    $config->WFdbpass,
++    [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
++);
++// Match the OpenXE mysqli connection for legacy demo fixtures with mandatory TEXT columns.
++$db->exec("SET SESSION sql_mode = ''");
++$method = 'test' . bin2hex(random_bytes(5));
++$fixture = $db->prepare('INSERT INTO zahlungsweisen
++    (type,bezeichnung,aktiv,projekt,automatischbezahlt,automatischbezahltverbindlichkeit)
++    VALUES (?,?,1,0,?,?)');
++$fixture->execute([$method, $method, 0, 1]);
++$methodId = (int)$db->lastInsertId();
++$flags = $db->prepare('UPDATE zahlungsweisen SET automatischbezahlt=? WHERE id=?');
++
++$invoice = new Rechnung($app, true);
++$draft = $db->prepare("INSERT INTO rechnung
++    (projekt,adresse,status,belegnr,zahlungsweise,zahlungsstatus,soll,waehrung,datum,angelegtam)
++    VALUES (1,1,'angelegt','',?,'offen',100,'EUR',CURRENT_DATE,NOW())");
++$read = $db->prepare('SELECT status,belegnr,zahlungsstatus,bezahlt_am,mahnwesenfestsetzen
++    FROM rechnung WHERE id=?');
++foreach ([0, 1] as $enabled) {
++    $flags->execute([$enabled, $methodId]);
++    $draft->execute([$method]);
++    $id = (int)$db->lastInsertId();
++    $invoice->RechnungFreigabe($id);
++    $read->execute([$id]);
++    $row = $read->fetch(PDO::FETCH_ASSOC);
++    if ($row['status'] !== 'freigegeben' || $row['belegnr'] === '') {
++        throw new RuntimeException('Invoice release failed');
++    }
++    $expected = $enabled ? 'bezahlt' : 'offen';
++    if ($row['zahlungsstatus'] !== $expected) {
++        throw new RuntimeException("Released invoice: expected $expected, found " . $row['zahlungsstatus']);
++    }
++    if ($enabled && ($row['bezahlt_am'] === null || (int)$row['mahnwesenfestsetzen'] !== 1)) {
++        throw new RuntimeException('Missing payment date or dunning status set by manual marking');
++    }
++    if (!$enabled) {
++        $existing = $id;
++    }
++}
++$notes = $db->prepare("SELECT COUNT(*) FROM rechnung_protokoll
++    WHERE rechnung=? AND grund='Automatisch als bezahlt markiert (Zahlungsweise)'");
++$app->erp->BelegFreigabe('rechnung', $id);
++$notes->execute([$id]);
++if ((int)$notes->fetchColumn() !== 1) {
++    throw new RuntimeException('Automatic payment was logged more or less than once');
++}
++$app->erp->BelegFreigabe('rechnung', $existing);
++$invoice->rechnung_zahlstatus_berechnen($existing);
++$read->execute([$existing]);
++if ($read->fetch(PDO::FETCH_ASSOC)['zahlungsstatus'] !== 'offen') {
++    throw new RuntimeException('Existing invoice was changed after the flag was enabled');
++}
++$payments = $db->prepare('SELECT COUNT(*) FROM fibu_buchungen
++    WHERE (von_typ=\'rechnung\' AND von_id=?) OR (nach_typ=\'rechnung\' AND nach_id=?)');
++$payments->execute([$id, $id]);
++if ((int)$payments->fetchColumn() !== 0) {
++    throw new RuntimeException('A financial posting was created');
++}
++foreach (['bezahlt', 'abgebucht'] as $preservedStatus) {
++    $draft->execute([$method]);
++    $preservedId = (int)$db->lastInsertId();
++    $db->prepare('UPDATE rechnung SET zahlungsstatus=?, bezahlt_am=? WHERE id=?')
++        ->execute([$preservedStatus, '2020-01-02', $preservedId]);
++    $app->erp->BelegFreigabe('rechnung', $preservedId);
++    $read->execute([$preservedId]);
++    $row = $read->fetch(PDO::FETCH_ASSOC);
++    if ($row['zahlungsstatus'] !== $preservedStatus || $row['bezahlt_am'] !== '2020-01-02') {
++        throw new RuntimeException('Existing payment state was overwritten');
++    }
++}
++echo "Invoice release, repeated release, financial postings and existing-invoice control passed\n";
++
++// The same type can have different settings for the company and a specific project.
++require_once 'pages/api.php';
++$api = new Api($app, true);
++$projectMethod = 'scope' . bin2hex(random_bytes(5));
++$setMethod = $db->prepare('INSERT INTO zahlungsweisen
++    (type,bezeichnung,aktiv,projekt,automatischbezahlt) VALUES (?,?,1,?,?)');
++$setMethod->execute([$projectMethod, $projectMethod, 0, 0]);
++$setMethod->execute([$projectMethod, $projectMethod, 1, 1]);
++$db->exec("DELETE FROM firmendaten_werte WHERE name='schnellanlegen_ohnefreigabe'");
++$db->exec("INSERT INTO firmendaten_werte (name,typ,wert) VALUES ('schnellanlegen_ohnefreigabe','int','1')");
++if ((int)$app->erp->Firmendaten('schnellanlegen_ohnefreigabe', '', true) !== 1) {
++    throw new RuntimeException('Quick release was not enabled');
++}
++
++foreach ([0 => 'offen', 1 => 'bezahlt'] as $project => $expected) {
++    foreach (['BelegFreigabe', 'SchnellFreigabe', 'ApiRechnungFreigabe'] as $action) {
++        $draft->execute([$projectMethod]);
++        $id = (int)$db->lastInsertId();
++        $db->prepare('UPDATE rechnung SET projekt=? WHERE id=?')->execute([$project, $id]);
++        if ($action === 'SchnellFreigabe') {
++            $db->prepare('UPDATE rechnung SET belegnr=? WHERE id=?')->execute(['RESERVED' . $id, $id]);
++        }
++        if ($action === 'ApiRechnungFreigabe') {
++            $api->ApiRechnungFreigabe(true, $id);
++        } else {
++            $app->erp->$action('rechnung', $id);
++        }
++        $read->execute([$id]);
++        $row = $read->fetch(PDO::FETCH_ASSOC);
++        if ($row['status'] !== 'freigegeben' || $row['zahlungsstatus'] !== $expected
++            || ($action === 'SchnellFreigabe' && $row['belegnr'] !== 'RESERVED' . $id)) {
++            throw new RuntimeException("$action did not use project $project for the payment method");
++        }
++    }
++}
++
++$order = $db->prepare("INSERT INTO auftrag (projekt,adresse,status,belegnr,zahlungsweise,waehrung,datum)
++    VALUES (1,1,'angelegt','',?,'EUR',CURRENT_DATE)");
++$order->execute([$projectMethod]);
++$orderId = (int)$db->lastInsertId();
++$article = $db->query('SELECT MIN(id) FROM artikel WHERE geloescht=0')->fetchColumn();
++$db->prepare("INSERT INTO auftrag_position (auftrag,artikel,menge,preis,waehrung,umsatzsteuer,bezeichnung)
++    VALUES (?,?,1,100,'EUR','normal','Test')")->execute([$orderId,$article]);
++$positionId = (int)$db->lastInsertId();
++$fromOrder = $app->erp->WeiterfuehrenAuftragZuRechnung($orderId);
++foreach (['freigegeben', 'versendet'] as $preservedStatus) {
++    $db->prepare('UPDATE rechnung SET status=? WHERE id=?')->execute([$preservedStatus, $existing]);
++    $app->erp->WeiterfuehrenAuftragZuRechnung($orderId, null, null, $existing);
++    $read->execute([$existing]);
++    $row = $read->fetch(PDO::FETCH_ASSOC);
++    if ($row['zahlungsstatus'] !== 'offen' || $row['status'] !== $preservedStatus) {
++        throw new RuntimeException('Forwarding into an existing invoice changed its document or payment status');
++    }
++}
++$db->prepare("INSERT INTO lieferschein (projekt,adresse,status,belegnr,auftragid,datum)
++    VALUES (1,1,'freigegeben','TEST',?,CURRENT_DATE)")->execute([$orderId]);
++$delivery = (int)$db->lastInsertId();
++$db->prepare("INSERT INTO lieferschein_position (lieferschein,auftrag_position_id,artikel,menge,bezeichnung)
++    VALUES (?,?,?,1,'Test')")->execute([$delivery,$positionId,$article]);
++$fromDelivery = $app->erp->WeiterfuehrenLieferscheinZuRechnung($delivery);
++foreach ([$fromOrder, $fromDelivery] as $documentId) {
++    $read->execute([$documentId]);
++    $row = $read->fetch(PDO::FETCH_ASSOC);
++    if ($row['status'] !== 'freigegeben' || $row['zahlungsstatus'] !== 'bezahlt') {
++        throw new RuntimeException('Forwarded invoice did not use the payment method from the order');
++    }
++}
++echo "Quick release, API, project settings and document forwarding passed\n";
+diff --git a/www/lib/class.erpapi.php b/www/lib/class.erpapi.php
+index 5c90380f5..df5a276a7 100644
+--- a/www/lib/class.erpapi.php
++++ b/www/lib/class.erpapi.php
+@@ -29579,6 +29579,41 @@ function Firmendaten($field,$projekt="")
+         return $id;
+       }
+ 
++      private $deferInvoiceAutoPayment = false;
++
++      // Composite creators set the final payment method after CreateRechnung returns.
++      public function createInvoiceForInitialization($address)
++      {
++        $previous = $this->deferInvoiceAutoPayment;
++        $this->deferInvoiceAutoPayment = true;
++        try {
++          return $this->CreateRechnung($address);
++        } finally {
++          $this->deferInvoiceAutoPayment = $previous;
++        }
++      }
++
++      public function markInvoicePaidOnRelease(int $invoiceId): void
++      {
++        $message = 'Automatisch als bezahlt markiert (Zahlungsweise)';
++        $this->app->DB->Update(
++          "UPDATE rechnung AS r
++           SET zahlungsstatus = 'bezahlt', bezahlt_am = CURRENT_DATE, mahnwesenfestsetzen = 1,
++               mahnwesen_internebemerkung = CONCAT_WS('\r\n', NULLIF(r.mahnwesen_internebemerkung, ''), '$message')
++           WHERE r.id = $invoiceId AND r.status = 'freigegeben' AND r.belegnr NOT IN ('','0')
++             AND COALESCE(r.zahlungsstatus, '') IN ('', 'offen') AND r.zahlungsweise <> ''
++             AND 1 = (
++               SELECT z.automatischbezahlt FROM zahlungsweisen z
++               WHERE z.type = r.zahlungsweise AND z.aktiv = 1 AND z.geloescht = 0
++                 AND z.projekt IN (0, r.projekt)
++               ORDER BY (z.projekt = r.projekt) DESC, z.id LIMIT 1
++             )"
++        );
++        if ($this->app->DB->affected_rows() === 1) {
++          $this->RechnungProtokoll($invoiceId, $message);
++        }
++      }
++
+       function SchnellFreigabe($beleg,$id)
+       {
+         if($id <= 0 || empty($beleg) || $this->app->erp->Firmendaten('schnellanlegen_ohnefreigabe')!='1') {
+@@ -29599,6 +29634,9 @@ function Firmendaten($field,$projekt="")
+           $belegnr = $this->app->erp->GetNextNummer($beleg,$projekt,$id);
+         }
+         $this->app->DB->Update("UPDATE $beleg SET datum=NOW(),belegnr='$belegnr', status='freigegeben' WHERE id='$id' LIMIT 1");
++        if ($beleg === 'rechnung' && !$this->deferInvoiceAutoPayment && ($status === 'angelegt' || empty($doc['belegnr']))) {
++          $this->markInvoicePaidOnRelease((int)$id);
++        }
+         $methodname = ucfirst($beleg).'Protokoll';
+         if(method_exists($this,$methodname) && $status != 'freigegeben') {
+           $this->app->erp->$methodname($id,ucfirst($beleg).' freigegeben');
+@@ -29692,7 +29730,10 @@ function Firmendaten($field,$projekt="")
+             )
+           );
+         }
+-        if ($beleg === 'rechnung') {        
++        if ($beleg === 'rechnung') {
++          if ($status === 'angelegt' || empty($doc['belegnr'])) {
++            $this->markInvoicePaidOnRelease((int)$id);
++          }
+           $this->SetXMLRechnung($id);
+         }
+       }
+@@ -32699,7 +32740,7 @@ function Firmendaten($field,$projekt="")
+       function WeiterfuehrenLieferscheinZuRechnung($id)
+       {
+         $adresse = $this->app->DB->Select("SELECT adresse FROM lieferschein WHERE id='$id' LIMIT 1");
+-        $newid = $this->CreateRechnung($adresse);
++        $newid = $this->createInvoiceForInitialization($adresse);
+ 
+         if($this->Firmendaten('dateienweiterfuehren')){
+           $this->WeiterfuehrenDateianhang("Lieferschein", $id, "Rechnung", $newid);
+@@ -32872,7 +32913,7 @@ function Firmendaten($field,$projekt="")
+ 
+         $this->app->DB->Update("UPDATE lieferschein SET schreibschutz='1' WHERE id='$id' LIMIT 1");
+ 
+-        //$this->SchnellFreigabe("rechnung",$newid); // braucht man nicht wegen create
++        $this->markInvoicePaidOnRelease((int)$newid);
+         $this->ANABREGSNeuberechnen($newid,"rechnung");
+         return $newid;
+       }
+@@ -33125,8 +33166,11 @@ function Firmendaten($field,$projekt="")
+ 
+ 
+         //angebot aus offene Angebote entfernen
++        $newOrDraft = $newid <= 0 || $this->app->DB->Select(
++          sprintf("SELECT id FROM rechnung WHERE id=%d AND status='angelegt'", $newid)
++        );
+         if($newid <= 0) {
+-          $newid = $this->CreateRechnung($adresseid);
++          $newid = $this->createInvoiceForInitialization($adresseid);
+         }
+ 
+         if($this->Firmendaten('dateienweiterfuehren')){
+@@ -33147,6 +33191,9 @@ function Firmendaten($field,$projekt="")
+ 
+         $arr_zahlung = $this->app->DB->SelectArr("SELECT zahlungsweise,zahlungszieltage,zahlungszieltageskonto,zahlungszielskonto,versandart,projekt FROM auftrag WHERE id='$id' LIMIT 1");
+         $arr[0]['bundesstaat'] = $this->app->DB->Select("SELECT bundesstaat FROM auftrag WHERE id = '$id' LIMIT 1");
++        if (!$newOrDraft) {
++          unset($arr[0]['status']);
++        }
+         $this->app->DB->UpdateArr('rechnung',$newid,'id',$arr[0], true);
+         $bundesland = $this->app->DB->Select("SELECT bundesland FROM auftrag WHERE id = '$id' LIMIT 1");
+         if(!empty($bundesland)) {
+@@ -33302,7 +33349,9 @@ function Firmendaten($field,$projekt="")
+         }
+ 
+         // auftrag freigeben!!!
+-      $this->SchnellFreigabe("rechnung",$newid);
++      if ($newOrDraft) {
++        $this->SchnellFreigabe("rechnung",$newid);
++      }
+ 
+       $this->ANABREGSNeuberechnen($newid,"rechnung");
+       return $newid;
+diff --git a/www/pages/adresse.php b/www/pages/adresse.php
+index bf56b8f78..e3b48f585 100644
+--- a/www/pages/adresse.php
++++ b/www/pages/adresse.php
+@@ -980,7 +980,11 @@ class Adresse extends GenAdresse {
+     {	
+       case 'auftrag': $newid = $this->app->erp->CreateAuftrag($id); $this->app->erp->LoadAuftragStandardwerte($newid,$id); break;
+       case 'angebot': $newid = $this->app->erp->CreateAngebot($id); $this->app->erp->LoadAngebotStandardwerte($newid,$id); break;
+-      case 'rechnung': $newid = $this->app->erp->CreateRechnung($id); $this->app->erp->LoadRechnungStandardwerte($newid,$id); break;
++      case 'rechnung':
++        $newid = $this->app->erp->createInvoiceForInitialization($id);
++        $this->app->erp->LoadRechnungStandardwerte($newid,$id);
++        $this->app->erp->markInvoicePaidOnRelease((int)$newid);
++        break;
+       case 'lieferschein': $newid = $this->app->erp->CreateLieferschein($id); $this->app->erp->LoadLieferscheinStandardwerte($newid,$id); break;
+       case 'gutschrift': $newid = $this->app->erp->CreateGutschrift($id); $this->app->erp->LoadGutschriftStandardwerte($newid,$id); break;
+       case 'bestellung': $newid = $this->app->erp->CreateBestellung($id); $this->app->erp->LoadBestellungStandardwerte($newid,$id);break;
+diff --git a/www/pages/api.php b/www/pages/api.php
+index b50140f73..3baa91a84 100644
+--- a/www/pages/api.php
++++ b/www/pages/api.php
+@@ -8953,7 +8953,7 @@ XML;
+         break;
+ 
+       case 'rechnung':
+-        $id = $this->app->erp->CreateRechnung($adresse);
++        $id = $this->app->erp->createInvoiceForInitialization($adresse);
+         $this->app->erp->LoadRechnungStandardwerte($id,$adresse);
+         break;
+ 
+@@ -9029,6 +9029,9 @@ XML;
+     }
+     $this->app->DB->Update("UPDATE $doctype SET status='freigegeben' WHERE id='".$id."' AND (status = 'angelegt' OR status = '') LIMIT 1");
+     $this->ApiBelegEdit(true,$id, $doctype, $xmldata);
++    if ($doctype === 'rechnung') {
++      $this->app->erp->markInvoicePaidOnRelease((int)$id);
++    }
+     if($intern){
+       return $id;
+     }
+@@ -13215,6 +13218,7 @@ XML;
+         //Für Belegstatus "angelegt", um die Belegnr entfernen zu können
+         $erstelltebelegeids = array();
+         $erstelltebelegeNichtAngelegtids = [];
++        $newInvoices = [];
+         foreach($belege as $beleg) {
+           if(!empty($beleg['art'])) {
+             $beleg['art'] = trim(strtolower($beleg['art']));
+@@ -13361,7 +13365,12 @@ XML;
+                   $methodeLoad = 'Load'.ucfirst($beleg['art']).'Standardwerte';
+                   if(method_exists($this->app->erp, $methode))
+                   {
+-                    $check = $this->app->erp->$methode($beleg['adresse']);
++                    if ($beleg['art'] === 'rechnung') {
++                      $check = $this->app->erp->createInvoiceForInitialization($beleg['adresse']);
++                      $newInvoices[] = $check;
++                    } else {
++                      $check = $this->app->erp->$methode($beleg['adresse']);
++                    }
+                     if($uebertragungen)
+                     {
+                       $beleg['id'] = $check;
+@@ -14024,6 +14033,9 @@ XML;
+             $this->app->erp->BelegFreigabe($belegart, $belegid);
+           }
+         }
++        foreach ($newInvoices as $invoiceId) {
++          $this->app->erp->markInvoicePaidOnRelease((int)$invoiceId);
++        }
+         $msg = $this->app->erp->base64_url_encode("<div class=\"info\">Die Belege wurden importiert!</div>");
+       }else{
+         $msg = $this->app->erp->base64_url_encode("<div class=\"info\">Keine Belege zum Importieren gefunden!</div>");
+diff --git a/www/pages/auftrag.php b/www/pages/auftrag.php
+index 509a87d66..d6b76407e 100644
+--- a/www/pages/auftrag.php
++++ b/www/pages/auftrag.php
+@@ -3935,11 +3935,12 @@ class Auftrag extends GenAuftrag
+ 
+       //TODO eventuell wenn es Rechnung schon gibt keine weitere erstellen
+       $newid = $this->app->erp->WeiterfuehrenAuftragZuRechnung($id);
+-      $belegnr = (string)$this->app->DB->Select("SELECT belegnr FOM rechnung WHERE id='$newid' LIMIT 1");
++      $belegnr = (string)$this->app->DB->Select("SELECT belegnr FROM rechnung WHERE id='$newid' LIMIT 1");
+       if($belegnr==='' || $belegnr==='0') {
+         $belegnr = $this->app->erp->GetNextNummer('rechnung',$projekt,$newid);
+       }
+       $this->app->DB->Update("UPDATE rechnung SET belegnr='$belegnr', status='freigegeben' WHERE id='$newid' LIMIT 1");
++      $this->app->erp->markInvoicePaidOnRelease((int)$newid);
+       $this->app->erp->RechnungProtokoll($newid,'Rechnung freigegeben');
+       $this->app->erp->ANABREGSNeuberechnen($newid,"rechnung");
+ 
+@@ -5858,7 +5859,8 @@ Die Gesamtsumme stimmt nicht mehr mit urspr&uuml;nglich festgelegten Betrag '.
+           }
+           $this->app->DB->Update("UPDATE rechnung SET lieferschein='$lieferschein' WHERE id='$rechnung' LIMIT 1");
+ 
+-          $re_belegnr = (string)$this->app->DB->Select("SELECT belegnr FROM rechnung WHERE id='$rechnung' LIMIT 1");
++          $invoiceState = $this->app->DB->SelectRow("SELECT belegnr, status FROM rechnung WHERE id='$rechnung' LIMIT 1");
++          $re_belegnr = (string)$invoiceState['belegnr'];
+           if($re_belegnr==='' || $re_belegnr==='0')
+           {
+             $re_belegnr = $this->app->erp->GetNextNummer('rechnung',$projekt,$rechnung);
+@@ -5877,6 +5879,9 @@ Die Gesamtsumme stimmt nicht mehr mit urspr&uuml;nglich festgelegten Betrag '.
+               $rechnung
+             )
+           );
++          if (in_array($invoiceState['status'], ['', 'angelegt'], true)) {
++            $this->app->erp->markInvoicePaidOnRelease((int)$rechnung);
++          }
+           $this->app->erp->RechnungProtokoll($rechnung, 'Rechnung freigegeben');
+ 
+           $this->app->DB->Update(

@@ -1,0 +1,70 @@
+{
+    "0": {
+        "BelegFreigabe": {
+            "status": "freigegeben",
+            "belegnr": "400031",
+            "projekt": "0",
+            "zahlungsweise": "path38628118d6",
+            "zahlungsstatus": "offen",
+            "soll": "100.00"
+        },
+        "SchnellFreigabe": {
+            "status": "freigegeben",
+            "belegnr": "400032",
+            "projekt": "0",
+            "zahlungsweise": "path38628118d6",
+            "zahlungsstatus": "offen",
+            "soll": "100.00"
+        },
+        "ApiRechnungFreigabe": {
+            "status": "freigegeben",
+            "belegnr": "400033",
+            "projekt": "0",
+            "zahlungsweise": "path38628118d6",
+            "zahlungsstatus": "offen",
+            "soll": "100.00"
+        }
+    },
+    "1": {
+        "BelegFreigabe": {
+            "status": "freigegeben",
+            "belegnr": "400034",
+            "projekt": "1",
+            "zahlungsweise": "path38628118d6",
+            "zahlungsstatus": "bezahlt",
+            "soll": "100.00"
+        },
+        "SchnellFreigabe": {
+            "status": "freigegeben",
+            "belegnr": "400035",
+            "projekt": "1",
+            "zahlungsweise": "path38628118d6",
+            "zahlungsstatus": "bezahlt",
+            "soll": "100.00"
+        },
+        "ApiRechnungFreigabe": {
+            "status": "freigegeben",
+            "belegnr": "400036",
+            "projekt": "1",
+            "zahlungsweise": "path38628118d6",
+            "zahlungsstatus": "bezahlt",
+            "soll": "100.00"
+        }
+    },
+    "AuftragZuRechnung": {
+        "status": "freigegeben",
+        "belegnr": "400037",
+        "projekt": "1",
+        "zahlungsweise": "path38628118d6",
+        "zahlungsstatus": "bezahlt",
+        "soll": "119.00"
+    },
+    "LieferscheinZuRechnung": {
+        "status": "freigegeben",
+        "belegnr": "400038",
+        "projekt": "1",
+        "zahlungsweise": "path38628118d6",
+        "zahlungsstatus": "bezahlt",
+        "soll": "119.00"
+    }
+}

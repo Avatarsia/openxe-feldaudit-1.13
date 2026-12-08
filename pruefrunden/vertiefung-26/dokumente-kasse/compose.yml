@@ -1,0 +1,36 @@
+services:
+  db:
+    image: mariadb:10.11
+    command: ["--sql-mode=NO_ENGINE_SUBSTITUTION"]
+    environment:
+      MARIADB_ALLOW_EMPTY_ROOT_PASSWORD: "1"
+      MARIADB_DATABASE: openxe
+    volumes:
+      - ${AUDIT_SOURCE:?}/database/struktur.sql:/docker-entrypoint-initdb.d/10-schema.sql:ro
+      - ${AUDIT_SOURCE:?}/database/beispiel.sql:/docker-entrypoint-initdb.d/20-demo.sql:ro
+    tmpfs:
+      - /var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      timeout: 5s
+      retries: 60
+  app:
+    image: oxe-e2e-openxe:php85
+    command: ["sleep", "infinity"]
+    environment:
+      DB_HOST: db
+      DB_USER: root
+      DB_NAME: openxe
+    volumes:
+      - ${AUDIT_SOURCE:?}:/var/www/html:ro
+      - .:/probe
+    tmpfs:
+      - /var/www/html/userdata/tmp
+      - /var/www/html/www/cache
+    depends_on:
+      db:
+        condition: service_healthy
+networks:
+  default:
+    internal: true

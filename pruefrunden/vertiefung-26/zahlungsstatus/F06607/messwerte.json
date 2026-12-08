@@ -1,0 +1,86 @@
+{
+    "feld": "F06607",
+    "php": "8.5.13",
+    "datenbank": "10.11.19-MariaDB-ubu2204",
+    "varianten": [
+        {
+            "konfiguration": {
+                "automatischbezahlt": 0,
+                "automatischbezahltverbindlichkeit": 0
+            },
+            "entwurf": {
+                "status": "angelegt",
+                "belegnr": "",
+                "zahlungsweise": "probevb",
+                "bezahlt": 0,
+                "freigabe": 0,
+                "rechnungsfreigabe": 0,
+                "betrag": "100.00"
+            },
+            "freigabe": {
+                "status": "freigegeben",
+                "belegnr": "10000",
+                "zahlungsweise": "probevb",
+                "bezahlt": 0,
+                "freigabe": 0,
+                "rechnungsfreigabe": 0,
+                "betrag": "100.00"
+            }
+        },
+        {
+            "konfiguration": {
+                "automatischbezahlt": 0,
+                "automatischbezahltverbindlichkeit": 1
+            },
+            "entwurf": {
+                "status": "angelegt",
+                "belegnr": "",
+                "zahlungsweise": "probevb",
+                "bezahlt": 0,
+                "freigabe": 0,
+                "rechnungsfreigabe": 0,
+                "betrag": "100.00"
+            },
+            "freigabe": {
+                "status": "freigegeben",
+                "belegnr": "10001",
+                "zahlungsweise": "probevb",
+                "bezahlt": 0,
+                "freigabe": 0,
+                "rechnungsfreigabe": 0,
+                "betrag": "100.00"
+            }
+        }
+    ],
+    "bestand_nach_aktivierung": {
+        "status": "freigegeben",
+        "belegnr": "10000",
+        "zahlungsweise": "probevb",
+        "bezahlt": 0,
+        "freigabe": 0,
+        "rechnungsfreigabe": 0,
+        "betrag": "100.00"
+    },
+    "manuelle_kontrolle": {
+        "status": "freigegeben",
+        "belegnr": "10001",
+        "zahlungsweise": "probevb",
+        "bezahlt": 1,
+        "freigabe": 0,
+        "rechnungsfreigabe": 0,
+        "betrag": "100.00"
+    },
+    "abschluss_ohne_datei_und_freigaben": {
+        "status": "freigegeben",
+        "belegnr": "10001",
+        "zahlungsweise": "probevb",
+        "bezahlt": 1,
+        "freigabe": 0,
+        "rechnungsfreigabe": 0,
+        "betrag": "100.00"
+    },
+    "protokoll": [
+        "Verbindlichkeit freigegeben",
+        "Verbindlichkeit als bezahlt markiert"
+    ]
+}

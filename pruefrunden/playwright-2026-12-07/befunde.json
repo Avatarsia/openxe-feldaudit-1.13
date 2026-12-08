@@ -1,0 +1,6288 @@
+{
+  "stand": {
+    "datum": "2026-12-07",
+    "audit": "ac7a595897b39157d2e62b36e3d385516f377f6a",
+    "openxe": "7835fcbaa99115d6a429e2f9d917e6e084bdbef0",
+    "e2e": "ef26e1a4a06d00c7418dd4268021c6cfafa25910",
+    "runtime": "PHP 8.5.13, MariaDB 10.11.19, Playwright 1.65.2",
+    "image": "bios/openxe@sha256:8e10a2af9edcfb54f90be88933cbf492fd7396a010510e8511d870771ec903ce"
+  },
+  "originalsuite": {
+    "junit": {
+      "id": "",
+      "name": "",
+      "tests": "46",
+      "failures": "0",
+      "skipped": "0",
+      "errors": "0",
+      "time": "910.305294"
+    },
+    "tests": [
+      {
+        "name": "authenticate as OpenXE admin",
+        "dauer_s": "24.502"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Startseite (welcome) without PHP or JS errors",
+        "dauer_s": "3.491"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Adressen without PHP or JS errors",
+        "dauer_s": "3.716"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Artikel without PHP or JS errors",
+        "dauer_s": "4.455"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Angebote without PHP or JS errors",
+        "dauer_s": "3.643"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Aufträge without PHP or JS errors",
+        "dauer_s": "3.865"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Lieferscheine without PHP or JS errors",
+        "dauer_s": "3.527"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Rechnungen without PHP or JS errors",
+        "dauer_s": "4.587"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Gutschriften without PHP or JS errors",
+        "dauer_s": "3.423"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Bestellungen without PHP or JS errors",
+        "dauer_s": "3.654"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Verbindlichkeiten without PHP or JS errors",
+        "dauer_s": "3.294"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Produktion without PHP or JS errors",
+        "dauer_s": "3.234"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Projekte without PHP or JS errors",
+        "dauer_s": "3.412"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Lager without PHP or JS errors",
+        "dauer_s": "3.164"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Zahlungsweisen without PHP or JS errors",
+        "dauer_s": "3.374"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Versandarten without PHP or JS errors",
+        "dauer_s": "4.092"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Grundeinstellungen without PHP or JS errors",
+        "dauer_s": "4.672"
+      },
+      {
+        "name": "Smoke: Core OpenXE modules load cleanly › loads Benutzer without PHP or JS errors",
+        "dauer_s": "4.047"
+      },
+      {
+        "name": "Master data CRUD flows › creates a new address and persists values after reload",
+        "dauer_s": "21.748"
+      },
+      {
+        "name": "Master data CRUD flows › creates a new article and persists values after reload",
+        "dauer_s": "12.062"
+      },
+      {
+        "name": "Documents and PDF generation (sample dataset) › opens seeded sales order (Auftrag #1) and generates valid PDF",
+        "dauer_s": "9.822"
+      },
+      {
+        "name": "Documents and PDF generation (sample dataset) › opens seeded invoice (Rechnung #1) and generates valid PDF",
+        "dauer_s": "9.285"
+      },
+      {
+        "name": "Documents and PDF generation (sample dataset) › creates a new draft sales order without errors",
+        "dauer_s": "16.176"
+      },
+      {
+        "name": "Settings and E2E test harness health › loads Grundeinstellungen (firmendaten) with seeded Mailpit host",
+        "dauer_s": "3.708"
+      },
+      {
+        "name": "Settings and E2E test harness health › Mailpit API is reachable for mail-flow verification",
+        "dauer_s": "0.027"
+      },
+      {
+        "name": "Full E2E sales flow (Kunde -> Artikel -> Auftrag -> Rechnung -> PDF -> Mailpit) › runs complete order-to-invoice-to-email workflow",
+        "dauer_s": "102.567"
+      },
+      {
+        "name": "Quote-to-Delivery-and-CreditNote flow (Angebot -> Auftrag -> Lieferschein -> Rechnung -> Gutschrift) › converts quote to order, delivery note, invoice, and credit note with valid PDFs",
+        "dauer_s": "122.691"
+      },
+      {
+        "name": "Procurement, Warehouse, and Liabilities flows › creates supplier, purchase order (Bestellung) with PDF, and liability (Verbindlichkeit)",
+        "dauer_s": "67.767"
+      },
+      {
+        "name": "Procurement, Warehouse, and Liabilities flows › books stock in (Einlagern) and out (Auslagern) on Lagerplatz1 and verifies inventory",
+        "dauer_s": "31.041"
+      },
+      {
+        "name": "Projects and Production flows › creates a new project (Projekt) and persists values after reload",
+        "dauer_s": "12.156"
+      },
+      {
+        "name": "Projects and Production flows › creates production order, plans BOM 700012, adds position (F04948), releases, and generates PDF",
+        "dauer_s": "20.077"
+      },
+      {
+        "name": "Tickets, Wiki, SuperSearch, and Settings flows › creates a new ticket and persists subject after reload",
+        "dauer_s": "9.667"
+      },
+      {
+        "name": "Tickets, Wiki, SuperSearch, and Settings flows › creates and loads a new Wiki page without errors",
+        "dauer_s": "4.959"
+      },
+      {
+        "name": "Tickets, Wiki, SuperSearch, and Settings flows › SuperSearch builds index and returns results for seeded customer Max Muster",
+        "dauer_s": "6.311"
+      },
+      {
+        "name": "Tickets, Wiki, SuperSearch, and Settings flows › opens payment method and shipping method creation views cleanly",
+        "dauer_s": "5.703"
+      },
+      {
+        "name": "Finance, Batch/MHD Warehouse, Tasks, and Time Tracking flows › marks invoice as paid and unpaid, and loads Mahnwesen and Kontoauszüge cleanly",
+        "dauer_s": "78.927"
+      },
+      {
+        "name": "Finance, Batch/MHD Warehouse, Tasks, and Time Tracking flows › books stock in with Charge and MHD and verifies batch/expiry inventory",
+        "dauer_s": "19.436"
+      },
+      {
+        "name": "Finance, Batch/MHD Warehouse, Tasks, and Time Tracking flows › creates a task (Aufgabe), persists after reload, generates PDF, and completes it",
+        "dauer_s": "14.19"
+      },
+      {
+        "name": "Finance, Batch/MHD Warehouse, Tasks, and Time Tracking flows › books time tracking entry (Zeiterfassung) and loads Wareneingang views cleanly",
+        "dauer_s": "14.204"
+      },
+      {
+        "name": "Security, Users (RBAC), DMS Upload/Download, API Accounts, and System Health › creates a non-admin user, logs in isolated, and verifies restricted admin module is blocked",
+        "dauer_s": "30.489"
+      },
+      {
+        "name": "Security, Users (RBAC), DMS Upload/Download, API Accounts, and System Health › uploads a file into DMS (dateien) and downloads exact payload back",
+        "dauer_s": "7.845"
+      },
+      {
+        "name": "Security, Users (RBAC), DMS Upload/Download, API Accounts, and System Health › creates an API account via AJAX and loads System Health & Prozessstarter cleanly",
+        "dauer_s": "14.211"
+      },
+      {
+        "name": "Warehouse Transfer, Supplier Credit Notes, Document Copy/UndoStorno, Accounting & CRM › creates a 2nd storage bin, transfers stock (Schnellumlagern), and creates a supplier credit note",
+        "dauer_s": "64.364"
+      },
+      {
+        "name": "Warehouse Transfer, Supplier Credit Notes, Document Copy/UndoStorno, Accounting & CRM › copies sales order, checks article price tabs, and tests invoice undo-storno",
+        "dauer_s": "82.415"
+      },
+      {
+        "name": "Warehouse Transfer, Supplier Credit Notes, Document Copy/UndoStorno, Accounting & CRM › creates a Cost Center (Kostenstelle) and loads accounting/controlling views cleanly",
+        "dauer_s": "17.396"
+      },
+      {
+        "name": "Warehouse Transfer, Supplier Credit Notes, Document Copy/UndoStorno, Accounting & CRM › creates a calendar event, toggles Stechuhr (clock in/out), and loads reports & templates",
+        "dauer_s": "21.3"
+      }
+    ],
+    "F04948": {
+      "artikelnummer": "700011",
+      "produktion": 1,
+      "positionen": [
+        {
+          "id": 7,
+          "menge": "4.0000"
+        },
+        {
+          "id": 8,
+          "menge": "2.0000"
+        }
+      ]
+    }
+  },
+  "felder": [
+    {
+      "id": "F01179",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "logginActive",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adapterbox&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01181",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "neueAboPosition",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F01190",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "artikel",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01191",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "bezeichnung",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01193",
+      "category": "Reparaturkandidat",
+      "selector": "beschreibungersetzten",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Aboartikel: Ersetzen-Flag im produktiven Speicherhandler",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F01194",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "menge",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01195",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "preis",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01196",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "preisart",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01197",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "rabatt",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01198",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "dokument",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01199",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "gruppe",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01200",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01203",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "zahlzyklus",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01205",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "experte",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=artikel",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01246",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=brief&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F01248",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "briefFilter",
+      "count": 7,
+      "visible": 7,
+      "route": "/www/index.php?module=adresse&action=brief&id=1",
+      "http": 200,
+      "status": "mehrdeutig"
+    },
+    {
+      "id": "F01249",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "briefFilter",
+      "count": 7,
+      "visible": 7,
+      "route": "/www/index.php?module=adresse&action=brief&id=1",
+      "http": 200,
+      "status": "mehrdeutig"
+    },
+    {
+      "id": "F01250",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "briefFilter",
+      "count": 7,
+      "visible": 7,
+      "route": "/www/index.php?module=adresse&action=brief&id=1",
+      "http": 200,
+      "status": "mehrdeutig"
+    },
+    {
+      "id": "F01251",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "briefFilter",
+      "count": 7,
+      "visible": 7,
+      "route": "/www/index.php?module=adresse&action=brief&id=1",
+      "http": 200,
+      "status": "mehrdeutig"
+    },
+    {
+      "id": "F01254",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "briefFilter",
+      "count": 7,
+      "visible": 7,
+      "route": "/www/index.php?module=adresse&action=brief&id=1",
+      "http": 200,
+      "status": "mehrdeutig"
+    },
+    {
+      "id": "F01280",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "von",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse&action=brieferstellen&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F01281",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "email_an",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse&action=brieferstellen&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F01282",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "email_cc",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse&action=brieferstellen&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F01283",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "email_bcc",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse&action=brieferstellen&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F01284",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "projekt",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse&action=brieferstellen&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F01285",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "betreff",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse&action=brieferstellen&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F01286",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "content",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse&action=brieferstellen&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F01289",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=brieferstellen&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F01290",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "close",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse&action=brieferstellen&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F01361",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "nuraktivierte",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=gruppen&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01362",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "inaktiv",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=gruppen&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01435",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "subjekt",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse&action=rollen&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01479",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "neuereintrag",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=ustprf&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F01501",
+      "category": "Fachentscheidung offen",
+      "selector": "wareneingang",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=verbindlichkeiten&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01502",
+      "category": "Fachentscheidung offen",
+      "selector": "rechnung",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=verbindlichkeiten&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01503",
+      "category": "Fachentscheidung offen",
+      "selector": "anhang",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=verbindlichkeiten&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01504",
+      "category": "Fachentscheidung offen",
+      "selector": "archiv",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=verbindlichkeiten&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01507",
+      "category": "Fachentscheidung offen",
+      "selector": "verein_mitglied_aktiv",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse&action=verein&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01508",
+      "category": "Fachentscheidung offen",
+      "selector": "verein_spendenbescheinigung",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse&action=verein&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01534",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "firmkeyid",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=amainvoice&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01535",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "clientidentifier",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=amainvoice&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01537",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "projectfba",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=amainvoice&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01538",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "projectfbm",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=amainvoice&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01539",
+      "category": "Reparaturkandidat",
+      "selector": "paymentmethod",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=amainvoice&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "AmaInvoice: Zahlungsweise speichern und neu laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F01543",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "import",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=amainvoice&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01601",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahlalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=angebot&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01602",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sel_aktion",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=angebot&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01603",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "seldrucker",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=angebot&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01604",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ausfuehren",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=angebot&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F01656",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "aktiv",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=api_account&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01657",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "bezeichnung",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=api_account&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01658",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "projekt",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=api_account&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01659",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "remotedomain",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=api_account&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01660",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "initkey",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=api_account&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01661",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "event_url",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=api_account&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01662",
+      "category": "Entfernungskandidat",
+      "selector": "importwarteschlange_name",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=api_account&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "API-Importwarteschlange: Anlegen und Aktualisieren",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F01663",
+      "category": "Entfernungskandidat",
+      "selector": "importwarteschlange",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=api_account&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "API-Importwarteschlange: Anlegen und Aktualisieren",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F01664",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "cleanutf8",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=api_account&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01665",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ishtmltransformation",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=api_account&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01666",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "appstore-search",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=appstore&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01679",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "neueeigenschaftuebersetzung",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=artikel&action=eigenschaften&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F01701",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "search",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikel&action=baum&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01735",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "menge",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikel&action=etiketten&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01737",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "etikettenauswahl",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikel&action=etiketten&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01738",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "etikettendrucker",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikel&action=etiketten&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01739",
+      "category": "Fachentscheidung offen",
+      "selector": "etikettautodruck",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikel&action=etiketten&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01855",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "bezeichnung",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikelbaum&action=detail&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F01858",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=artikelbaum&action=detail&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F01859",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "bezeichnungunterkategorie",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikelbaum&action=detail&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F01862",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "search",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikelbaum&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01951",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editeinkaufspreise",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=artikel&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01952",
+      "category": "Reparaturkandidat",
+      "selector": "editverkaufspreise",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=artikel&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Artikel kopieren",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F01953",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editdateien",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=artikel&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01954",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editeigenschaften",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=artikel&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01955",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editanweisungen",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=artikel&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01956",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editstuecklisten",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=artikel&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01957",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editfreifelderuebersetzung",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=artikel&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01966",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "e_aufgabe",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=aufgaben&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01969",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "e_ansprechpartner",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=aufgaben&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01973",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "e_status",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=aufgaben&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01974",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "e_prio",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=aufgaben&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01975",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "e_dauer",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=aufgaben&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01978",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "e_intervall",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=aufgaben&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01979",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "e_pflicht",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=aufgaben&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F01980",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "e_abgerechnet",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=aufgaben&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02024",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "menge",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=auftrag&action=ean&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02025",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "scanner",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=auftrag&action=ean&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02026",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sumposition",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=auftrag&action=ean&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02080",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=auftrag&action=versandzentrum&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02081",
+      "category": "Reparaturkandidat",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=auftrag&action=versandzentrum&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Vorkommissionieren: Aufruf des Etikettendrucks",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F02082",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=auftrag&action=versandzentrum&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02087",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=auftrag&action=versandzentrum&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02089",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "entfernen",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=auftrag&action=versandzentrum&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02120",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahlalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=auftrag&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02121",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sel_aktion",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=auftrag&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02122",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "seldrucker",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=auftrag&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02123",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ausfuehren",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=auftrag&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02149",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "backup-importer",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=backup&action=importer&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02175",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "username[]",
+      "count": 2,
+      "visible": 1,
+      "route": "/www/index.php?module=benutzer&action=edit&id=1",
+      "http": 200,
+      "status": "mehrdeutig"
+    },
+    {
+      "id": "F02179",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "repassword",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=benutzer&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02188",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "rfidsel",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=benutzer&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02189",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=benutzer&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02196",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sprachebevorzugen",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=benutzer&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02216",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "jsonvorlage",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=benutzer&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02231",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "menge",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=bestellung&action=ean&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02232",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "scanner",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=bestellung&action=ean&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02324",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahlalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=bestellung&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02325",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sel_aktion",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=bestellung&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02326",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "seldrucker",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=bestellung&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02327",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ausfuehren",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=bestellung&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02335",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=bestellvorschlag&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02413",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "chckHead",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikel&action=lagerlampe&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02414",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "chckHead2",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=artikel&action=lagerlampe&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04300",
+      "category": "Fachentscheidung offen",
+      "selector": "reserviert",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikel&action=lagerlampe&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04301",
+      "category": "Fachentscheidung offen",
+      "selector": "nichtreservier",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikel&action=lagerlampe&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04302",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "jetztgruen",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=artikel&action=lagerlampe&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F04303",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "jetztgelb",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikel&action=lagerlampe&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04304",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "jetztrot",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikel&action=lagerlampe&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04305",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "aktivieren",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=artikel&action=lagerlampe&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04306",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "neuweg",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=artikel&action=lagerlampe&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02418",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "surcharge-position-type",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=coppersurcharge&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02419",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "surcharge-document-conversion",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=coppersurcharge&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02420",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "surcharge-invoice",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=coppersurcharge&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02421",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "surcharge-maintenance-type",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=coppersurcharge&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02422",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "surcharge-maintenance-type",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=coppersurcharge&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02424",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "surcharge-delivery-costs",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=coppersurcharge&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02425",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "surcharge-copper-base-standard",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=coppersurcharge&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02426",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "surcharge-copper-base",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=coppersurcharge&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02432",
+      "category": "Entfernungskandidat",
+      "selector": "dataprotection_googleanalytics",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=dataprotection&action=services&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Datenschutz: Getter, Anzeige und deaktivierte HubSpot-Option",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F02433",
+      "category": "Entfernungskandidat",
+      "selector": "dataprotection_improvement",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=dataprotection&action=services&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Datenschutz: Getter, Anzeige und deaktivierte HubSpot-Option",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F02434",
+      "category": "Entfernungskandidat",
+      "selector": "dataprotection_hubspot",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=dataprotection&action=services&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Datenschutz: Getter, Anzeige und deaktivierte HubSpot-Option",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F02435",
+      "category": "Reparaturkandidat",
+      "selector": "dataprotection_zendesk",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=dataprotection&action=services&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "ZenDesk-Schalter und Sidebar-Hilfe",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F02444",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "datatablelabel_title",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=datatablelabels&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02445",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "datatablelabel_type",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=datatablelabels&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02446",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "datatablelabel_group",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=datatablelabels&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02452",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sortmodus",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=dateien&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02470",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "stichwort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adresse&action=dateien&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02467",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "upload",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=dateien&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02477",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=dateien&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02489",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "upload",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=docscan&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02491",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "beschreibung",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=docscan&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02492",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "stichwort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=docscan&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02535",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "docscan_alle",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=docscan&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02522",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "optionen",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=datenbankbereinigen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02730",
+      "category": "Entfernungskandidat",
+      "selector": "beta-agreement",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=einstellungen&action=betaprogram&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Beta-Teilnahme",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F02785",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "image",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=etiketten&action=bild&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02803",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "angebot",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=exportbelegepositionen&action=export&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02804",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auftrag",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=exportbelegepositionen&action=export&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02805",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "rechnung",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=exportbelegepositionen&action=export&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02806",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "gutschrift",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=exportbelegepositionen&action=export&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02807",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "lieferschein",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=exportbelegepositionen&action=export&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02812",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "rechnung",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=exportbuchhaltung&action=export&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02813",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "gutschrift",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=exportbuchhaltung&action=export&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02814",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "verbindlichkeit",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=exportbuchhaltung&action=export&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02815",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "lieferantengutschrift",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=exportbuchhaltung&action=export&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02819",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "diffignore",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=exportbuchhaltung&action=export&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02822",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "format",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=exportbuchhaltung&action=export&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02849",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "betrag",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=fibu_buchungen&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02850",
+      "category": "Reparaturkandidat",
+      "selector": "waehrung",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=fibu_buchungen&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Fibu: gespeicherte USD erneut speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F02852",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "internebemerkung",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=fibu_buchungen&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02866",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "override",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=fibu_buchungen&action=einzelzuordnen&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02867",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=fibu_buchungen&action=einzelzuordnen&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02868",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sel_aktion",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=fibu_buchungen&action=einzelzuordnen&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02874",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=fibu_buchungen&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02877",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=fibu_buchungen&action=zuordnen&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02878",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sel_aktion",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=fibu_buchungen&action=zuordnen&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F02880",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=fibu_buchungen&action=zuordnen&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F02926",
+      "category": "Entfernungskandidat",
+      "selector": "brieftext",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03003",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "angebot_ohnebriefpapier",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03006",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auftrag_ohnebriefpapier",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03009",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "rechnung_ohnebriefpapier",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03012",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "lieferschein_ohnebriefpapier",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03015",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "gutschrift_ohnebriefpapier",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03018",
+      "category": "Entfernungskandidat",
+      "selector": "arbeitsnachweis_header",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03019",
+      "category": "Entfernungskandidat",
+      "selector": "arbeitsnachweis_footer",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03020",
+      "category": "Entfernungskandidat",
+      "selector": "arbeitsnachweis_ohnebriefpapier",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03021",
+      "category": "Entfernungskandidat",
+      "selector": "provisionsgutschrift_header",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03022",
+      "category": "Entfernungskandidat",
+      "selector": "provisionsgutschrift_footer",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03025",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "proformarechnung_ohnebriefpapier",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03026",
+      "category": "Entfernungskandidat",
+      "selector": "reisekosten_ohnebriefpapier",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03027",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "eu_lieferung_vermerk",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03028",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "export_lieferung_vermerk",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03045",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "testmail-senden-button",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03048",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "signatur",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03050",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "bcc1",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03051",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "bcc2",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03091",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "next_artikelnummer",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03111",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "eigener_skontotext_re",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03157",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "standardmarge",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03158",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_erloese_inland_normal",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03159",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_erloese_inland_ermaessigt",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03160",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_erloese_inland_nichtsteuerbar",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03163",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_erloese_inland_innergemeinschaftlich",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03164",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_erloese_inland_eunormal",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03165",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_erloese_inland_euermaessigt",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03166",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_erloese_inland_export",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03167",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_aufwendung_inland_normal",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03168",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_aufwendung_inland_ermaessigt",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03169",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_aufwendung_inland_nichtsteuerbar",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03170",
+      "category": "Reparaturkandidat",
+      "selector": "steuer_aufwendung_inland_innergemeinschaftlich",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "EU-Aufwandskonto",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03171",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_aufwendung_inland_eunormal",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03172",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_aufwendung_inland_euermaessigt",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03173",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_aufwendung_inland_import",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03174",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "steuer_standardkonto",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03175",
+      "category": "Entfernungskandidat",
+      "selector": "steuer_standardkonto_aufwendungen",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03180",
+      "category": "Entfernungskandidat",
+      "selector": "steuer_anpassung_kundennummer",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03336",
+      "category": "Entfernungskandidat",
+      "selector": "kommissionskonsignationslager",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03429",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "server_url",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03430",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "server_port",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03431",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ldap_host",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03434",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ldap_filter",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03436",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "externeurlsblockieren",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03438",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "systemmailsabschalten",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03439",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "systemmailsempfaenger",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03447",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "versandmail_zwischenspeichern",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03448",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "versandmails_max",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03452",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "cronjob_limit",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03453",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "poll_repeattime",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03455",
+      "category": "Codepruefung offen",
+      "selector": "lizenz",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03456",
+      "category": "Codepruefung offen",
+      "selector": "schluessel",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03462",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F03572",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld1tabelle",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03573",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld1breite",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03578",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld2tabelle",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03579",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld2breite",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03584",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld3tabelle",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03585",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld3breite",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03590",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld4tabelle",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03591",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld4breite",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03596",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld5tabelle",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03597",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld5breite",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03602",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld6tabelle",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03603",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld6breite",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03608",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld7tabelle",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03609",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld7breite",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03614",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld8tabelle",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03615",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld8breite",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03620",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld9tabelle",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03621",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld9breite",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03626",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld10tabelle",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03627",
+      "category": "Entfernungskandidat",
+      "selector": "projektfreifeld10breite",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03260",
+      "category": "Entfernungskandidat",
+      "selector": "disableproductionautostart",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03261",
+      "category": "Entfernungskandidat",
+      "selector": "closesubproductions",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03262",
+      "category": "Entfernungskandidat",
+      "selector": "produktionskorrektur_nichtverwenden",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03263",
+      "category": "Entfernungskandidat",
+      "selector": "disablecreateproductiononextern",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03268",
+      "category": "Entfernungskandidat",
+      "selector": "wareneingangscanverhalten",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03273",
+      "category": "Entfernungskandidat",
+      "selector": "wareneingangdmsdrucker",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03277",
+      "category": "Entfernungskandidat",
+      "selector": "sprachebevorzugen",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Sprache bevorzugen: Wechsel mit Speicherkontrolle",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03283",
+      "category": "Entfernungskandidat",
+      "selector": "wiedervorlage_mitarbeiter",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03284",
+      "category": "Entfernungskandidat",
+      "selector": "versandzentrum_bild",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03287",
+      "category": "Entfernungskandidat",
+      "selector": "proformainvoice_juststorgearticles",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03435",
+      "category": "Reparaturkandidat",
+      "selector": "dsgvoversandunternehmen",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F03571",
+      "category": "Reparaturkandidat",
+      "selector": "projektfreifeld1sort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Sortierung aller zehn Projekt-Freifelder",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03577",
+      "category": "Reparaturkandidat",
+      "selector": "projektfreifeld2sort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Sortierung aller zehn Projekt-Freifelder",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03583",
+      "category": "Reparaturkandidat",
+      "selector": "projektfreifeld3sort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Sortierung aller zehn Projekt-Freifelder",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03589",
+      "category": "Reparaturkandidat",
+      "selector": "projektfreifeld4sort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Sortierung aller zehn Projekt-Freifelder",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03595",
+      "category": "Reparaturkandidat",
+      "selector": "projektfreifeld5sort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Sortierung aller zehn Projekt-Freifelder",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03601",
+      "category": "Reparaturkandidat",
+      "selector": "projektfreifeld6sort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Sortierung aller zehn Projekt-Freifelder",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03607",
+      "category": "Reparaturkandidat",
+      "selector": "projektfreifeld7sort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Sortierung aller zehn Projekt-Freifelder",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03613",
+      "category": "Reparaturkandidat",
+      "selector": "projektfreifeld8sort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Sortierung aller zehn Projekt-Freifelder",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03619",
+      "category": "Reparaturkandidat",
+      "selector": "projektfreifeld9sort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Sortierung aller zehn Projekt-Freifelder",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03625",
+      "category": "Reparaturkandidat",
+      "selector": "projektfreifeld10sort",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=firmendaten&action=edit",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Sortierung aller zehn Projekt-Freifelder",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F03653",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editsubjekt",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=geschaeftsbrief_vorlagen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03654",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editsprache",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=geschaeftsbrief_vorlagen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03656",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editbetreff",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=geschaeftsbrief_vorlagen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03658",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editdateien",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=geschaeftsbrief_vorlagen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03666",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "client_id",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=googleapi&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03667",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "secret",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=googleapi&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03668",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "redirect_uri",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=googleapi&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03866",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahlalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=gutschrift&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03867",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sel_aktion",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=gutschrift&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03868",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "seldrucker",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=gutschrift&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03869",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ausfuehren",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=gutschrift&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03870",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "userfile",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=importvorlage&action=import&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03871",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "charset",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=importvorlage&action=import&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03873",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=importvorlage&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F03879",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "selectall",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=importvorlage&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03880",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "selaction",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=importvorlage&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03881",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "send",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=importvorlage&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03975",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "aufgaben",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=kalender&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03976",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "termine",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=kalender&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03977",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "urlaub",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=kalender&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F03978",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "projekte",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=kalender&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04006",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editbezeichnung",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=kalender&action=gruppenlist&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04008",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editausblenden",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=kalender&action=gruppenlist&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04007",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "editfarbe",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=kalender&action=gruppenedit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04045",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=kommissionierung&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04111",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=kontoauszuege&action=listentries&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04112",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ausfuehren",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=kontoauszuege&action=listentries&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04134",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=kontorahmen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04135",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ausfuehren",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=kontorahmen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04136",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "von",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=korrespondenz&action=edit&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F04137",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "datum",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=korrespondenz&action=edit&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F04138",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "firma",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=korrespondenz&action=edit&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F04143",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "adresse",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=korrespondenz&action=edit&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F04144",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "plz",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=korrespondenz&action=edit&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F04146",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "land",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=korrespondenz&action=edit&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F04148",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "content",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=korrespondenz&action=edit&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F04151",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "art",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=korrespondenz&action=edit&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F04152",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "email",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=korrespondenz&action=edit&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F04155",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "art",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=korrespondenz&action=edit&id=1",
+      "http": 200,
+      "status": "route-offen"
+    },
+    {
+      "id": "F04239",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "nachartikel",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lager&action=inhalt",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04271",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "menge",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lager&action=schnellauslagern&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04275",
+      "category": "Fachentscheidung offen",
+      "selector": "menge",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lager&action=schnelleinlagern&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04279",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "menge",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lager&action=schnellumlagern&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04307",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "lagerimport",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=lager&action=platz&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04308",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "import",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=lager&action=platz&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F04309",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "csv",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=lager&action=platz&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04310",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "importcsv",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=lager&action=platz&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F04323",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "kategorie",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=layoutvorlagen&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04324",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "pdf_hintergrund",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=layoutvorlagen&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04371",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "importfile",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=layoutvorlagen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04372",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ueberschreiben",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=layoutvorlagen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04449",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=lieferantengutschrift&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F04457",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "betragbruttopos",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lieferantengutschrift&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04458",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "betragnetto",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lieferantengutschrift&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04463",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "wareneingang",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lieferantengutschrift&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04464",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "rechnungsfreigabe",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lieferantengutschrift&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04465",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "zahlungsstatus",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lieferantengutschrift&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04477",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=lieferantengutschrift&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F04478",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahlalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lieferantengutschrift&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04479",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sel_aktion",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lieferantengutschrift&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04480",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "seldrucker",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lieferantengutschrift&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04481",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=lieferantengutschrift&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F04552",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahlalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lieferschein&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04553",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sel_aktion",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lieferschein&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04555",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ausfuehren",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=lieferschein&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04569",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "level",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=log&action=settings",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F04571",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "btn_delete",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=log&action=settings",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04601",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "mahnstufe_berechnen",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=mahnwesen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04602",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahlalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=mahnwesen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04603",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sel_aktion",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=mahnwesen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04604",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "seldrucker",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=mahnwesen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04605",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ausfuehren",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=mahnwesen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04609",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "jahr",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=managementboard&action=cash&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04610",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "vergleichsjahr",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=managementboard&action=cash&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04613",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=matrixprodukt&action=artikel&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F04614",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=matrixprodukt&action=artikel&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F04647",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=matrixprodukt&action=translation&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F04648",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=matrixprodukt&action=translation&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F04742",
+      "category": "Entfernungskandidat",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=netzwerk&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04743",
+      "category": "Entfernungskandidat",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=netzwerk&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04744",
+      "category": "Entfernungskandidat",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=netzwerk&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04745",
+      "category": "Entfernungskandidat",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=netzwerk&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04746",
+      "category": "Entfernungskandidat",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=netzwerk&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04747",
+      "category": "Entfernungskandidat",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=netzwerk&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04748",
+      "category": "Entfernungskandidat",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=netzwerk&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04749",
+      "category": "Entfernungskandidat",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=netzwerk&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04750",
+      "category": "Entfernungskandidat",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=netzwerk&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04751",
+      "category": "Entfernungskandidat",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=netzwerk&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04752",
+      "category": "Entfernungskandidat",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=netzwerk&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04753",
+      "category": "Entfernungskandidat",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=netzwerk&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04759",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "data",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=onlineshops&action=appnew&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04761",
+      "category": "Entfernungskandidat",
+      "selector": "firma",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse_import&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Legacy-Kontaktformular: lokaler Entwurf ohne Mailversand",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04762",
+      "category": "Entfernungskandidat",
+      "selector": "ansprechpartner",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse_import&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Legacy-Kontaktformular: lokaler Entwurf ohne Mailversand",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04763",
+      "category": "Entfernungskandidat",
+      "selector": "telefon",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse_import&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Legacy-Kontaktformular: lokaler Entwurf ohne Mailversand",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04764",
+      "category": "Entfernungskandidat",
+      "selector": "email",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse_import&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Legacy-Kontaktformular: lokaler Entwurf ohne Mailversand",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04765",
+      "category": "Entfernungskandidat",
+      "selector": "nachricht",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse_import&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Legacy-Kontaktformular: lokaler Entwurf ohne Mailversand",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04766",
+      "category": "Entfernungskandidat",
+      "selector": "teamview",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse_import&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Legacy-Kontaktformular: lokaler Entwurf ohne Mailversand",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04767",
+      "category": "Entfernungskandidat",
+      "selector": "ruf",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse_import&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Legacy-Kontaktformular: lokaler Entwurf ohne Mailversand",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04768",
+      "category": "Entfernungskandidat",
+      "selector": "angebot",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=adresse_import&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Legacy-Kontaktformular: lokaler Entwurf ohne Mailversand",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F04883",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "apikey",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=placetel&action=einstellungen",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04884",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "accounts",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=placetel&action=einstellungen",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04885",
+      "category": "Entfernungskandidat",
+      "selector": "sharedsecret",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=placetel&action=einstellungen",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Placetel: lokale Speicherung und Reload",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F04886",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "telefon",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=placetel&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04916",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "status",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=produktion&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04927",
+      "category": "Fachentscheidung offen",
+      "selector": "unterseriennummer_erfassen",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=produktion&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04935",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "artikel_planen_menge",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=produktion&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F04938",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=produktion&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F04948",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "menge",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=produktion&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05085",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahl",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=projekt&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05086",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahl",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=projekt&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05145",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "kunde",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=projekt&action=uebersicht&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05146",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "verantwortlicher",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=projekt&action=uebersicht&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05249",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahlalle",
+      "count": 2,
+      "visible": 1,
+      "route": "/www/index.php?module=rechnungslauf&action=list",
+      "http": 200,
+      "status": "mehrdeutig"
+    },
+    {
+      "id": "F05250",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "createInvoices",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=rechnungslauf&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05251",
+      "category": "Reparaturkandidat",
+      "selector": "auswahlalle",
+      "count": 2,
+      "visible": 1,
+      "route": "/www/index.php?module=rechnungslauf&action=list",
+      "http": 200,
+      "status": "mehrdeutig",
+      "feldtest": "Abolauf: zweite Sammelauswahl",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F05252",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "createOrders",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=rechnungslauf&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05261",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "zahlungsstatus_berechnen",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=rechnung&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05262",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahlalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=rechnung&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05263",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sel_aktion",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=rechnung&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05264",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "seldrucker",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=rechnung&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05265",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "ausfuehren",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=rechnung&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05267",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahlalle",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=report&action=databaseview&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05268",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=report&action=databaseview&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F05270",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=report&action=databaseview&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F05274",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "add",
+      "count": 2,
+      "visible": 2,
+      "route": "/www/index.php?module=report&action=edit&id=1",
+      "http": 200,
+      "status": "mehrdeutig"
+    },
+    {
+      "id": "F05276",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit_import",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=report&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05278",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "reportEditResult",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=report&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05279",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "add",
+      "count": 2,
+      "visible": 2,
+      "route": "/www/index.php?module=report&action=edit&id=1",
+      "http": 200,
+      "status": "mehrdeutig"
+    },
+    {
+      "id": "F05280",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autocreate",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=report&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05281",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "alldelete",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=report&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05310",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "report-list-filter-own",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=report&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05311",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "report-list-filter-favorites",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=report&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05312",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "filter_category",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=report&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05313",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "filter_term",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=report&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05487",
+      "category": "Entfernungskandidat",
+      "selector": "bestaetigen",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=shopexport&action=adressuebertragung&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Adressuebertragung: Queue ohne und mit Bestaetigung",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F05510",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=onlineshops&action=artikellist&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05552",
+      "category": "Entfernungskandidat",
+      "selector": "schritt1",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=shopexport&action=navigationtab&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer",
+      "feldtest": "Legacy-Shopnavigation: Popup oeffnen",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F05554",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "suche",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=onlineshops&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05567",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "nummer",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=shopimport&action=einzelimport&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05568",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "deleteauftrag",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=shopimport&action=einzelimport&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05688",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "search",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=artikel&action=stueckliste&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05718",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "cmd",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=supersearch&action=settings",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05762",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "textvorlagename",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adapterbox&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05763",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "textvorlagestichwoerter",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adapterbox&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05764",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "textvorlageprojekt",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adapterbox&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05766",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "textvorlagespeichern",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=adapterbox&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05765",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "textvorlagetext",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=artikelgruppen&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05795",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "tags",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=ticket&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05798",
+      "category": "Reparaturkandidat",
+      "selector": "prio",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=ticket&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Ticket-Prioritaet",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F05869",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "status",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=ticket&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05871",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=ticket&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05872",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=ticket&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F05952",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "apikey",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=umkreissuche&action=einstellungen",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05953",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "googleapikey",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=umkreissuche&action=einstellungen",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05956",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "plz",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=umkreissuche&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05957",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "radius",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=umkreissuche&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05961",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "details_anzeigen",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=upgrade&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05965",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "db_details_anzeigen",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=upgrade&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05971",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "jsonvorlage",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=uservorlage&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05979",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "vatreduction2020_active",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=vatreduction2020&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05991",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=verbindlichkeit&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F05998",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "betragbruttopos",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=verbindlichkeit&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F05999",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "betragnetto",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=verbindlichkeit&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06007",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "wareneingang",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=verbindlichkeit&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06008",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "rechnungsfreigabe",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=verbindlichkeit&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06009",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "zahlungsstatus",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=verbindlichkeit&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06044",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=verbindlichkeit&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F06045",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "auswahlalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=verbindlichkeit&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06046",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "sel_aktion",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=verbindlichkeit&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06047",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "seldrucker",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=verbindlichkeit&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06048",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=verbindlichkeit&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F06131",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=verkaufszahlen&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F06132",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=verkaufszahlen&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F06141",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "createSearchInput",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=versandarten&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06198",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=versandpakete&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F06199",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=versandpakete&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F06200",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=versandpakete&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F06201",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "tracking",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=versandpakete&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06203",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=versandpakete&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F06216",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "status",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=versandpakete&action=lieferung&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06217",
+      "category": "Reparaturkandidat",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=versandpakete&action=lieferung&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Lieferschein: alle Pakete markieren",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F06225",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "status",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=versandpakete&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06226",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=versandpakete&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06257",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "menge",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=wareneingang&action=manuellerfassen&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06274",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "kundenmitrma",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=wareneingang&action=paketannahme",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06385",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "password",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=welcome&action=settings",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06386",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "passwordre",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=welcome&action=settings",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06389",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "upload",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=welcome&action=settings",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06399",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "google_calendar",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=welcome&action=settings",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06402",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "gmail_address",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=welcome&action=settings",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06459",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "alleworkspace",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=wiki&action=alle&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06463",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "newfaq",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=wiki&action=faq&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06476",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "languagenew",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=wiki&action=new&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06477",
+      "category": "Fachentscheidung offen",
+      "selector": "save",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=wiki&action=new&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06484",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "workspace",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=wiki&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06485",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "createwizard_user",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=wizard&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06486",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "createwizard_json",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=wizard&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06488",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "loadwizard_selected",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=wizard&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06490",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "deletewizard_selected",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=wizard&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06587",
+      "category": "Reparaturkandidat",
+      "selector": "ausgeführte",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=zahlungsverkehr&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Zahlungsverkehr: Filter mit Kontrollklick",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F06589",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=zahlungsverkehr&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06590",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=zahlungsverkehr&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F06598",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "autoalle",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=zahlungsverkehr&action=ueberweisung&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06599",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=zahlungsverkehr&action=ueberweisung&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F06600",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "submit",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=zahlungsverkehr&action=ueberweisung&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F06601",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "bezeichnung",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=zahlungsweisen&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06604",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "freitext",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=zahlungsweisen&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06606",
+      "category": "Reparaturkandidat",
+      "selector": "automatischbezahlt",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=zahlungsweisen&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Zahlungsweise: beide Automatisch-bezahlt-Flags",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F06607",
+      "category": "Reparaturkandidat",
+      "selector": "automatischbezahltverbindlichkeit",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=zahlungsweisen&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Zahlungsweise: beide Automatisch-bezahlt-Flags",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F06608",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "verhalten",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=zahlungsweisen&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06609",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "aktiv",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=zahlungsweisen&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06611",
+      "category": "Reparaturkandidat",
+      "selector": "suche",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=zahlungsweisen&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Suche Zahlungsweisen",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F06619",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "zeiterfassung_buchen_termine",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=zeiterfassung&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06620",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "zeiterfassung_buchen_stechuhr",
+      "count": 1,
+      "visible": 1,
+      "route": "/www/index.php?module=zeiterfassung&action=create&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06621",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=zeiterfassung&action=create&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F06697",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "kunden",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=zeiterfassung&action=list",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer"
+    },
+    {
+      "id": "F06699",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=zeiterfassung&action=list",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F07438",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "speichern",
+      "count": 2,
+      "visible": 1,
+      "route": "/www/index.php?module=onlineshops&action=edit&id=1",
+      "http": 200,
+      "status": "mehrdeutig"
+    },
+    {
+      "id": "F07439",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=onlineshops&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F07440",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "",
+      "count": 0,
+      "visible": 0,
+      "route": "/www/index.php?module=onlineshops&action=edit&id=1",
+      "http": 200,
+      "status": "kein DOM-Treffer"
+    },
+    {
+      "id": "F07441",
+      "category": "Behalten (Funktion belegt)",
+      "selector": "speichern",
+      "count": 2,
+      "visible": 1,
+      "route": "/www/index.php?module=onlineshops&action=edit&id=1",
+      "http": 200,
+      "status": "mehrdeutig"
+    },
+    {
+      "id": "F08667",
+      "category": "Entfernungskandidat",
+      "selector": "kreditkarte_inhaber",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=bestellung&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Kreditkartenfelder bestellung",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F08668",
+      "category": "Entfernungskandidat",
+      "selector": "kreditkarte_nummer",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=bestellung&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Kreditkartenfelder bestellung",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F08669",
+      "category": "Entfernungskandidat",
+      "selector": "kreditkarte_pruefnummer",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=bestellung&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Kreditkartenfelder bestellung",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F10791",
+      "category": "Entfernungskandidat",
+      "selector": "kreditkarte_typ",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=bestellung&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Kreditkartenfelder bestellung",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F10792",
+      "category": "Entfernungskandidat",
+      "selector": "kreditkarte_monat",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=bestellung&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Kreditkartenfelder bestellung",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F10793",
+      "category": "Entfernungskandidat",
+      "selector": "kreditkarte_jahr",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=bestellung&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Kreditkartenfelder bestellung",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F09735",
+      "category": "Reparaturkandidat",
+      "selector": "next_lieferantengutschrift",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=projekt&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-Nummernkreis",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F09788",
+      "category": "Entfernungskandidat",
+      "selector": "pos_zwischenspeichern",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=projekt&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-POS: Speicherung und Speicherfolge beim Weglassen",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F09789",
+      "category": "Entfernungskandidat",
+      "selector": "pos_grosseansicht",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=projekt&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-POS: Speicherung und Speicherfolge beim Weglassen",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F09790",
+      "category": "Entfernungskandidat",
+      "selector": "pos_disable_single_entries",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=projekt&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-POS: Speicherung und Speicherfolge beim Weglassen",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F09791",
+      "category": "Entfernungskandidat",
+      "selector": "pos_disable_single_day",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=projekt&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-POS: Speicherung und Speicherfolge beim Weglassen",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F09792",
+      "category": "Entfernungskandidat",
+      "selector": "pos_disable_counting_protocol",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=projekt&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-POS: Speicherung und Speicherfolge beim Weglassen",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F09793",
+      "category": "Entfernungskandidat",
+      "selector": "pos_disable_signature",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=projekt&action=edit&id=1",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Projekt-POS: Speicherung und Speicherfolge beim Weglassen",
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "id": "F09915",
+      "category": "Entfernungskandidat",
+      "selector": "kreditkarte_typ",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=rechnung&action=edit&id=2",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Kreditkartenfelder rechnung",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F09916",
+      "category": "Entfernungskandidat",
+      "selector": "kreditkarte_inhaber",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=rechnung&action=edit&id=2",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Kreditkartenfelder rechnung",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F09917",
+      "category": "Entfernungskandidat",
+      "selector": "kreditkarte_nummer",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=rechnung&action=edit&id=2",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Kreditkartenfelder rechnung",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F09918",
+      "category": "Entfernungskandidat",
+      "selector": "kreditkarte_pruefnummer",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=rechnung&action=edit&id=2",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Kreditkartenfelder rechnung",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F09919",
+      "category": "Entfernungskandidat",
+      "selector": "kreditkarte_monat",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=rechnung&action=edit&id=2",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Kreditkartenfelder rechnung",
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "id": "F09920",
+      "category": "Entfernungskandidat",
+      "selector": "kreditkarte_jahr",
+      "count": 1,
+      "visible": 0,
+      "route": "/www/index.php?module=rechnung&action=edit&id=2",
+      "http": 200,
+      "status": "eindeutiger DOM-Treffer",
+      "feldtest": "Kreditkartenfelder rechnung",
+      "nachweistiefe": "Verhalten im Testfall"
+    }
+  ],
+  "feldtests": [
+    {
+      "ids": [
+        "F01952"
+      ],
+      "title": "Artikel kopieren",
+      "evidence": {
+        "source": 1,
+        "copies": [
+          0,
+          1
+        ]
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F09735"
+      ],
+      "title": "Projekt-Nummernkreis",
+      "evidence": {
+        "before": "",
+        "after": "",
+        "posted": [
+          "71303",
+          "71304"
+        ],
+        "db": "71301\t71304",
+        "post": {
+          "status": 200,
+          "url": "http://127.0.0.1:18082/www/index.php?module=projekt&action=edit&id=1&msg=PGRpdiBjbGFzcz0iZXJyb3IyIj5EaWUgRGF0ZW4gd3VyZGVuIGdlc3BlaWNoZXJ0ITwvZGl2Pg=="
+        }
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F03571",
+        "F03577",
+        "F03583",
+        "F03589",
+        "F03595",
+        "F03601",
+        "F03607",
+        "F03613",
+        "F03619",
+        "F03625"
+      ],
+      "title": "Sortierung aller zehn Projekt-Freifelder",
+      "evidence": {
+        "configured": [
+          "1..10",
+          "10..1"
+        ],
+        "rendered": [
+          "1..10",
+          "1..10"
+        ]
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F04742",
+        "F04743",
+        "F04744",
+        "F04745",
+        "F04746",
+        "F04747",
+        "F04748",
+        "F04749",
+        "F04750",
+        "F04751",
+        "F04752",
+        "F04753"
+      ],
+      "title": "Netzwerk-Zeitplan: alle vier Stationen speichern",
+      "evidence": {
+        "controls": 12,
+        "posted": [],
+        "after": [
+          "09:00",
+          "17:00",
+          false,
+          "09:00",
+          "17:00",
+          false,
+          "09:00",
+          "17:00",
+          false,
+          "09:00",
+          "17:00",
+          false
+        ]
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F06611"
+      ],
+      "title": "Suche Zahlungsweisen",
+      "evidence": {
+        "input": "zzAuditKeinModul",
+        "requests": 0,
+        "unchanged": true,
+        "control": 200
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F06587"
+      ],
+      "title": "Zahlungsverkehr: Filter mit Kontrollklick",
+      "evidence": {
+        "before": [
+          0,
+          0
+        ],
+        "positive": [
+          1,
+          0
+        ],
+        "actual": [
+          1,
+          0
+        ]
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F09915",
+        "F09916",
+        "F09917",
+        "F09918",
+        "F09919",
+        "F09920"
+      ],
+      "title": "Kreditkartenfelder rechnung",
+      "evidence": {
+        "doc": 2,
+        "posted": [
+          "kreditkarte_inhaber",
+          "kreditkarte_nummer",
+          "kreditkarte_pruefnummer",
+          "kreditkarte_monat",
+          "kreditkarte_jahr"
+        ],
+        "selectWithoutOptions": [
+          "kreditkarte_typ"
+        ],
+        "retained": [],
+        "dbColumns": 0,
+        "positiveControl": "Feldaudit-rechnung",
+        "post": {
+          "status": 200,
+          "url": "http://127.0.0.1:18082/www/index.php?module=rechnung&action=edit&id=2&msg=PGRpdiBjbGFzcz0iZXJyb3IyIj5EaWUgRGF0ZW4gd3VyZGVuIGdlc3BlaWNoZXJ0ITwvZGl2Pg=="
+        }
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F08667",
+        "F08668",
+        "F08669",
+        "F10791",
+        "F10792",
+        "F10793"
+      ],
+      "title": "Kreditkartenfelder bestellung",
+      "evidence": {
+        "doc": 1,
+        "posted": [
+          "kreditkarte_typ",
+          "kreditkarte_inhaber",
+          "kreditkarte_nummer",
+          "kreditkarte_pruefnummer",
+          "kreditkarte_monat",
+          "kreditkarte_jahr"
+        ],
+        "selectWithoutOptions": [],
+        "retained": [],
+        "dbColumns": 0,
+        "positiveControl": "Feldaudit-bestellung",
+        "post": {
+          "status": 200,
+          "url": "http://127.0.0.1:18082/www/index.php?module=bestellung&action=edit&id=1&msg=PGRpdiBjbGFzcz0iZXJyb3IyIj5EaWUgRGF0ZW4gd3VyZGVuIGdlc3BlaWNoZXJ0ITwvZGl2Pg=="
+        }
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F05798"
+      ],
+      "title": "Ticket-Prioritaet",
+      "evidence": {
+        "input": [
+          "",
+          "niedrig"
+        ],
+        "stored": [
+          0,
+          1
+        ]
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F02850"
+      ],
+      "title": "Fibu: gespeicherte USD erneut speichern",
+      "evidence": {
+        "before": "USD",
+        "shown": "EUR",
+        "after": "EUR"
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F06217"
+      ],
+      "title": "Lieferschein: alle Pakete markieren",
+      "evidence": {
+        "afterSelectAll": false,
+        "afterDirectClick": true
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F02435"
+      ],
+      "title": "ZenDesk-Schalter und Sidebar-Hilfe",
+      "evidence": {
+        "setting": [
+          false,
+          true
+        ],
+        "helpLinks": [
+          1,
+          0
+        ]
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F03572",
+        "F03573",
+        "F03578",
+        "F03579",
+        "F03584",
+        "F03585",
+        "F03590",
+        "F03591",
+        "F03596",
+        "F03597",
+        "F03602",
+        "F03603",
+        "F03608",
+        "F03609",
+        "F03614",
+        "F03615",
+        "F03620",
+        "F03621",
+        "F03626",
+        "F03627"
+      ],
+      "title": "Projekt-Freifelder: Tabellenanzeige und Breite",
+      "evidence": {
+        "values": [
+          "table=0,width=8",
+          "table=1,width=75"
+        ],
+        "matchedConfigs": 20,
+        "listHeaders": 9,
+        "identicalInputs": 10
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F05251"
+      ],
+      "title": "Abolauf: zweite Sammelauswahl",
+      "evidence": {
+        "duplicateIds": 2,
+        "bulk": false,
+        "direct": true
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F04761",
+        "F04762",
+        "F04763",
+        "F04764",
+        "F04765",
+        "F04766",
+        "F04767",
+        "F04768"
+      ],
+      "title": "Legacy-Kontaktformular: lokaler Entwurf ohne Mailversand",
+      "evidence": {
+        "destination": "mailto:info@embedded-projects.net",
+        "changesMailDraft": {
+          "firma": true,
+          "ansprechpartner": true,
+          "telefon": true,
+          "email": false,
+          "nachricht": true,
+          "teamview": true,
+          "ruf": true,
+          "angebot": true
+        }
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F09788",
+        "F09789",
+        "F09790",
+        "F09791",
+        "F09792",
+        "F09793"
+      ],
+      "title": "Projekt-POS: Speicherung und Speicherfolge beim Weglassen",
+      "evidence": {
+        "withFields": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "71501"
+        ],
+        "withoutFields": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "71502"
+        ],
+        "scope": "Speicherung, kein POS-Geschaeftsvorgang"
+      },
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "ids": [
+        "F03277"
+      ],
+      "title": "Sprache bevorzugen: Wechsel mit Speicherkontrolle",
+      "evidence": {
+        "shown": "deutsch",
+        "posted": "englisch",
+        "after": "deutsch",
+        "dbBeforeAfter": "[leer]\t[leer]"
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F02432",
+        "F02433",
+        "F02434"
+      ],
+      "title": "Datenschutz: Getter, Anzeige und deaktivierte HubSpot-Option",
+      "evidence": {
+        "states": [
+          [
+            {
+              "checked": true,
+              "disabled": false
+            },
+            {
+              "checked": true,
+              "disabled": false
+            },
+            {
+              "checked": true,
+              "disabled": true
+            }
+          ],
+          [
+            {
+              "checked": false,
+              "disabled": false
+            },
+            {
+              "checked": false,
+              "disabled": false
+            },
+            {
+              "checked": false,
+              "disabled": true
+            }
+          ]
+        ],
+        "hubspotSetByFixturePost": true,
+        "hubspotAfterNormalSave": false,
+        "scope": "Maskenzustand"
+      },
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "ids": [
+        "F02730"
+      ],
+      "title": "Beta-Teilnahme",
+      "evidence": {
+        "activation": false,
+        "response": 200
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F05487"
+      ],
+      "title": "Adressuebertragung: Queue ohne und mit Bestaetigung",
+      "evidence": {
+        "localQueueAdds": [
+          1,
+          1
+        ],
+        "externalTransfer": false
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F01662",
+        "F01663"
+      ],
+      "title": "API-Importwarteschlange: Anlegen und Aktualisieren",
+      "evidence": {
+        "createUpdate": [
+          "1\tAuditQueueA",
+          "0\tAuditQueueB"
+        ],
+        "scope": "Persistenz; keine Queue-Verarbeitung"
+      },
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "ids": [
+        "F02926",
+        "F03018",
+        "F03019",
+        "F03020",
+        "F03021",
+        "F03022",
+        "F03026",
+        "F03175",
+        "F03180",
+        "F03260",
+        "F03261",
+        "F03262",
+        "F03263",
+        "F03268",
+        "F03273",
+        "F03283",
+        "F03284",
+        "F03287",
+        "F03336",
+        "F03435"
+      ],
+      "title": "Firmeneinstellungen: Formularwerte speichern und erneut laden",
+      "evidence": {
+        "roundtrips": [
+          {
+            "id": "F02926",
+            "key": "brieftext",
+            "posted": [
+              "12",
+              "23"
+            ],
+            "shown": [
+              "12",
+              "23"
+            ]
+          },
+          {
+            "id": "F03018",
+            "key": "arbeitsnachweis_header",
+            "posted": [
+              "12",
+              "23"
+            ],
+            "shown": [
+              "12",
+              "23"
+            ]
+          },
+          {
+            "id": "F03019",
+            "key": "arbeitsnachweis_footer",
+            "posted": [
+              "12",
+              "23"
+            ],
+            "shown": [
+              "12",
+              "23"
+            ]
+          },
+          {
+            "id": "F03020",
+            "key": "arbeitsnachweis_ohnebriefpapier",
+            "posted": [
+              "0",
+              "1"
+            ],
+            "shown": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "id": "F03021",
+            "key": "provisionsgutschrift_header",
+            "posted": [
+              "12",
+              "23"
+            ],
+            "shown": [
+              "12",
+              "23"
+            ]
+          },
+          {
+            "id": "F03022",
+            "key": "provisionsgutschrift_footer",
+            "posted": [
+              "12",
+              "23"
+            ],
+            "shown": [
+              "12",
+              "23"
+            ]
+          },
+          {
+            "id": "F03026",
+            "key": "reisekosten_ohnebriefpapier",
+            "posted": [
+              "0",
+              "1"
+            ],
+            "shown": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "id": "F03175",
+            "key": "steuer_standardkonto_aufwendungen",
+            "posted": [
+              "0",
+              "1"
+            ],
+            "shown": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "id": "F03180",
+            "key": "steuer_anpassung_kundennummer",
+            "posted": [
+              "12",
+              "23"
+            ],
+            "shown": [
+              "12",
+              "23"
+            ]
+          },
+          {
+            "id": "F03260",
+            "key": "disableproductionautostart",
+            "posted": [
+              "0",
+              "1"
+            ],
+            "shown": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "id": "F03261",
+            "key": "closesubproductions",
+            "posted": [
+              "0",
+              "1"
+            ],
+            "shown": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "id": "F03262",
+            "key": "produktionskorrektur_nichtverwenden",
+            "posted": [
+              "0",
+              "1"
+            ],
+            "shown": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "id": "F03263",
+            "key": "disablecreateproductiononextern",
+            "posted": [
+              "0",
+              "1"
+            ],
+            "shown": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "id": "F03268",
+            "key": "wareneingangscanverhalten",
+            "posted": [
+              "nurseriennummern",
+              "erstseriennummern"
+            ],
+            "shown": [
+              "nurseriennummern",
+              "erstseriennummern"
+            ]
+          },
+          {
+            "id": "F03273",
+            "key": "wareneingangdmsdrucker",
+            "posted": [
+              "0",
+              "1"
+            ],
+            "shown": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "id": "F03283",
+            "key": "wiedervorlage_mitarbeiter",
+            "posted": [
+              "0",
+              "1"
+            ],
+            "shown": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "id": "F03284",
+            "key": "versandzentrum_bild",
+            "posted": [
+              "0",
+              "1"
+            ],
+            "shown": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "id": "F03287",
+            "key": "proformainvoice_juststorgearticles",
+            "posted": [
+              "0",
+              "1"
+            ],
+            "shown": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "id": "F03336",
+            "key": "kommissionskonsignationslager",
+            "posted": [
+              "12",
+              "23"
+            ],
+            "shown": [
+              "12",
+              "23"
+            ]
+          },
+          {
+            "id": "F03435",
+            "key": "dsgvoversandunternehmen",
+            "posted": [
+              "0",
+              "1"
+            ],
+            "shown": [
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "scope": "Formular und Persistenz; keine Aussage zur Fachwirkung"
+      },
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "ids": [
+        "F04885"
+      ],
+      "title": "Placetel: lokale Speicherung und Reload",
+      "evidence": {
+        "saved": true,
+        "reloaded": true,
+        "externalCallsTested": false
+      },
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "ids": [
+        "F05552"
+      ],
+      "title": "Legacy-Shopnavigation: Popup oeffnen",
+      "evidence": {
+        "url": "http://127.0.0.1:18082/www/index.php?module=shopexport&action=navigation&shop=1",
+        "body": "OpenXE: Es ist ein unerwarteter Fehler aufgetreten!\nUndefined constant \"actNavID\"\n\n\nError\nUndefined constant \"actNavID\"\n/var/www/html/www/lib/class.navigation_edit.php:63\n\n\n5Navigation→__construct()\n/"
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "ids": [
+        "F01539"
+      ],
+      "title": "AmaInvoice: Zahlungsweise speichern und neu laden",
+      "evidence": {
+        "before": "",
+        "posted": "amazon",
+        "after": "amazon",
+        "scope": "Konfiguration ohne Amazon-Import"
+      },
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "ids": [
+        "F06606",
+        "F06607"
+      ],
+      "title": "Zahlungsweise: beide Automatisch-bezahlt-Flags",
+      "evidence": {
+        "persisted": [
+          "1\t1",
+          "0\t0"
+        ],
+        "scope": "Konfiguration ohne Freigabe neuer Belege"
+      },
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "ids": [
+        "F01193"
+      ],
+      "title": "Aboartikel: Ersetzen-Flag im produktiven Speicherhandler",
+      "evidence": {
+        "stored": [
+          "1",
+          "0"
+        ],
+        "scope": "Speicherung, generierter Belegtext nicht verglichen"
+      },
+      "nachweistiefe": "Speicherung oder Anzeige"
+    },
+    {
+      "ids": [
+        "F02081"
+      ],
+      "title": "Vorkommissionieren: Aufruf des Etikettendrucks",
+      "evidence": {
+        "methodCalls": [
+          "vorkommissionieren 1",
+          "vorkommissionieren_ohne_etiketten 1"
+        ],
+        "scope": "Bereits kommissionierter Demoauftrag, Druckmethode durch Protokollierung ersetzt"
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    },
+    {
+      "title": "EU-Aufwandskonto",
+      "ids": [
+        "F03170"
+      ],
+      "evidence": {
+        "method": "erpAPI::getErloesFirmendaten",
+        "fixture": "Originalmethode im PHP-Container. DB liefert Testartikel, Firmendaten gibt den angeforderten Schlüssel zurück. USt-befreit=1 und USt-ID gesetzt.",
+        "expense": "steuer_aufwendung_inland_euermaessigt",
+        "revenueControl": "steuer_erloese_inland_innergemeinschaftlich"
+      },
+      "nachweistiefe": "Verhalten im Testfall"
+    }
+  ]
+}

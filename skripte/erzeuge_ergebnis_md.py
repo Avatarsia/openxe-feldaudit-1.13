@@ -45,21 +45,21 @@ teile = [
     "",
     "## Entfernungskandidaten (%d)" % len(ep["kandidaten"]),
     "",
-    "Kein erreichbarer Code in 1.13 nutzt Wert oder Aktion. Kandidaten mit Vermerk \"fachlich\" haben eine technische "
-    "Wirkung, die in OpenXE keinen Sinn mehr ergibt (z. B. Anfrage an den früheren Hersteller).",
+    "Felder, die im untersuchten Standardablauf zur Entfernung vorgeschlagen sind. "
+    "Der Nachweis und seine Grenzen stehen beim jeweiligen Feld. "
+    "[Nachprüfung der 26 Felder](pruefrunden/vertiefung-26/ERGEBNIS.md)",
     "",
     tabelle(ep["kandidaten"]),
     "",
     "## Reparaturkandidaten (%d)" % len(ep["reparaturkandidaten"]),
     "",
-    "Funktion ist gemeint und wird gelesen, die Verarbeitung ist defekt. Nicht entfernen.",
+    "26 Feld-IDs sind in 17 Pull Requests zusammengefasst. [Sammel-Issue #336](https://github.com/OpenXE-org/OpenXE/issues/336)",
     "",
     tabelle(ep["reparaturkandidaten"]),
     "",
     "## Fachentscheidung offen (%d)" % len(ep.get("fachentscheidungen", [])),
     "",
-    "Technisch ohne Wirkung in OpenXE, aber Entfernen ist keine reine Aufräumarbeit: Der Wert geht über die REST-API "
-    "hinaus, oder das Element ist unfertig und könnte fertiggebaut werden. Vor einer Umsetzung klären.",
+    "Vor einer Änderung sind bestehende Anbindungen oder der beabsichtigte Funktionsumfang zu klären.",
     "",
     tabelle(ep.get("fachentscheidungen", [])),
     "",

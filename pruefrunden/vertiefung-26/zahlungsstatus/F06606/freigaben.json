@@ -1,0 +1,70 @@
+{
+    "0": {
+        "BelegFreigabe": {
+            "status": "freigegeben",
+            "belegnr": "400013",
+            "projekt": "0",
+            "zahlungsweise": "pathb064ba3d4c",
+            "zahlungsstatus": "offen",
+            "soll": "100.00"
+        },
+        "SchnellFreigabe": {
+            "status": "freigegeben",
+            "belegnr": "400014",
+            "projekt": "0",
+            "zahlungsweise": "pathb064ba3d4c",
+            "zahlungsstatus": "offen",
+            "soll": "100.00"
+        },
+        "ApiRechnungFreigabe": {
+            "status": "freigegeben",
+            "belegnr": "400015",
+            "projekt": "0",
+            "zahlungsweise": "pathb064ba3d4c",
+            "zahlungsstatus": "offen",
+            "soll": "100.00"
+        }
+    },
+    "1": {
+        "BelegFreigabe": {
+            "status": "freigegeben",
+            "belegnr": "400016",
+            "projekt": "1",
+            "zahlungsweise": "pathb064ba3d4c",
+            "zahlungsstatus": "offen",
+            "soll": "100.00"
+        },
+        "SchnellFreigabe": {
+            "status": "freigegeben",
+            "belegnr": "400017",
+            "projekt": "1",
+            "zahlungsweise": "pathb064ba3d4c",
+            "zahlungsstatus": "offen",
+            "soll": "100.00"
+        },
+        "ApiRechnungFreigabe": {
+            "status": "freigegeben",
+            "belegnr": "400018",
+            "projekt": "1",
+            "zahlungsweise": "pathb064ba3d4c",
+            "zahlungsstatus": "offen",
+            "soll": "100.00"
+        }
+    },
+    "AuftragZuRechnung": {
+        "status": "freigegeben",
+        "belegnr": "400019",
+        "projekt": "1",
+        "zahlungsweise": "pathb064ba3d4c",
+        "zahlungsstatus": "",
+        "soll": "119.00"
+    },
+    "LieferscheinZuRechnung": {
+        "status": "freigegeben",
+        "belegnr": "400020",
+        "projekt": "1",
+        "zahlungsweise": "pathb064ba3d4c",
+        "zahlungsstatus": "",
+        "soll": "119.00"
+    }
+}
